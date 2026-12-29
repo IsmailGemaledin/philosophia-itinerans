@@ -1,0 +1,128 @@
+{
+  "id": "socrates",
+  "name": "Socrates",
+  "fullName": "Socrates of Athens",
+  "originalName": "Σωκράτης ὁ Ἀθηναῖος",
+  "epithet": "",
+  "aliases": [
+    "Sōkratēs",
+    "Sokrates"
+  ],
+  "dates": "469–399 BCE",
+  "birthYear": null,
+  "deathYear": -399,
+  "birthplace": "Athens",
+  "deathplace": "Athens",
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Ethics",
+    "Socratic method",
+    "Knowledge",
+    "Virtue",
+    "Political obligation",
+    "Philosophy of religion"
+  ],
+  "question": "What good does it do us to discover that we are mistaken?",
+  "summary": "Socrates was an Athenian who spent much of his life questioning people about matters on which they had excellent practical reasons to be right. What is justice? Can a good man harm another? Who is fit to educate a child? In 399 BCE his fellow citizens tried him on charges of impiety and corrupting the young. His death and the very different accounts of his conversations left by those who knew him have made him exceptionally difficult to separate from the history of philosophy which followed him.",
+  "body": [
+    "Suppose that you and I have been arguing for an hour. At the end of it I have convinced you that you were mistaken about something of considerable importance. Which of us has come away from the discussion the richer? According to the Socrates of Plato’s Gorgias, you have. I knew at the beginning what I know at the end. You, on the other hand, have been relieved of an error."
+  ],
+  "sections": [
+    {
+      "id": "witnesses",
+      "title": "Whose Socrates?",
+      "body": [
+        "No philosophical work written by Socrates survives. The earliest extended portrait we possess is a comedy. In Aristophanes’ Clouds, first performed in 423 BCE, a debtor goes looking for an education which will enable him to escape his creditors. The presiding figure in the establishment he visits is Socrates, whom we encounter suspended in a basket.",
+        "The joke brings together speculation about nature, irreverence towards the gods and a suspicious ability to argue a case. In Plato’s Apology Socrates complains that his accusers of long standing are especially difficult to answer. They began instructing his jurors in what to think of him while many of them were children (18a–19d). A comedy can be a poor record of a conversation and an excellent witness to a reputation.",
+        "Xenophon’s Memorabilia opens by asking how anyone could possibly have been persuaded that such a man deserved to die. His Socrates is often a practical adviser on friendship, household management and civic affairs. Plato can make a conversation with the same man lead from an ordinary question about teaching to the pre-existence of the soul.",
+        "Which doctrines belonged to the historical Socrates? We cannot settle the matter by taking everything we like in Plato and distributing the rest among his characters. In what follows it will matter which author is asking Socrates to speak."
+      ]
+    },
+    {
+      "id": "oracle",
+      "title": "What did the oracle mean?",
+      "body": [
+        "In Plato’s account Chaerephon went to Delphi and asked whether anyone was wiser than Socrates. The answer was that no one was. This presented Socrates with a difficulty. He was conscious of possessing no great wisdom and was equally reluctant to suppose that the god had lied (Apology 20c–23c).",
+        "He went in search of a counterexample. A politician enjoyed a reputation for wisdom and shared the general opinion of himself. Under questioning he could give little account of what he claimed to know. Socrates could see a very small advantage in his own position. Where he lacked knowledge, he did not have the additional misfortune of thinking he possessed it.",
+        "The craftsmen are particularly important. They really do know things which Socrates does not know. Their mistake is to suppose that success in a craft gives them authority on the most important questions of human life. The familiar formula “I know that I know nothing” obscures the care with which the dialogue distinguishes knowledge, ignorance and misplaced confidence."
+      ]
+    },
+    {
+      "id": "euthyphro",
+      "title": "A case outside the court",
+      "body": [
+        "Euthyphro is prosecuting his own father. Socrates, himself facing a prosecution for impiety, has every reason to take an interest in a man so certain of what piety requires. He asks for instruction. Euthyphro points to the very thing he is doing, prosecuting a wrongdoer even when the wrongdoer is his father (Euthyphro 5d–6e).",
+        "Grant for the sake of argument that the prosecution is pious. How will it help us decide whether another action is pious? Socrates wants to know what makes the instances instances of the same thing. We need some way of recognising piety in a case which Euthyphro has yet to consider.",
+        "Eventually we reach the proposal that what all the gods love is pious. Do they love it because it is pious, or is it pious because they love it (10a–11b)? Euthyphro accepts the former. On his own answer there is something about the act which explains the divine approval. We are still waiting for him to tell us what that is."
+      ]
+    },
+    {
+      "id": "refutation",
+      "title": "What has been proved?",
+      "body": [
+        "This sort of examination is commonly called elenchus. A person offers an answer. He is asked whether he accepts certain further claims. The answers turn out to be incompatible. The interlocutor who began by offering instruction is now quite as much in need of an enquiry as the man who asked him.",
+        "Strictly speaking, if three beliefs contradict one another when taken together, we know that at least one must go. We do not yet know which. Why abandon the initial definition rather than one of the later concessions? A good reader of a Socratic dialogue should occasionally come to the defence of the unfortunate man being questioned.",
+        "Yet consider how much depends on the discovery in Euthyphro’s case. A man is about to bring his own father to court on the strength of a confidence he can no longer explain. The argument has supplied no verdict on the prosecution. It has given him an excellent reason to think again before proceeding."
+      ]
+    },
+    {
+      "id": "virtue",
+      "title": "Can a person knowingly choose what is worse?",
+      "body": [
+        "In Plato’s Protagoras the common explanation of certain failures of conduct is that pleasure overwhelms our knowledge of what is good. Socrates asks us to consider how the prospect of an immediate pleasure can make a distant pain appear smaller, much as a distant object appears smaller to the eye (351b–358d).",
+        "If the difficulty lies in comparing magnitudes at different distances, the remedy would be an art of measurement. A person who chose the smaller good in the belief that it was greater would have made an intellectual error. The argument makes education central to the improvement of character.",
+        "But suppose I have already made the comparison correctly and still reach for what I judge worse. Is the reach itself evidence that my judgement was never genuine knowledge? Aristotle will return to this problem in his discussion of akrasia, weakness of will. It is worth deciding what evidence we would accept on either side before agreeing that Socrates has explained our conduct."
+      ]
+    },
+    {
+      "id": "city",
+      "title": "When should one disobey?",
+      "body": [
+        "Socrates tells the jury that he would continue to philosophise even if acquittal were offered on condition that he stop. He describes his examination of the Athenians as a service required of him by the god. What use is it to acquire a fortune while giving so little attention to the condition of the person who will spend it (Apology 29c–30b)?",
+        "He gives an example from the rule of the Thirty. Ordered with four others to fetch Leon of Salamis for execution, he went home. Under the democracy he had also opposed an unlawful procedure against the generals after Arginusae (32a–e). The identity of the authority issuing an order could scarcely by itself determine whether the order was just.",
+        "Why, then, does he decline his friends’ offer of escape in the Crito? He first obtains agreement that it is wrong to return injustice for injustice (49a–e). He then imagines the laws of Athens coming to ask him what injury his escape would do them. Anyone who thinks the dialogue recommends unconditional obedience ought to explain how its argument would apply to the order to arrest Leon."
+      ]
+    },
+    {
+      "id": "benefit",
+      "title": "Who has gained from the conversation?",
+      "body": [
+        "After his conviction Socrates discusses death with those who voted for his acquittal. If it is a migration to another place, there will be extraordinary opportunities to question the dead. Among the people he hopes to meet is Palamedes, another man said to have suffered an unjust judgement (Apology 40c–41c).",
+        "One can understand the attraction. How often do we have an opportunity to ask a man whose case we think we understand whether we have judged him fairly? Socrates would like to continue his enquiries even there.",
+        "There is, however, an opportunity for us here. The next time someone succeeds in showing me that I am wrong, will I be as grateful for the service as I expect him to be when I perform it for him? It costs very little to admire Socrates. This is a considerably more demanding way of taking him seriously."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristophanes, Clouds 94–262 and 889–1104. Xenophon, Memorabilia I.1–2 and IV.2.",
+        "Plato, Apology 18a–24b, 28b–33b and 38a–42a. Crito 46b–54d.",
+        "Plato, Euthyphro 5d–11b, Gorgias 457c–458b, Protagoras 351b–358d and Meno 79e–86c.",
+        "Aristotle, Nicomachean Ethics VII.2–3, on knowledge and weakness of will."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Plato, Complete Works, ed. John M. Cooper, associate ed. D. S. Hutchinson (Hackett, 1997).",
+        "Gregory Vlastos, Socrates, Ironist and Moral Philosopher (Cambridge University Press, 1991).",
+        "Hugh H. Benson, Socratic Wisdom. The Model of Knowledge in Plato’s Early Dialogues (Oxford University Press, 2000).",
+        "Debra Nails and S. Sara Monoson, “Socrates”, Stanford Encyclopedia of Philosophy."
+      ]
+    }
+  ],
+  "status": "draft"
+}

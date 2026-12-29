@@ -1,0 +1,105 @@
+{
+  "id": "thales",
+  "name": "Thales",
+  "fullName": "Thales of Miletus",
+  "originalName": "Θαλῆς ὁ Μιλήσιος",
+  "epithet": "",
+  "aliases": [
+    "Thalēs",
+    "DK 11"
+  ],
+  "dates": "6th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Miletus",
+  "deathplace": "",
+  "dk": 11,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Milesian tradition"
+  ],
+  "period": "Archaic Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "First principles",
+    "Water",
+    "Soul",
+    "Ancient cosmology",
+    "Philosophical method"
+  ],
+  "question": "What can we learn about the first principle of things from the testimony of later philosophers?",
+  "summary": "Thales of Miletus occupies a curious position in the history of philosophy. We owe much of his fame as the first philosopher to a man who lived some two centuries after him and who was looking for predecessors in a very particular enquiry. That man was Aristotle.",
+  "body": [
+    "Suppose I tell you that the earth rests on water. Would you be justified in attributing to me the further view that the earth is made of water? I should think you would first ask me whether I believed a ship to be made of the sea on which it sails."
+  ],
+  "sections": [
+    {
+      "id": "aristotle",
+      "title": "Why begin with Thales?",
+      "body": [
+        "In the first book of the Metaphysics Aristotle wants to know in how many senses we can ask why something is the case. One answer points to what the thing is made of. If you ask a sculptor what he has used to make a statue, he may point to a piece of bronze. A rather more ambitious enquirer might ask whether the bronze itself, the sculptor and everything else ultimately have some one underlying nature.",
+        "It is in the course of this enquiry that Aristotle names Thales as the originator of this sort of philosophy and attributes to him the view that the principle is water (DK 11 A12). No securely identifiable sentence from a book by Thales enables us to check how he put the matter himself. The qualification “of this sort” is worth retaining. Aristotle knew perfectly well that the poets before Thales had spoken of the origins of things."
+      ]
+    },
+    {
+      "id": "water",
+      "title": "What does moisture explain?",
+      "body": [
+        "Aristotle ventures a conjecture. Food is moist, seeds contain moisture, and even the heat of living beings depends on nourishment. Perhaps observations such as these led Thales to water. Notice whose conjecture this is. We have considerably better evidence for the answer attributed to Thales than for the argument by which he arrived at it.",
+        "There are at least three claims here worth keeping apart. A plant needs water to live. A plant comes from something moist. A plant, for all its apparent solidity and variety of colour, is fundamentally water. One may grant the gardener the first two claims and still owe the philosopher an explanation of the third. We should very much like to know whether Thales supplied one."
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "What holds up the earth?",
+      "body": [
+        "In his work On the Heavens, Aristotle reports that the earth floats as a piece of wood might (DK 11 A14). Here water plays a quite intelligible role. A heavy body can remain at rest because something beneath it bears its weight.",
+        "Aristotle immediately asks what holds up the water. If the difficulty was to explain why the earth, unsupported, would fall, it appears that we have simply transferred our difficulty to a larger body. Anaximander’s proposal that the earth has no more reason to move in one direction than in another is especially interesting when read beside this objection."
+      ]
+    },
+    {
+      "id": "soul",
+      "title": "A stone with a soul",
+      "body": [
+        "A lodestone moves iron. Aristotle tentatively connects a report that Thales attributed soul to the stone with the idea that soul is a source of motion (DK 11 A22). To someone accustomed to asking whether a soul can think, this may sound absurd. Ask instead how one body can initiate movement in another and the choice of example becomes considerably less odd.",
+        "In another passage Aristotle associates Thales with the thought that all things are full of gods. We might be tempted to combine these remarks into a single theology of living water. Before doing so we ought to ask which ancient witness actually makes that connection. The distance between the two passages leaves room for more than one Thales."
+      ]
+    },
+    {
+      "id": "leisure",
+      "title": "The well and the olive presses",
+      "body": [
+        "Plato has a Thracian servant girl laugh at Thales for falling down a well while looking at the stars. Aristotle tells of a man who anticipated a good olive harvest and secured the available presses in advance. When demand rose, the philosopher could hire them out on his own terms.",
+        "The stories answer different charges. Can the philosopher see what lies at his feet? Can he make money if he cares to? The second story leaves open the more interesting question raised by the first. Even a very profitable astronomer must still decide what is worth looking at."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Metaphysics I.3, 983b6–984a3 (DK 11 A12).",
+        "Aristotle, On the Heavens II.13, 294a28–34 (A14), and On the Soul I.2, 405a19–21 and I.5, 411a7–8 (A22).",
+        "Plato, Theaetetus 174a–b (A9), and Aristotle, Politics I.11, 1259a6–18 (A10)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 11.",
+        "Patricia Curd, “Presocratic Philosophy”, Stanford Encyclopedia of Philosophy, section on the Milesians.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 2.1.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 3–21."
+      ]
+    }
+  ],
+  "status": "draft"
+}

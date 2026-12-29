@@ -1,0 +1,107 @@
+{
+  "id": "pythagoras",
+  "name": "Pythagoras of Samos",
+  "fullName": "",
+  "originalName": "Πυθαγόρας ὁ Σάμιος",
+  "epithet": "",
+  "aliases": [
+    "Pythagoras of Croton",
+    "DK 14"
+  ],
+  "dates": "c. 570–c. 490 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Samos",
+  "deathplace": "",
+  "dk": 14,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Pythagoreanism"
+  ],
+  "period": "Archaic Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Soul",
+    "Transmigration",
+    "Ethics",
+    "Mathematics",
+    "Philosophical communities"
+  ],
+  "question": "What would follow for the way I live if the animal before me could once have been my friend?",
+  "summary": "Pythagoras left Samos for Croton in southern Italy, where a community formed around a distinctive way of life. We can say with some confidence that his name was early associated with the passage of souls from one body to another. It is considerably harder to establish which discoveries in mathematics he made himself.",
+  "body": [
+    "Most pupils meet Pythagoras in the company of a right-angled triangle. One of the earliest Greeks to tell us anything about him introduces us to a decidedly less geometrical figure, a puppy being beaten in the street."
+  ],
+  "sections": [
+    {
+      "id": "puppy",
+      "title": "How does one recognise a soul?",
+      "body": [
+        "Xenophanes tells of a man who intervened to stop a beating because he recognised the soul of a friend in the cries of the animal (DK 21 B7). The ancient source transmitting the verses identifies their subject as Pythagoras. A joke at a philosopher’s expense can be a valuable historical witness. It generally helps if the audience knows what it is supposed to be laughing at.",
+        "There are two quite different marvels here. A human soul has entered the body of a dog. Something about that person has also survived the change in a form which a friend can recognise. The first claim concerns the persistence of a soul. The second raises the problem of how one individual soul differs from another. No surviving explanation from Pythagoras tells us how a voice could settle the matter."
+      ]
+    },
+    {
+      "id": "kinship",
+      "title": "What changes at dinner?",
+      "body": [
+        "Porphyry preserves an account which associates the immortality and successive embodiments of the soul with the kinship of living creatures (DK 14.8a). If the boundaries between species are boundaries which each of us may cross, it becomes much harder to assume that the interests of another animal count for nothing.",
+        "Should we then conclude that Pythagoras abstained from every kind of animal food? Our sources disagree about what he ate and what he prohibited. The implications which we draw from a doctrine and the rules actually observed at Croton are two separate historical questions."
+      ]
+    },
+    {
+      "id": "community",
+      "title": "What did his pupils inherit?",
+      "body": [
+        "In Republic X Plato asks what kind of benefit Homer conferred upon those who associated with him. Pythagoras supplies a telling comparison. Generations after his death people still identified themselves by a Pythagorean manner of living (600a–b). A person could see the effects of his teaching in the habits of a community.",
+        "Heraclitus offers a much less flattering judgement. He counts Pythagoras among those whose great learning failed to give them understanding (DK 22 B40). Read beside Plato, this criticism suggests a man remembered both for the breadth of his enquiries and for the allegiance he commanded. Neither author gives us a syllabus."
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Whose theorem?",
+      "body": [
+        "There is a difference between knowing a relation among the sides of certain right triangles, proving it for every right triangle and being the person after whom a later tradition names it. A useful exercise is to read Euclid’s Elements I.47 and ask which of these historical questions the demonstration actually answers.",
+        "Aristotle speaks of the people he calls Pythagoreans when discussing the principles of number and the ratios of musical concords (Metaphysics I.5). Much of this material belongs to the fifth century. Philolaus gives us a better point of entry into the philosophical use of number than an indiscriminate collection of everything later admirers ascribed to the founder."
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "A philosopher’s second life",
+      "body": [
+        "By the time Porphyry and Iamblichus composed their Lives, Pythagoras had become an exemplary sage for readers deeply engaged with Plato. Their accounts deserve to be read twice, once for the earlier materials they preserve and once for the ideal of philosophy which guided their selection.",
+        "For a Platonist, what would count as proof that a teacher possessed wisdom? A theorem, an argument concerning the soul, or the sort of people his companions became? Plato’s brief remark about Pythagoras suggests that the last of these mattered a great deal."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Xenophanes, DK 21 B7, in Diogenes Laertius VIII.36. Compare Heraclitus, DK 22 B40, and Ion of Chios, DK 36 B4.",
+        "Plato, Republic X, 600a–b. Aristotle, Metaphysics I.5, 985b23–986a26.",
+        "Porphyry, Life of Pythagoras 19 (DK 14.8a). Compare Iamblichus, On the Pythagorean Life.",
+        "Euclid, Elements I.47, for the demonstration of the geometrical proposition."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 14.",
+        "Walter Burkert, Lore and Science in Ancient Pythagoreanism, trans. Edwin L. Minar, Jr. (Harvard University Press, 1972).",
+        "Carl Huffman, “Pythagoras”, Stanford Encyclopedia of Philosophy.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 3.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 87–115."
+      ]
+    }
+  ],
+  "status": "draft"
+}

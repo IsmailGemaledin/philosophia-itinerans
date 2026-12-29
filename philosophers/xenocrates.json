@@ -1,0 +1,32 @@
+{
+  "id": "xenocrates",
+  "name": "Xenocrates",
+  "fullName": "",
+  "originalName": "",
+  "epithet": "",
+  "aliases": [],
+  "dates": "Dates to be added",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": null,
+  "collections": [
+    "graeca",
+    "platonica"
+  ],
+  "schools": [],
+  "period": "",
+  "languages": [],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [],
+  "question": "Entry in preparation.",
+  "summary": "",
+  "body": [],
+  "sections": [],
+  "bibliography": [],
+  "status": "preliminary"
+}

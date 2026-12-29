@@ -1,0 +1,117 @@
+{
+  "id": "parmenides",
+  "name": "Parmenides",
+  "fullName": "Parmenides of Elea",
+  "originalName": "Παρμενίδης ὁ Ἐλεάτης",
+  "epithet": "",
+  "aliases": [
+    "Parmenidēs",
+    "DK 28"
+  ],
+  "dates": "Late 6th–early 5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Elea",
+  "deathplace": "",
+  "dk": 28,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Eleatic tradition"
+  ],
+  "period": "Late Archaic and early Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Being",
+    "Non-being",
+    "Necessity",
+    "Thought",
+    "Cosmology",
+    "Platonic reception"
+  ],
+  "question": "Can we think or speak about what is not?",
+  "summary": "Parmenides wrote a philosophical poem in which a goddess instructs a traveller in the possible routes of enquiry. One route leads to an account of what is as ungenerated, imperishable and unmoving. The goddess then proceeds to describe a world full of generation and movement. A great deal of the interpretation of Parmenides turns on why she does both.",
+  "body": [
+    "You are looking for a book. I ask you which one. You tell me that it is a book which you no longer possess. I can help you look for it. Now suppose you tell me that the object of your search is absolutely nothing. Where would either of us begin?"
+  ],
+  "sections": [
+    {
+      "id": "journey",
+      "title": "Why a journey?",
+      "body": [
+        "The poem begins with horses, a chariot, the daughters of the Sun and the gates of the paths of Night and Day. Justice holds the keys. On the other side a goddess welcomes the traveller and tells him that he must learn both the truth and the opinions of mortals (DK 28 B1).",
+        "This is a curious way of introducing an argument which will rule out movement. Yet the reader is repeatedly asked to travel, to recognise where a road leads and to turn away from an impassable one. When the goddess later tells her pupil to judge the much-contested argument by reasoning (B7), even the recipient of a divine revelation has some work to do."
+      ]
+    },
+    {
+      "id": "routes",
+      "title": "What is the subject of “is”?",
+      "body": [
+        "The goddess distinguishes a way on which it is and cannot fail to be from one on which it is not and must not be (B2). The Greek initially supplies no explicit subject for the verb. If a translation immediately introduces a capitalised entity called Being, it has already answered a question which the reader might reasonably wish to consider.",
+        "The second route offers no object which one could grasp or indicate. This is stronger than the everyday denial that the book is on the table. In the latter case we know what book and what table we are talking about. The difficulty is to make sheer non-being the object of an enquiry.",
+        "A very short verse, B3, associates thinking and being. Does it identify the activity of thinking with being, or say that the same thing is available to thought and to being? The difference is considerable. The second reading places a condition on an intelligible object without implying that my thinking produces its existence."
+      ]
+    },
+    {
+      "id": "birth",
+      "title": "Why could it never have begun?",
+      "body": [
+        "In B8 the goddess asks how what exists could ever have come into being. If we trace its origin to something that is, we have already conceded the existence of something. If we trace it to what is not, we propose an origin we can neither grasp nor state. She then asks a second, remarkably sharp question. What necessity would have made it arise later rather than earlier, beginning from nothing?",
+        "Imagine trying to answer by supplying a favourable circumstance. The time was ripe, something was present to produce the result, or a hindrance had been removed. Each answer gives us something about the earlier situation by which to distinguish it from another. We have abandoned the starting point of absolute nothingness.",
+        "The argument leaves us a task. When a house is built, the stones certainly existed beforehand. Has the house therefore always existed? Empedocles and Anaxagoras will make the distinction between the persistence of ingredients and the appearance of compounds central to their accounts of nature."
+      ]
+    },
+    {
+      "id": "whole",
+      "title": "One, continuous and complete",
+      "body": [
+        "The goddess denies that what-is is more here and less there. It is full of what-is throughout. On what grounds could we draw a division within it? Towards the end of the argument she compares its completeness to the mass of a well-rounded sphere, equally balanced in every direction from the centre (B8.22–49).",
+        "Readers disagree about the force of the comparison. Is the goddess describing the shape of the one existing thing? Or does the figure convey the absence of any deficiency in what genuinely is? Likewise, saying that there is only one thing in existence goes further than saying that anything which truly is must be one and uniform in its nature. Both readings have a long history."
+      ]
+    },
+    {
+      "id": "moon",
+      "title": "Why tell us about the moon?",
+      "body": [
+        "At B8.50 the goddess changes the character of her account. We hear about light and night, the heavens and the generation of living creatures. Two beautiful scraps describe the moon as bearing a light belonging to another and looking continually towards the rays of the sun (B14–15).",
+        "If the second part of the poem were simply a collection of errors, why include so perceptive an observation about borrowed light? One possibility is that the goddess offers the best account available on assumptions which mortals habitually make. Another allows the changing world a different standing from what must be. The remains of the poem make it much easier to pose this question than to settle it."
+      ]
+    },
+    {
+      "id": "plato",
+      "title": "Why Plato returns to Elea",
+      "body": [
+        "In the Sophist a stranger from Elea must explain how a false statement can say anything at all. To say what is false seems to involve saying what is not. The stranger fears that examining his intellectual father’s prohibition may amount to parricide (241d).",
+        "His eventual distinction between otherness and the sheer contrary of being gives us a useful way back into the poem. The statement that the book is not on the table tells us something quite definite. How far, then, does the goddess’s prohibition extend? The answer will determine how much of ordinary discourse a philosopher must give up."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Parmenides, DK 28 B1–3, B6–9, B14–15. See especially B8.5–21 on generation and B8.50–61 on mortal opinions.",
+        "Simplicius, Commentary on Aristotle’s Physics 145.1–146.25, a principal witness to B8.",
+        "Plato, Sophist 237a–239c, 241d–242a and 257b–259b. Compare Plotinus, Enneads V.1.8, on thought and being."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 28.",
+        "Patricia Curd, The Legacy of Parmenides (Princeton University Press, 1998).",
+        "John Palmer, Parmenides and Presocratic Philosophy (Oxford University Press, 2009).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 6.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 49–68."
+      ]
+    }
+  ],
+  "status": "draft"
+}

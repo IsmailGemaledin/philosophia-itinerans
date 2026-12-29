@@ -1,0 +1,105 @@
+{
+  "id": "gorgias",
+  "name": "Gorgias",
+  "fullName": "Gorgias of Leontini",
+  "originalName": "Γοργίας ὁ Λεοντῖνος",
+  "epithet": "",
+  "aliases": [
+    "Gorgias of Leontinoi",
+    "DK 82"
+  ],
+  "dates": "c. 485–c. 380 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Leontini",
+  "deathplace": "",
+  "dk": 82,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Sophists"
+  ],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Rhetoric",
+    "Non-being",
+    "Language",
+    "Persuasion",
+    "Responsibility"
+  ],
+  "question": "If speech cannot put the thing I see before your eyes, how can it have such extraordinary power over you?",
+  "summary": "Gorgias of Leontini came to Athens as an ambassador from Sicily in 427 BCE. A celebrated speaker and teacher, he left us a defence of Helen and a defence of Palamedes. A work on non-being, known through two later accounts, raises a problem which every confident speaker ought to face. How much of what I understand can my words convey to you?",
+  "body": [
+    "A man stands before a jury accused of a crime he did not commit. He alone knows exactly where he was on the night in question. Of all the people in the room, the one who knows the truth may be the least capable of getting it believed."
+  ],
+  "sections": [
+    {
+      "id": "helen",
+      "title": "In defence of Helen",
+      "body": [
+        "The Greeks had excellent literary reasons for blaming Helen for the expedition to Troy. Gorgias undertakes to acquit her. He considers divine necessity, physical force, persuasion by speech and love (Encomium of Helen 6–20). Where the stronger power determines the outcome, how much blame can justly attach to the weaker party?",
+        "The most interesting defence is the one which allows that Helen listened to a man and went with him. We ordinarily distinguish someone dragged away by force from someone talked into going. Gorgias asks how secure that distinction is once we consider what speech can do to a listener."
+      ]
+    },
+    {
+      "id": "drug",
+      "title": "A speech that acts like a drug",
+      "body": [
+        "An audience listening to poetry trembles and weeps over the fortunes of people whose sufferings belong to another time. Different speeches can affect the soul as different drugs affect a body (Helen 8–14). A speaker may relieve fear, produce it or make an otherwise unthinkable course of action appear desirable.",
+        "Consider the position of the reader at the end of the speech. If Gorgias has succeeded in changing our minds about Helen, we have supplied him with evidence of the very power to which he attributes her conduct. He ends by calling the work his plaything. We might wonder how much of the game we have just played for him."
+      ]
+    },
+    {
+      "id": "nothing",
+      "title": "How far can an Eleatic argument take us?",
+      "body": [
+        "On What Is Not survives in reports by Sextus Empiricus and the author of the work conventionally called On Melissus, Xenophanes and Gorgias. Their versions differ. The argument proceeds through three increasingly generous concessions. Nothing is. Grant that something is, and it cannot be known. Grant knowledge as well, and there remains the problem of communicating it.",
+        "Take one argument from the first stage in Sextus’ report. An eternal being would have no beginning and would be unlimited. Where could it be? A place containing it would have to be greater than the unlimited. If it is nowhere, Gorgias concludes, it does not exist. Compare Melissus, for whom being unlimited was a consequence of existence.",
+        "The reader who suspects a parody has a useful task. Which premises belong to the philosophers Gorgias is testing, and which has he added? Even a deliberately mischievous argument can expose an assumption its opponent has left undefended."
+      ]
+    },
+    {
+      "id": "chariots",
+      "title": "What follows from thinking?",
+      "body": [
+        "I can think of chariots racing across the sea. Their appearance in my thought provides no evidence that a race is taking place offshore. So much for the easy passage from being thought to existing.",
+        "The stronger conclusion that no existing thing can be thought needs considerably more work. A person who can imagine a race that never took place may also remember a real one. Finding the distance between these two conclusions is one of the pleasures of reading Gorgias."
+      ]
+    },
+    {
+      "id": "speech",
+      "title": "What reaches the jury?",
+      "body": [
+        "I see a colour. You hear a sound when I name it. The colour has scarcely travelled from my eye into your ear. If successful communication requires the very same object or experience to pass from one person to another, speech looks hopelessly inadequate.",
+        "Return to the defendant. In the Defence of Palamedes the accused can reason about opportunities, motives and the lack of evidence. He cannot give the judges his own experience of innocence. The distinction between producing conviction and imparting knowledge will become central to Plato’s interrogation of rhetoric in the Gorgias."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Gorgias, Encomium of Helen 6–14 and 19–21 (DK 82 B11), and Defence of Palamedes 5–26 and 35 (B11a).",
+        "Sextus Empiricus, Against the Mathematicians VII.65–87 (B3). Compare pseudo-Aristotle, On Melissus, Xenophanes and Gorgias 5–6.",
+        "Plato, Gorgias 449a–455a. Diodorus Siculus, Library of History XII.53, on the embassy."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "“Gorgias”, Internet Encyclopedia of Philosophy.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 14.2.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 222–240."
+      ]
+    }
+  ],
+  "status": "draft"
+}

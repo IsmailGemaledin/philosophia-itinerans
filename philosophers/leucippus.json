@@ -1,0 +1,101 @@
+{
+  "id": "leucippus",
+  "name": "Leucippus",
+  "fullName": "",
+  "originalName": "Λεύκιππος",
+  "epithet": "",
+  "aliases": [
+    "Leukippos",
+    "Leucippus of Miletus",
+    "Leucippus of Abdera",
+    "DK 67"
+  ],
+  "dates": "Active in the mid-5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 67,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Early atomism"
+  ],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Atomism",
+    "The void",
+    "Necessity",
+    "Motion",
+    "Plurality"
+  ],
+  "question": "If empty space is nothing, how can there be room for anything to move?",
+  "summary": "Leucippus is generally credited with the beginnings of Greek atomism. He accepted a striking premise of the Eleatic argument against motion and turned it into an argument for the existence of the void. He also proposed that the enduring realities of which ordinary bodies are composed are too small for us to see.",
+  "body": [
+    "There is nothing in the room. Very well, bring in the chairs. On second thoughts, what an odd recommendation that is. The one feature of the room which makes it especially suitable for the chairs is precisely what I have described as nothing."
+  ],
+  "sections": [
+    {
+      "id": "name",
+      "title": "What can we attribute to Leucippus?",
+      "body": [
+        "Ancient accounts disagree about whether Leucippus came from Miletus, Elea or Abdera. They also tend to present his doctrines alongside those of Democritus. Aristotle is particularly valuable because he sometimes singles out Leucippus when explaining what problem the theory was devised to solve.",
+        "It would therefore be unwise to give Leucippus every argument for which we possess good evidence about Democritus. The account of motion in On Generation and Corruption I.8 and the report of the formation of worlds in Diogenes Laertius give us a reasonably substantial starting point even with this restriction."
+      ]
+    },
+    {
+      "id": "void",
+      "title": "An Eleatic premise",
+      "body": [
+        "Melissus argued that without empty space there could be no motion. There is no empty space, since what is empty would be nothing. Hence there is no motion. A person looking for the precise point of disagreement might expect Leucippus to have denied the first sentence.",
+        "According to Aristotle, he accepted it (DK 67 A7). Motion occurs. If it requires a void, there must be a void. The two philosophers share a conditional statement and disagree about which of the remaining claims is more secure.",
+        "The provocative assertion that what-is-not is no less than what-is becomes intelligible in this setting. A gap contains no solid body. It does not follow that there is no gap. Take away the gaps from the atomist’s world and you take away the conditions under which its bodies can move and be distinct."
+      ]
+    },
+    {
+      "id": "letters",
+      "title": "What can change if the atoms cannot?",
+      "body": [
+        "The Greek atomos means uncuttable or indivisible. The full bodies are infinitely numerous, differ in shape and travel through the void. They can come together and become entangled without losing their individual identities. Their separation destroys a compound while leaving its constituents available for another combination.",
+        "Aristotle illustrates the account he attributes to Leucippus and Democritus by means of letters (Metaphysics I.4). A and N differ in shape. AN differs from NA in order. A letter can also be turned into another configuration by a change of position. How many different words could we write without once altering the alphabet?",
+        "The comparison suggests a difficulty as well as a solution. Inventory all the letters on a page and we shall still want to know their order. The atomist owes an account of the processes by which the bodies get into the arrangements we actually observe."
+      ]
+    },
+    {
+      "id": "necessity",
+      "title": "How can a world come together?",
+      "body": [
+        "Diogenes Laertius describes bodies moving together into a great void, forming a vortex, colliding and sorting themselves out (A1). A world is one product of this process. The whole within which worlds arise and perish is vastly more extensive than any particular world.",
+        "A sentence attributed to Leucippus connects everything that happens with a reason and necessity (B2). What sort of reason? The order produced by a sieve is intelligible once we know the sizes of the openings and of the things being shaken. We need scarcely suppose that each grain understands where it ought to land. An account of why an arrangement occurs can leave quite open the question of what good it serves."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, On Generation and Corruption I.8, 324b35–325a36 (DK 67 A7), and Metaphysics I.4, 985b4–20.",
+        "Diogenes Laertius IX.30–33 (A1), on the origins of worlds.",
+        "Simplicius, Commentary on Aristotle’s Physics 28.4–26 (A8). Aëtius I.25.4 (B2)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "C. C. W. Taylor, The Atomists, Leucippus and Democritus. Fragments (University of Toronto Press, 1999).",
+        "Sylvia Berryman, “Leucippus”, Stanford Encyclopedia of Philosophy.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 10.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 164–193."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "hippon",
+  "name": "Hippon",
+  "fullName": "",
+  "originalName": "Ἵππων",
+  "epithet": "",
+  "aliases": [
+    "Hippo",
+    "Hippon of Samos",
+    "Hippon of Croton",
+    "Hippon of Rhegium",
+    "DK 38"
+  ],
+  "dates": "Active in the mid-5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 38,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Moisture",
+    "Soul",
+    "Ancient biology",
+    "Water",
+    "Explanation"
+  ],
+  "question": "If every living thing needs moisture, have we discovered what life is or only a condition of its existence?",
+  "summary": "Hippon was a Greek natural philosopher with a particular interest in generation, sensation and the development of living things. His ancient critics had very little patience with his choice of water as a principle. The fragments and reports give us a welcome opportunity to judge some of his arguments for ourselves.",
+  "body": [
+    "A gardener can kill a plant by failing to water it. If he tells us that the plant lived by moisture, we shall probably agree. If he adds that the soul of the plant was water, we may wish to detain him a little longer."
+  ],
+  "sections": [
+    {
+      "id": "aristotle",
+      "title": "A philosopher Aristotle nearly left out",
+      "body": [
+        "In the very passage of the Metaphysics which secured Thales his place at the beginning of so many histories of philosophy, Aristotle dismisses Hippon with a remark about the poverty of his thought (DK 38 A7). This is an extraordinarily effective way of ensuring that two men associated with water receive quite different amounts of attention.",
+        "Even Hippon’s city is uncertain. Samos, Croton, Rhegium and Metapontum all have a place in the tradition. A report that the comic poet Cratinus made fun of him helps place him in the intellectual life of the fifth century. The reputation for impiety which followed him tells us something about his reception. It supplies no detailed account of his theology."
+      ]
+    },
+    {
+      "id": "seed",
+      "title": "What does the seed explain?",
+      "body": [
+        "In his treatise On the Soul, Aristotle takes Hippon more seriously. The seed of living things is moist. Hippon connects the soul with this generative material and objects to identifying it with blood on the ground that seed is not blood (A10).",
+        "Why look to seed at all? If we want to know what enables an animal to live, it seems reasonable to examine what passes from a living parent to the beginning of a new animal. This is an intelligible research question even if we doubt that the relevant power can be identified with the most conspicuous quality of the material.",
+        "There is also a logical difficulty. The material from which an animal develops may have a property without that property explaining the animal’s life. How much moisture could we remove before generation failed? Would an equal quantity of moisture from some other source do as well?"
+      ]
+    },
+    {
+      "id": "sensation",
+      "title": "A particular kind of moisture",
+      "body": [
+        "A medical account in the anonymous London papyrus associates sensation and life with a moisture proper to the organism (A11). Dryness and loss of sensitivity in old age enter the argument. The report also mentions changes in the condition of this moisture through excess heat or cold.",
+        "The qualification “proper to the organism” matters. A wet stone does not acquire sensation in the rain. If a particular disposition of moisture is required, the explanatory burden falls increasingly upon what distinguishes that disposition. A simple answer to the question about life has begun to generate much more specific questions about bodies."
+      ]
+    },
+    {
+      "id": "wells",
+      "title": "Where does drinking water come from?",
+      "body": [
+        "A scholium on Homer preserves an argument attributed to Hippon which takes us away from physiology. The sea extends deeper than the wells from which we drink. Hippon uses the relative depths to argue that the sea supplies our drinking water (B1).",
+        "Grant the observation about depth. It still leaves us with two excellent questions. How does the water get from the sea to a higher well, and what becomes of the salt? The little argument is valuable precisely because we can put a finger on what the observation establishes and what an explanation of the proposed connection would still have to supply."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Metaphysics I.3, 984a3–5 (DK 38 A7), and On the Soul I.2, 405b1–5 (A10).",
+        "Anonymus Londiniensis XI.22 ff. (A11), on moisture, health and sensation.",
+        "Scholium on Homer, Iliad XXI.195 (B1), on wells and the sea. See also A1–3 on Hippon’s origins and reception."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 38.",
+        "“Hippon”, Oxford Classical Dictionary."
+      ]
+    }
+  ],
+  "status": "draft"
+}

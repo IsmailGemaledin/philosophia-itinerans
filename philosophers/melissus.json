@@ -1,0 +1,99 @@
+{
+  "id": "melissus",
+  "name": "Melissus of Samos",
+  "fullName": "",
+  "originalName": "Μέλισσος ὁ Σάμιος",
+  "epithet": "",
+  "aliases": [
+    "Melissos",
+    "DK 30"
+  ],
+  "dates": "Active in the mid-5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Samos",
+  "deathplace": "",
+  "dk": 30,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Eleatic tradition"
+  ],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Being",
+    "Monism",
+    "Infinity",
+    "The void",
+    "Motion"
+  ],
+  "question": "If there were many real things, would each of them have to be as unchanging as the One?",
+  "summary": "Melissus of Samos argued in prose that what exists is one, eternal, unlimited and motionless. His account differs from that of Parmenides in ways which matter for the later history of philosophy. In particular, his argument against empty space gives the atomists a remarkably clear statement of the difficulty they have to overcome.",
+  "body": [
+    "If you wished to give an example of something lasting, you might point to a piece of iron. Melissus invites you to consider what happens to iron simply through the repeated touch of a finger."
+  ],
+  "sections": [
+    {
+      "id": "time",
+      "title": "Did it ever begin?",
+      "body": [
+        "The Samian traditionally identified with the commander who opposed the Athenians in the 440s BCE starts his argument from a prohibition familiar to readers of Parmenides. If something came into being, what was there before it? If there had been nothing, nothing could have arisen from it (DK 30 B1).",
+        "This line of reasoning is most persuasive when the subject is the whole of what exists. A ship can come into existence because there was wood and there were shipbuilders. When we ask about the coming into existence of absolutely everything, we have deprived ourselves of the resources used in the ordinary explanation.",
+        "Melissus explicitly says that what is always was and always will be. Compare the insistence in Parmenides B8 on what is now, all together. The relation between eternity and the passage of time is already a question on which it is unsafe to speak of a single Eleatic doctrine."
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Does everlasting mean boundless?",
+      "body": [
+        "Something which has always existed has no first moment. Does it follow that it has no outer edge? Melissus moves from the absence of beginning and end to what is unlimited in magnitude (B2–3). The transition has troubled readers since antiquity.",
+        "Imagine an everlasting ball. Nothing in the description so far prevents us from giving its radius. To rule it out one needs a reason why a spatial limit would require something else beyond it. Melissus’ subsequent argument that two beings would limit one another helps us see why he is interested in precisely this possibility (B5–6)."
+      ]
+    },
+    {
+      "id": "void",
+      "title": "Where would anything go?",
+      "body": [
+        "What is empty, Melissus argues, would be nothing. Nothing cannot be. But if everything is full, into what could a moving body withdraw? There is nowhere for it to go (B7).",
+        "Try to answer that the neighbouring body can make way. Melissus can ask what makes room for that body. One might try a simultaneous circular exchange of places or question the identification of emptiness with sheer nothing. The second response takes us very close to the vocabulary of Leucippus."
+      ]
+    },
+    {
+      "id": "iron",
+      "title": "A concession to the pluralist",
+      "body": [
+        "Suppose there really are many things, among them iron, gold, water and fire. If they genuinely are what we judge them to be, Melissus argues, each must retain its nature. Yet the same witnesses, our eyes and ears, tell us that hot things grow cold and even hard iron wears away (B8).",
+        "Why trust the senses when they announce the reality of these things and disregard them when they announce their alteration? Melissus concludes that the plurality they disclose cannot stand. A later philosopher might grant the argument against iron and propose instead many enduring constituents too small to see.",
+        "There is one more difficulty for the reader. B9 appears to deny body to the One because thickness would involve parts. How is this to be combined with unlimited magnitude? Anyone confident that Melissus simply imagined an enormous solid object ought to begin with this passage."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Melissus, DK 30 B1–3, B5–9. See especially Simplicius, Commentary on Aristotle’s On the Heavens 558.19–559.12, for B8.",
+        "Aristotle, Physics I.3, 186a, and On Generation and Corruption I.8, 325a.",
+        "Plutarch, Pericles 26, on the Samian command."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 30.",
+        "For comparison, Parmenides, DK 28 B8, and Leucippus, DK 67 A7.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 11.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 82–86."
+      ]
+    }
+  ],
+  "status": "draft"
+}

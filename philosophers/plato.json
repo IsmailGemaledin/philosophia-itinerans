@@ -1,0 +1,13 @@
+{
+    "id": "plato",
+    "name": "Plato",
+    "dates": "c. 428–348 BCE",
+    "collections": [
+      "graeca",
+      "platonica"
+    ],
+    "question": "What makes many beautiful things beautiful?",
+    "aliases": [
+      "Πλάτων"
+    ]
+  }

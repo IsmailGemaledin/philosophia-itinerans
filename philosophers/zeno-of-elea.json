@@ -1,0 +1,108 @@
+{
+  "id": "zeno-of-elea",
+  "name": "Zeno of Elea",
+  "fullName": "",
+  "originalName": "Ζήνων ὁ Ἐλεάτης",
+  "epithet": "",
+  "aliases": [
+    "Zenon of Elea",
+    "Zēnōn",
+    "DK 29"
+  ],
+  "dates": "Born c. 490 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Elea",
+  "deathplace": "",
+  "dk": 29,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Eleatic tradition"
+  ],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Infinity",
+    "Motion",
+    "Plurality",
+    "Continuity",
+    "Dialectic"
+  ],
+  "question": "At which step in a perfectly reasonable description of a race do we make it impossible for the faster runner to win?",
+  "summary": "Zeno of Elea became famous for arguments that start with the assumptions of his opponents and lead them somewhere they have no wish to go. The surviving pieces of his own prose concern plurality. We owe the familiar puzzles about motion largely to Aristotle, who wanted to answer them.",
+  "body": [
+    "It is sometimes said that one can refute Zeno by getting up and walking across the room. One can certainly cross the room. I doubt that Zeno, who seems to have travelled considerably further than that, required a demonstration."
+  ],
+  "sections": [
+    {
+      "id": "book",
+      "title": "Whose thesis is being defended?",
+      "body": [
+        "In Plato’s Parmenides a young Socrates has just heard Zeno read from a book. He thinks he has caught the author saying in a roundabout fashion what Parmenides had said more directly. Parmenides says that what is is one. Zeno says that it cannot be many. Has anything been gained?",
+        "Plato’s Zeno replies that the book was a youthful defence of Parmenides against those who ridiculed the consequences of his position (127d–128e). Let us grant the critics their plurality and see what follows. The dramatic setting is Plato’s. The method is recognisable in the surviving fragments."
+      ]
+    },
+    {
+      "id": "many",
+      "title": "How many things are there?",
+      "body": [
+        "If there are many things, there must be just as many as there are, neither more nor fewer. Zeno concludes that they are limited in number. Yet between any two there will be others, and between these still others. They must therefore be unlimited (DK 29 B3).",
+        "Try the argument on two books. Why must there be another book between them? Perhaps the relevant third thing is the surface or interval by which they are distinguished. But the argument would then require us to count surfaces or intervals among the original things. A defence of plurality must explain what counts as a unit and how two units are distinguished.",
+        "The first half also deserves scrutiny. Does being a definite collection imply having finitely many members? The even numbers are perfectly well specified. For any one of them we can name a larger. Which of Zeno’s assumptions is the defender of plurality prepared to surrender?"
+      ]
+    },
+    {
+      "id": "race",
+      "title": "Achilles and the tortoise",
+      "body": [
+        "Give the tortoise a lead of ten metres. Let Achilles run at ten metres a second and the tortoise at one. In the first second Achilles reaches its starting point. The tortoise has advanced a metre. In the next tenth of a second he covers that metre. It has advanced another tenth of a metre.",
+        "At every stage specified by this procedure the tortoise is ahead. It is tempting to conclude that it is ahead at every instant. But what reason have we to think that the procedure singles out every instant of the race?",
+        "The intervals of time add up to 1 + 1/10 + 1/100 + … seconds. Their sum is 10/9 seconds. At that time each runner is 100/9 metres from Achilles’ starting point. No last interval in our list ends with their meeting. There is nevertheless a perfectly definite time at which they meet."
+      ]
+    },
+    {
+      "id": "halves",
+      "title": "Does the sum settle everything?",
+      "body": [
+        "In the related argument called the Dichotomy one must cover half a distance, half the remainder and so on. The sum shows why infinitely many successively shorter intervals need not require infinitely much time. A further question concerns what the runner has actually done. Has he performed infinitely many separate tasks?",
+        "Aristotle distinguishes the possibility of dividing a continuous run wherever we please from its being composed of a completed collection of distinct runs. We introduce a division by deciding to mark the midpoint. The athlete need hardly break his stride to oblige us."
+      ]
+    },
+    {
+      "id": "arrow",
+      "title": "What happens in an instant?",
+      "body": [
+        "The flying arrow occupies a space equal to itself at any given instant. In that instant it travels no distance. Put together as many such instants as you please and it is hard to see where any movement could enter (A27).",
+        "A photograph of the arrow will give us its position. It cannot by itself establish that the arrow is at rest. For that we should want to know whether the position stays the same over an interval. Why, then, grant the initial inference from occupying a place at an instant to resting there? This puzzle concerns what it means to move. Adding up the distances in a race leaves it virtually untouched."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Parmenides 127a–128e.",
+        "Simplicius, Commentary on Aristotle’s Physics 139–141 (DK 29 B1–3).",
+        "Aristotle, Physics VI.9, 239b5–240a18 (A25–28), and VIII.8, 263a–b."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 29.",
+        "“Zeno’s Paradoxes”, Stanford Encyclopedia of Philosophy.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 7.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 69–81."
+      ]
+    }
+  ],
+  "status": "draft"
+}

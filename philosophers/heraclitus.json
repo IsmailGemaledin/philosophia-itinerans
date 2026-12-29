@@ -1,0 +1,105 @@
+{
+  "id": "heraclitus",
+  "name": "Heraclitus",
+  "fullName": "Heraclitus of Ephesus",
+  "originalName": "Ἡράκλειτος ὁ Ἐφέσιος",
+  "epithet": "",
+  "aliases": [
+    "Herakleitos",
+    "Heraclitus of Ephesos",
+    "DK 22"
+  ],
+  "dates": "Active c. 500 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Ephesus",
+  "deathplace": "",
+  "dk": 22,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Late Archaic and early Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Logos",
+    "Unity of opposites",
+    "Change",
+    "Fire",
+    "Knowledge"
+  ],
+  "question": "How can opposing tendencies form a unity?",
+  "summary": "Heraclitus of Ephesus wrote about a common order which people encounter every day and seldom understand. A river, a bow, a road and a drink which separates when we leave it alone all have something to teach us about the ways in which things hold together.",
+  "body": [
+    "Let us suppose that you and I wished to preserve a river exactly as it is. We build two dams to prevent a single drop of water from escaping or entering. Have we been particularly successful in preserving our river?"
+  ],
+  "sections": [
+    {
+      "id": "river",
+      "title": "Which river?",
+      "body": [
+        "We are usually introduced to Heraclitus by being told that one cannot step twice into the same river. Plato already associates him with a version of this thought in the Cratylus (402a). But look at the wording of the fragment most often accepted as his own (DK 22 B12). Heraclitus speaks of people stepping into the same rivers and of different waters flowing upon them.",
+        "The sameness of the river has survived the sentence. Indeed, the arrival of fresh water may be precisely what enables us to continue speaking of a river. A similar thought occurs in a very homely observation about the kykeōn, a mixed drink whose ingredients come apart unless one stirs it (B125).",
+        "There is a large difference between saying that nothing is ever the same and saying that some things can remain the same only by changing. The second thought gives us a reason to enquire into the kinds of change on which a particular unity depends."
+      ]
+    },
+    {
+      "id": "bow",
+      "title": "What the bow conceals",
+      "body": [
+        "A bow hanging on a wall may be perfectly still. Yet try to detach the string. The wood tends to straighten and the string holds it bent. Abolish the opposition and you have also abolished the readiness of the bow to shoot.",
+        "Heraclitus compares the agreement of what is at variance with itself to the fitting together of a bow and a lyre (B51). The word harmonia can suggest a joining or fitting as well as a musical concord. That a hidden fitting should be stronger than an obvious one (B54) becomes easier to appreciate when we have actually tried to unstring the bow."
+      ]
+    },
+    {
+      "id": "road",
+      "title": "How many senses of opposition?",
+      "body": [
+        "The road uphill and the road downhill are one (B60). There is no contradiction in my having to climb the very road you descend. The difference depends upon which way we are travelling. Likewise the sea can sustain fish and be unfit for us to drink (B61).",
+        "We would lose something, however, if we used this solution for every fragment. The opposed tendencies of the bow do not disappear once we specify the traveller’s point of view. And when the waking man falls asleep, the opposition involves a transition in time (B88). Heraclitus makes us do some of the work of distinguishing these cases."
+      ]
+    },
+    {
+      "id": "logos",
+      "title": "Why listen to an account everyone already encounters?",
+      "body": [
+        "In the opening fragment people fail to comprehend the logos even after hearing it. Elsewhere Heraclitus asks his hearers to attend to the logos rather than to his person and to agree that all things are one (B1, B50). The word can refer to an account, and the account purports to disclose something common to the things it describes.",
+        "If a river, a drink and a bow can exhibit intelligible forms of unity, the reader has some means of testing what the writer says. Memorising a large number of reports will scarcely suffice. Heraclitus’ complaint against the learning of Pythagoras and Xenophanes begins to make sense here (B40)."
+      ]
+    },
+    {
+      "id": "fire",
+      "title": "What does gold have to do with fire?",
+      "body": [
+        "The world is described as an ever-living fire kindling and going out in measures (B30). Another fragment compares the exchange of all things for fire and fire for all things with the exchange of goods for gold and gold for goods (B90).",
+        "What do two very different objects have in common when each sells for a piece of gold? They need contain no gold whatever. The comparison leaves room for disagreement about the physical role of fire, but it directs our attention to something that the familiar slogan about universal flux leaves out. Exchanges have proportions. The next question is what keeps the measure."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Heraclitus, DK 22 B1–2, B12, B30–31, B40, B50–51, B54, B60–61, B88, B90 and B125.",
+        "Plato, Cratylus 402a. Compare Plutarch, On the E at Delphi 392B (DK 22 B91).",
+        "Hippolytus, Refutation IX.9, on the logos and the bow."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 22.",
+        "Charles H. Kahn, The Art and Thought of Heraclitus (Cambridge University Press, 1979).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 5.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 32–48."
+      ]
+    }
+  ],
+  "status": "draft"
+}

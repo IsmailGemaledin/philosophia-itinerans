@@ -1,0 +1,96 @@
+{
+  "id": "xenophanes",
+  "name": "Xenophanes of Colophon",
+  "fullName": "",
+  "originalName": "Ξενοφάνης ὁ Κολοφώνιος",
+  "epithet": "",
+  "aliases": [
+    "Xenophanēs",
+    "DK 21"
+  ],
+  "dates": "c. 570–c. 475 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Colophon",
+  "deathplace": "",
+  "dk": 21,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Archaic Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Philosophy of religion",
+    "Anthropomorphism",
+    "Knowledge",
+    "Poetry",
+    "Natural philosophy"
+  ],
+  "question": "If horses could draw their gods, whose likeness would we find in their temples?",
+  "summary": "Xenophanes was a travelling poet from Colophon who made the Greeks’ accounts of their gods a subject of philosophical enquiry. His criticisms have proved so memorable that we sometimes forget how difficult it is to reconcile his own positive theology with what he says about the limits of human knowledge.",
+  "body": [
+    "A man describes a god to you in considerable detail. You ask how he came to know what a god looks like. He replies that he has seen a picture. Undoubtedly he has. The difficulty is to discover what the painter has seen."
+  ],
+  "sections": [
+    {
+      "id": "poet",
+      "title": "Who deserves a seat of honour?",
+      "body": [
+        "In one of his elegies Xenophanes complains about the honours a city confers upon a victorious athlete. An excellent boxer will scarcely improve its laws or fill its storehouses (DK 21 B2). The poet thinks his own wisdom of greater use to the city. We can smile at the interested party who proposes this reform and still ask what a community teaches its children by the choice of its heroes.",
+        "Homer and Hesiod had great educational authority. What, then, were the Greeks learning from stories in which the gods steal, deceive one another and commit adultery (B11–12)? Even a painter who got the anatomy of a god exactly right might be guilty of a more serious misrepresentation of divine character."
+      ]
+    },
+    {
+      "id": "images",
+      "title": "The painter and his horse",
+      "body": [
+        "Different peoples give their gods the physical characteristics familiar among themselves (B16). Xenophanes extends the comparison. Give horses and cattle the ability to draw and the resulting divine portraits will look remarkably equine and bovine (B15).",
+        "An objection immediately presents itself. One of these portraits could, by coincidence, be accurate. What the argument exposes is the unreliability of the procedure. We can predict the result simply by looking at the artist, before we have learnt a single thing about the subject.",
+        "Xenophanes is quite capable of turning this method of enquiry on the heavens. What the Greeks call Iris, the divine messenger, he describes as a cloud displaying several colours (B32). To explain the appearance of a rainbow we might begin by attending to what we see."
+      ]
+    },
+    {
+      "id": "one",
+      "title": "One god among gods?",
+      "body": [
+        "A famous line speaks of one god greatest among gods and men, unlike mortals in body and thought (B23). The singular has delighted readers looking for an early Greek monotheist. The plural in the very same line should give them pause. It may be a traditional formula, or it may allow for other divinities.",
+        "The other verses are philosophically more informative. This god sees, thinks and hears as a whole, remains where he is and moves things by thought without effort (B24–26). Why should a being capable of affecting things by thought go travelling from place to place like a messenger? The criticism of poetry has issued in an argument about what divine agency requires."
+      ]
+    },
+    {
+      "id": "knowledge",
+      "title": "Accidentally telling the truth",
+      "body": [
+        "Suppose the painter really did chance upon the likeness of a god. How would he know that he had done so? Fragment B34 allows for just such a gap between giving a true account and knowing that one has given it. It applies the difficulty to talk of the gods and to Xenophanes’ own enquiries about the world.",
+        "Another fragment says that human beings discover better things by searching over time (B18). Better by what criterion? We may at least learn that one reason for a belief was a bad one. The man who has recognised himself in his painted god has already learnt something, even if he still cannot paint a better portrait."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Xenophanes, DK 21 B2, B8, B11–16, B18, B23–26, B32 and B34–35.",
+        "Clement of Alexandria, Stromata V.109–110 and VII.22, on the making of divine images.",
+        "Sextus Empiricus, Against the Mathematicians VII.49 and 110, on knowledge and opinion."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 21.",
+        "J. H. Lesher, Xenophanes of Colophon. Fragments (University of Toronto Press, 1992).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 4.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 22–31."
+      ]
+    }
+  ],
+  "status": "draft"
+}

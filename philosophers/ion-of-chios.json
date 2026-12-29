@@ -1,0 +1,95 @@
+{
+  "id": "ion-of-chios",
+  "name": "Ion of Chios",
+  "fullName": "",
+  "originalName": "Ἴων ὁ Χῖος",
+  "epithet": "",
+  "aliases": [
+    "Ion the tragedian",
+    "DK 36"
+  ],
+  "dates": "c. 490–c. 422 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Chios",
+  "deathplace": "",
+  "dk": 36,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Excellence",
+    "Fortune",
+    "Wisdom",
+    "Agency",
+    "Pythagoreanism"
+  ],
+  "question": "If wisdom and good fortune can produce the same result, how can we tell a wise man from a lucky one?",
+  "summary": "Ion of Chios wrote tragedies, lyric poetry and prose accounts of people he had encountered. Among the few remains of his philosophical writing is the opening of a work known as the Triagmos. It associates excellence with three things, understanding, power and fortune.",
+  "body": [
+    "Two captains bring their ships safely into harbour. The first knows the coast intimately. The second has been asleep at the helm and owes his passengers’ lives to a very favourable wind. To the relatives waiting on shore the two achievements may look much the same."
+  ],
+  "sections": [
+    {
+      "id": "three",
+      "title": "Why three?",
+      "body": [
+        "In a passage preserved by the lexicographer Harpocration, Ion announces that all things are three, neither more nor fewer. He proceeds to give a triad for the excellence of each thing, synesis, kratos and tychē (DK 36 B1). We might render them understanding, power and fortune.",
+        "It is an exceptionally ambitious opening for a work of which we possess so little. The announcement seems to concern everything. The illustration concerns what makes something excellent. Even if we succeeded in showing that every successful action required these three conditions, we would still owe Ion an account of the step from successful action to the structure of everything."
+      ]
+    },
+    {
+      "id": "power",
+      "title": "The powerless navigator",
+      "body": [
+        "Give our first captain a crew which refuses to obey him or a rudder that no longer responds. He may know better than anyone else on board what has to be done and have no power to do it. Repair the rudder and restore his authority. A storm can still throw the ship against the rocks.",
+        "The example is ours. It suggests one attraction of Ion’s list. We can vary each circumstance while leaving the others in place. We can also begin to see a difficulty. Has the excellent captain ceased to be excellent when the storm sinks his ship? Perhaps we have been sliding between the excellence of a person and the success of an undertaking."
+      ]
+    },
+    {
+      "id": "fortune",
+      "title": "Recognising wisdom after the event",
+      "body": [
+        "Plutarch preserves a further remark of Ion’s about the likeness of the results produced by two very unlike causes, fortune and wisdom (B3). This time the question concerns our judgement as spectators. From the fact that a decision turned out well, what can we infer about the person who made it?",
+        "Ask the captain, before he sails, why he has chosen this route and what he intends to do if the wind changes. The answer gives us evidence of a kind which even a perfect landing cannot supply. Ion’s two brief remarks invite a distinction between the conditions for success and the evidence by which we recognise competence."
+      ]
+    },
+    {
+      "id": "pythagoras",
+      "title": "An awkward witness to Pythagoras",
+      "body": [
+        "Ion reports that Pythagoras attributed some compositions of his own to Orpheus (B2). In an elegy on Pherecydes he entertains the thought of a happy existence for the dead man’s soul, with a qualification about whether Pythagoras really possessed the wisdom attributed to him (B4).",
+        "Is the qualification reverent or mischievous? A few lines do not decide. Ion’s interest in groups of three is sometimes brought into relation with Pythagoreanism. It would be a little too fortunate for the historian if a fondness for the number three were enough to establish membership of a school."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Harpocration, entry on Ion, preserving the opening of the Triagmos (DK 36 B1).",
+        "Diogenes Laertius VIII.8 (B2) and I.119–120 (B4).",
+        "Plutarch, On the Fortune of the Romans 316D, and Table Talk VIII.1 (B3)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 36.",
+        "Victoria Jennings and Andrea Katsaros, eds., The World of Ion of Chios (Brill, 2007).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 3, text 4.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 87–115, text T4."
+      ]
+    }
+  ],
+  "status": "draft"
+}

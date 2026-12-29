@@ -1,0 +1,107 @@
+{
+  "id": "protagoras",
+  "name": "Protagoras",
+  "fullName": "Protagoras of Abdera",
+  "originalName": "Πρωταγόρας ὁ Ἀβδηρίτης",
+  "epithet": "",
+  "aliases": [
+    "Protagoras of Abdera",
+    "DK 80"
+  ],
+  "dates": "c. 490–c. 420 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Abdera",
+  "deathplace": "",
+  "dk": 80,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Sophists"
+  ],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Relativism",
+    "Knowledge",
+    "Education",
+    "Political philosophy",
+    "Sophists"
+  ],
+  "question": "If each of us is the measure of what is true, what can a teacher possibly teach us?",
+  "summary": "Protagoras of Abdera offered instruction in the conduct of private and public affairs. His claim that the human being is the measure of all things raises a particularly embarrassing question for a man who charged for his teaching. In what respect was his judgement better than that of the young man who paid him?",
+  "body": [
+    "Open a window. I ask you to close it because the wind is cold. You tell me that it is quite pleasant. We might quarrel for some time before realising that we have yet to contradict one another."
+  ],
+  "sections": [
+    {
+      "id": "measure",
+      "title": "What does a human being measure?",
+      "body": [
+        "Protagoras makes the human being the measure of all things (DK 80 B1). But what exactly do we measure? The Greek word hōs in the rest of the sentence can suggest two readings. We might decide whether something is at all, or we might determine how it is. Deciding whether there is a wind and deciding how cold it is are different undertakings.",
+        "Does the claim concern the human species, with its particular capacities and limitations? Or does it concern each of us individually? In the Theaetetus Plato’s Socrates develops the second possibility. The same wind is cold for the person who feels cold and otherwise for the person who does not (151e–152c).",
+        "A perfectly accurate account of how I feel need not make me an expert on the weather. If I now predict that the harbour will freeze by morning, can my prediction be treated in the same way as my present discomfort? The extension from perception to judgement is where the trouble begins."
+      ]
+    },
+    {
+      "id": "teacher",
+      "title": "The defence Plato gives his opponent",
+      "body": [
+        "In a remarkable passage Socrates speaks on behalf of the dead Protagoras (166a–168c). The sick man tastes bitterness where the healthy man tastes sweetness. A physician changes the patient’s condition so that things appear differently to him. The defence grants the patient his experience while making room for the physician’s expertise.",
+        "The educator can claim something similar. By means of speech he can bring a pupil or even a city from a worse condition into a better one. We now have a reason to pay him. We also have a new question. Who measures what is better, particularly when the pupil and the teacher disagree about the benefit?"
+      ]
+    },
+    {
+      "id": "city",
+      "title": "Why everyone gets a say",
+      "body": [
+        "In the dialogue Protagoras, Socrates points out that the Athenians call upon specialists when they want a ship built, yet allow all sorts of citizens to advise them on public affairs. If political excellence can be taught, why do they make so little effort to identify the experts?",
+        "Plato’s Protagoras replies with a myth. The specialised crafts are distributed unevenly. A single craftsman can serve many people. Justice and a sense of shame, by contrast, must be shared widely if a city is to exist at all (320c–322d).",
+        "There is a lovely answer to the educational difficulty a little later. Who taught the children of Athens to speak Greek? One struggles to name a teacher precisely because everyone has been teaching them. A general competence acquired in this fashion is perfectly compatible with some people becoming much better speakers than others."
+      ]
+    },
+    {
+      "id": "opposition",
+      "title": "Can the measure refute itself?",
+      "body": [
+        "An ancient report credits Protagoras with the practice of setting opposed arguments against one another (A1). Plato offers him a formidable opponent. Most people believe that some people are wrong. If every judgement is true, what are we to do with the judgement that Protagoras is mistaken (Theaetetus 170a–171d)?",
+        "The reply that it is true for his critics and false for him may preserve a strictly relative claim. It also makes it difficult to see why his critics should accept the doctrine. The question of what Protagoras can consistently say is distinct from the question of what he can persuade another person to accept."
+      ]
+    },
+    {
+      "id": "gods",
+      "title": "What a lifetime permits",
+      "body": [
+        "Concerning the gods Protagoras says that he is unable to know whether they exist or what they are like. He gives two obstacles, the obscurity of the matter and the brevity of a human life (B4).",
+        "The second obstacle is easily passed over. An enquiry might exceed the time available to an individual even if its subject were intelligible. Here the human being who measures things has himself been measured, in years."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Protagoras, DK 80 B1 and B4, with Diogenes Laertius IX.51–53 (A1).",
+        "Plato, Theaetetus 151e–152c, 166a–168c, 170a–171d and 177c–179b.",
+        "Plato, Protagoras 318e–328d, especially the myth and the analogy with learning Greek."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "G. B. Kerferd, The Sophistic Movement (Cambridge University Press, 1981).",
+        "“Protagoras”, Stanford Encyclopedia of Philosophy.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 14.1.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 205–221."
+      ]
+    }
+  ],
+  "status": "draft"
+}
