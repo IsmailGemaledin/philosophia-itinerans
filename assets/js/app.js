@@ -1148,7 +1148,7 @@ async function loadJSON(path) {
 
 async function loadPhilosopher(id) {
 
-  const path = `./data/philosophers/${id}.json`;
+  const path = `./philosophers/${id}.json`;
 
   try {
 
