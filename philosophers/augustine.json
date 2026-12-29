@@ -1,0 +1,11 @@
+{
+    "id": "augustine",
+    "name": "Augustine of Hippo",
+    "dates": "354–430",
+    "collections": [
+      "latina",
+      "platonica"
+    ],
+    "question": "How can we measure time if the past is gone and the future has yet to come?",
+    "aliases": []
+  }

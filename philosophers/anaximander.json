@@ -1,0 +1,100 @@
+{
+  "id": "anaximander",
+  "name": "Anaximander of Miletus",
+  "fullName": "",
+  "originalName": "Ἀναξίμανδρος ὁ Μιλήσιος",
+  "epithet": "",
+  "aliases": [
+    "Anaximandros",
+    "DK 12"
+  ],
+  "dates": "c. 610–c. 546 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Miletus",
+  "deathplace": "",
+  "dk": 12,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Milesian tradition"
+  ],
+  "period": "Archaic Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "The boundless",
+    "Cosmology",
+    "Justice",
+    "Explanation",
+    "Origins of life"
+  ],
+  "question": "Why should the earth need anything beneath it to keep it where it is?",
+  "summary": "Anaximander sought to explain how a world of determinate things could arise from what he called the apeiron, the boundless. A few words attributed to him compare the succession of things in time to the settlement of a debt. His account of the earth, meanwhile, shows how much can be explained by asking what would distinguish one possible movement from another.",
+  "body": [
+    "Let us concede for a moment that Thales was right and that the earth floats on water. Remove the water. In which direction will the earth fall? Down, one might say. But which way, in the universe as a whole, is down?"
+  ],
+  "sections": [
+    {
+      "id": "apeiron",
+      "title": "What could precede the opposites?",
+      "body": [
+        "Simplicius, a commentator writing in the sixth century CE, preserves an account of Anaximander which draws on the much earlier work of Theophrastus. He distinguishes the principle from water and the other familiar elements and calls it apeiron (DK 12 A9). The Greek word suggests the absence of a limit. Precisely what sort of limit is absent is disputed.",
+        "Consider two possibilities. A sea might extend indefinitely in every direction and still be quite definitely water. Alternatively, what gives rise to wet and dry might itself be neither wet nor dry in the way either of its products is. A claim about extent and a claim about character answer different questions. Our translations, “boundless” and “indefinite”, can settle this question for us rather too quickly.",
+        "One later account says that something capable of generating hot and cold separated off from the eternal. A sphere of flame then grew around the air surrounding the earth, like bark around a tree (A10). Even the strikingly concrete image leaves the first separation unexplained."
+      ]
+    },
+    {
+      "id": "justice",
+      "title": "To whom is compensation paid?",
+      "body": [
+        "The most famous part of Simplicius’ report speaks of things paying one another compensation for injustice according to the ordering of time (B1). Scholars disagree about where Anaximander’s own words begin. A good deal hangs on the small reciprocal expression “one another”.",
+        "Imagine the summer heat gradually drying a stretch of ground which the winter rains will cover again. Each has occupied for a time what the other occupied before it. This is one way of understanding the figure of speech. The summer is our illustration. The words preserved by Simplicius supply no calendar of offences.",
+        "If the parties compensate one another, why suppose that the very fact of coming into existence constitutes an offence against the boundless? That reading would make the principle itself the injured party. The grammar gives us some reason to look first at the relations among the things that come to be."
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "The absence of a reason to move",
+      "body": [
+        "Anaximander pictured the earth as resembling a short cylinder. Its stability, according to Aristotle, followed from its position at the centre, equally related to the extremes. For it to move one way would be no more reasonable than for it to move the other, and it could hardly move in opposite directions all at once (A26).",
+        "Notice what has happened to the question of support. No second body has been introduced. The explanation appeals to a relation between the earth and its surroundings. One may reject the geometry of this universe and still admire the economy of the argument."
+      ]
+    },
+    {
+      "id": "infancy",
+      "title": "The first child",
+      "body": [
+        "A human infant would scarcely survive if left to provide for itself. Yet if human beings had always been born as helpless as they are today, who looked after the first ones? A late report attributes precisely this difficulty to Anaximander (A10).",
+        "Other witnesses describe the first humans growing inside fish or fish-like creatures until they could feed themselves (A30). We have little reason to recognise a modern theory of evolution here. The ingenuity lies in taking a fact so familiar that we hardly think it needs explaining, the length of our childhood, and making it a constraint on any account of our beginnings."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Simplicius, Commentary on Aristotle’s Physics 24.13–21 (DK 12 A9 and B1).",
+        "Pseudo-Plutarch, Stromateis 2 (A10), and Hippolytus, Refutation I.6 (A11).",
+        "Aristotle, On the Heavens II.13, 295b10–16 (A26).",
+        "Censorinus, On the Birthday 4.7 (A30)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 12.",
+        "Charles H. Kahn, Anaximander and the Origins of Greek Cosmology (Columbia University Press, 1960).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 2.2.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 3–21."
+      ]
+    }
+  ],
+  "status": "draft"
+}

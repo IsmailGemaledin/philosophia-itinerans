@@ -1,0 +1,10 @@
+{
+    "id": "aristotle",
+    "name": "Aristotle",
+    "dates": "384–322 BCE",
+    "collections": [
+      "graeca"
+    ],
+    "question": "What does it mean to say that something is a substance?",
+    "aliases": []
+  }

@@ -1,0 +1,98 @@
+{
+  "id": "anaximenes",
+  "name": "Anaximenes of Miletus",
+  "fullName": "",
+  "originalName": "Ἀναξιμένης ὁ Μιλήσιος",
+  "epithet": "",
+  "aliases": [
+    "Anaximenēs",
+    "DK 13"
+  ],
+  "dates": "6th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Miletus",
+  "deathplace": "",
+  "dk": 13,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [
+    "Milesian tradition"
+  ],
+  "period": "Archaic Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Air",
+    "Condensation",
+    "Rarefaction",
+    "Qualitative change",
+    "Cosmology"
+  ],
+  "question": "How much must a thing change before we begin to call it something else?",
+  "summary": "Anaximenes took air to be the underlying nature of things. His most interesting proposal concerns the interval between a breath and a stone. He tried to account for the differences between familiar substances by arranging them along a single scale of rarefaction and condensation.",
+  "body": [
+    "Hold your hand before your mouth and breathe on it. Now purse your lips and blow. With remarkably little equipment you have just performed the experiment, if we may call it that, which Plutarch associates with Anaximenes."
+  ],
+  "sections": [
+    {
+      "id": "air",
+      "title": "Why return to a familiar substance?",
+      "body": [
+        "Once Anaximander had proposed a boundless principle, the decision of his fellow Milesian to choose air may seem a retreat. This judgement depends on what we take Anaximander to have achieved. According to the account preserved by Simplicius, Anaximenes retained the idea that the underlying nature is unlimited while specifying what that nature is (DK 13 A5).",
+        "Air has an advantage for this purpose. When it is evenly distributed and still, one scarcely notices it. A gust makes its presence unmistakable. The air which a moment ago appeared to be nothing at all can push against a door. How far, then, might a difference in the condition of air take us?"
+      ]
+    },
+    {
+      "id": "density",
+      "title": "From fire to stone",
+      "body": [
+        "The sequence matters. In becoming rarer, air becomes fire. In the other direction it becomes wind, then cloud, water, earth and finally stones. A list of things has become an account of how to get from any one of them to the next.",
+        "Take cloud and stone. If the one is white and diffuse and the other dark and hard, we may be inclined to explain each quality by a different cause. Anaximenes invites us to ask how many differences can follow from a change in a single respect. The explanatory ambition survives the failure of his particular sequence.",
+        "A difficulty remains. By what sign could we tell that the stuff at the end of the sequence was still air? Calling stone very dense air restates the proposal. We need some independent reason to believe that the intervening transformations occur."
+      ]
+    },
+    {
+      "id": "breath",
+      "title": "What does the hand establish?",
+      "body": [
+        "Plutarch reports that Anaximenes associated cold with compression and heat with loosening (B1). The narrow opening of the lips seems to give us a cool stream of air. The open mouth gives us a warm one. The example is especially attractive because we know where both breaths came from.",
+        "But we have changed several things at once. The speed of the stream and the amount of surrounding air it brings along may differ. Even the cooling of the hand and the temperature of the breath are two different matters. What further comparison would allow us to isolate the cause? It is a merit of the example that the reader can begin to criticise it without leaving the room."
+      ]
+    },
+    {
+      "id": "world",
+      "title": "What holds together a living thing?",
+      "body": [
+        "A comparison transmitted under the name of Anaximenes relates the air which holds the world together to the soul which holds us together (B2). The exact wording and its antiquity are disputed. In Greek the associations between life, breath and soul make the comparison particularly natural.",
+        "There is a difference, however, between explaining what a body consists of and explaining why its parts continue to constitute one living body. The second question will occupy a great deal of later philosophy. It is worth asking whether the analogy with breath gives air a second task in Anaximenes’ world."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Simplicius, Commentary on Aristotle’s Physics 24.26–25.1 (DK 13 A5).",
+        "Hippolytus, Refutation I.7 (A7).",
+        "Plutarch, On the Principle of Cold 7, 947F (B1), and Aëtius I.3.4 (B2)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 13.",
+        "Daniel W. Graham, Explaining the Cosmos. The Ionian Tradition of Scientific Philosophy (Princeton University Press, 2006).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 2.3.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 3–21."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "epicharmus",
+  "name": "Epicharmus of Syracuse",
+  "fullName": "",
+  "originalName": "Ἐπίχαρμος",
+  "epithet": "",
+  "aliases": [
+    "Epicharmos",
+    "DK 23"
+  ],
+  "dates": "Active in the early 5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 23,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Late Archaic and early Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Personal identity",
+    "Growth",
+    "Comedy",
+    "Persistence",
+    "Responsibility"
+  ],
+  "question": "If I have changed since yesterday, on what grounds do I still owe you the money I borrowed then?",
+  "summary": "Epicharmus wrote comedy in Sicily. A puzzle about growth associated with his name has had a remarkably long philosophical career. A man who wishes to avoid paying his debts turns out to need a fairly sophisticated account of what makes a person the same person over time.",
+  "body": [
+    "You lent me ten drachmas last year. Since then I have put on weight. You would presumably accept the first statement as evidence in your favour and dismiss the second as irrelevant. It is the business of the comic debtor to show you that you have conceded too much."
+  ],
+  "sections": [
+    {
+      "id": "sources",
+      "title": "What survives of the comedy?",
+      "body": [
+        "Plato names Epicharmus and Homer as representatives of comedy and tragedy in a rather extravagant genealogy of the view that everything is in motion (Theaetetus 152e). We should hesitate before enrolling a comic poet in a philosophical school on the strength of a conversation staged by another author.",
+        "Our most convenient text of the puzzle comes through a further complication. Diogenes Laertius quotes Alcimus, who wanted to show how much Plato had borrowed from Epicharmus. The authenticity of the verses he transmits is disputed. Plutarch also associates the argument from growth with Epicharmus. We can study the argument with rather greater confidence than we can reconstruct the script of the play."
+      ]
+    },
+    {
+      "id": "pebbles",
+      "title": "How many pebbles?",
+      "body": [
+        "Take an odd number of pebbles. Add one. Was the number before the addition the same as the number afterwards? Plainly it was not. Lengthen a measure by a little and the resulting length will likewise differ from the original one. These are the examples in DK 23 B2.",
+        "A human being is continually gaining or losing something. Apply the reasoning about number and length to the two people conducting the conversation and neither remains the person he was yesterday. The conclusion sounds outrageous. Which step would you refuse?"
+      ]
+    },
+    {
+      "id": "debt",
+      "title": "The convenience of having changed",
+      "body": [
+        "Plutarch gives the argument a practical application. The borrower is now another man. Whoever contracted the debt, it would be most unjust to ask the present fellow to pay it. A guest invited yesterday might, for the same reason, turn up today without an invitation.",
+        "Notice the asymmetry in the use the debtor wants to make of his discovery. He would like to retain his possessions while disowning his obligations. If he acquired a house yesterday, does he have any better title to it today than I do? Once the principle is applied impartially, it ceases to be quite so attractive."
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "What exactly grew?",
+      "body": [
+        "The number of pebbles changed. Did the collection on the table cease to be the collection I was counting? The two questions are at least intelligibly different. A man, similarly, may be the same man without being the same weight. To insist that a man is identical with a particular quantity of material would require an argument of its own.",
+        "There is an even more elementary difficulty. To say that a child grew, I must be able to identify the child who was once smaller with the one who is now taller. If there are simply two children, one short and one tall, I have yet to describe a single instance of growth. The premise from which the debtor sets out may already commit him to the very persistence he wishes to deny."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Theaetetus 152d–e.",
+        "Diogenes Laertius III.9–17, quoting Alcimus, especially DK 23 B2.",
+        "Plutarch, On the Delays of Divine Vengeance 559A, and On Common Conceptions 1083A."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 23.",
+        "For comparison, Aristotle, On Generation and Corruption I.5, on what persists in growth."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "alcmaeon",
+  "name": "Alcmaeon of Croton",
+  "fullName": "",
+  "originalName": "Ἀλκμαίων ὁ Κροτωνιάτης",
+  "epithet": "",
+  "aliases": [
+    "Alkmaion",
+    "Alcmaeon of Crotona",
+    "DK 24"
+  ],
+  "dates": "Around 500 BCE, dating disputed",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Croton",
+  "deathplace": "",
+  "dk": 24,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Late Archaic and early Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Perception",
+    "Understanding",
+    "Ancient medicine",
+    "Soul",
+    "Opposites"
+  ],
+  "question": "How does seeing something differ from understanding what one has seen?",
+  "summary": "Alcmaeon of Croton investigated the senses, the brain and the conditions of health. He described the limits of human knowledge and, according to Aristotle, offered an argument for the immortality of the soul. The evidence makes him a particularly interesting companion to the early Pythagoreans, although the exact nature of his association with them remains uncertain.",
+  "body": [
+    "A physician and a patient can both see that a wound has changed colour. What has the physician seen that the patient has missed? Perhaps they have seen precisely the same thing. The difference may lie in what one is able to infer from it."
+  ],
+  "sections": [
+    {
+      "id": "signs",
+      "title": "Reasoning from signs",
+      "body": [
+        "An opening attributed to Alcmaeon contrasts the clarity available to the gods about things unseen with the human task of drawing inferences from signs (DK 24 B1). Our text breaks off at a particularly inconvenient point. We should like to hear what he thought a sufficiently good sign would be.",
+        "Theophrastus reports a distinction between the human being who understands and other animals which perceive without understanding (B1a). One may quarrel with the distribution of intelligence among animals and still find the distinction useful. The sign itself may be perfectly visible. What it signifies may be hidden inside a body."
+      ]
+    },
+    {
+      "id": "brain",
+      "title": "Where do the senses meet?",
+      "body": [
+        "Theophrastus describes Alcmaeon’s attempts to explain the peculiar contribution of each sense. A hollow space in the ear helps to explain hearing. The eye contains fire, for a blow to it produces flashes of light. Behind these local explanations stands a more general claim that the senses are connected to the brain (A5).",
+        "The report adds that disturbances of the brain can obstruct the passages through which sensation occurs. This gives a reason why an account of vision might have to extend beyond the eye. The elaborate later testimony concerning dissection and the pathways from the eyes deserves caution. It cannot tell us exactly what Alcmaeon personally saw in an anatomical investigation."
+      ]
+    },
+    {
+      "id": "health",
+      "title": "What would a monarchy of heat look like?",
+      "body": [
+        "A medical report uses two terms familiar from political life. Health depends upon isonomia, a kind of equality among powers such as hot and cold, wet and dry, sweet and bitter. Disease occurs when one establishes a monarchy over the others (B4).",
+        "It would be odd to conclude that health requires equal spoonfuls of everything bitter and sweet. Equality here concerns the exercise of power. Heat has its place in a healthy body. The problem arises when it can exercise its effects without the appropriate restraint of the others.",
+        "Aristotle compares Alcmaeon with the Pythagoreans and expressly hesitates over who learnt from whom. He also notices a difference. Alcmaeon allows a variety of opposites where a particular Pythagorean scheme sets out ten definite pairs (Metaphysics I.5)."
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "An argument for immortality",
+      "body": [
+        "According to Aristotle, Alcmaeon likened the soul to the divine heavenly bodies because both are always in motion (A12). If the heavenly bodies are immortal and their perpetual motion is what makes them so, the comparison promises an argument for the immortality of the soul.",
+        "But how do we know that the soul is always moving? If all we have observed is that it moves throughout a person’s life, we have yet to establish that it moves after death. Plato’s later argument in the Phaedrus asks what it is for something to move itself. Read it beside Alcmaeon and consider how much depends on the addition of that one word, “itself”."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Alcmaeon, DK 24 B1, B1a and B4. Theophrastus, On the Senses 25–26 (A5).",
+        "Aristotle, Metaphysics I.5, 986a22–b8, and On the Soul I.2, 405a29–b1 (A12).",
+        "Compare Plato, Phaedrus 245c–246a."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 24.",
+        "Carl Huffman, “Alcmaeon”, Stanford Encyclopedia of Philosophy.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 1."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,203 @@
+* {box-sizing:border-box}
+:root {--ink:#163e35;--paper:#fbf9f2;--line:#d8dacd;--gold:#edcd8c}
+body {margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 system-ui,sans-serif}
+.container {width:92%;max-width:1140px;margin:auto;padding-inline:0}
+.skip:not(:focus) {position:absolute;left:-5000px}
+a {color:inherit;text-underline-offset:.25em}
+a:hover, [aria-current] {color:#963d27;text-decoration:underline}
+.bar,nav,.filters {display:flex;align-items:center;gap:1.6rem;flex-wrap:wrap}
+.bar {justify-content:space-between}
+header {border-bottom:1px solid var(--line);margin-bottom:2rem}
+header .bar,footer.bar {padding-block:1.4rem}
+.bar a,.entry,.btn {text-decoration:none}
+.brand,h1,h2,.entry span,blockquote,article {font-family:Georgia,'Times New Roman',serif}
+.brand {font-size:1.55rem;letter-spacing:-.04em}
+nav,footer {font-size:.92rem}
+main {min-height:70vh;outline:none}
+h1,h2 {line-height:1.06;font-weight:400;letter-spacing:-.04em;margin:1.4rem 0}
+h1 {font-size:clamp(2.5rem,5vw,4.6rem)}
+h2 {font-size:2.3rem;margin-top:2rem}
+.hero {display:grid;grid-template-columns:1.2fr 1fr;align-items:center;background:var(--ink);padding:4% 6%;color:var(--paper);border-radius:8px;gap:2rem;margin-bottom:1rem}
+.hero h1 {font-size:clamp(3.6rem,7.3vw,6.6rem);line-height:.9;letter-spacing:-.055em}
+.hero i,.hero .eyebrow,.hero svg {color:var(--gold)}
+.hero p {max-width:26rem;margin-bottom:1.7rem;font-size:1.08rem}
+.hero svg {width:100%;display:block}
+.eyebrow {font:600 .75rem/1.4 system-ui;text-transform:uppercase;letter-spacing:.14em}
+.btn {display:inline-block;background:var(--paper);color:var(--ink);padding:.75rem 1.15rem;border-radius:4px}
+.entry {display:grid;align-items:center;gap:1.5rem;grid-template-columns:1fr 1.1fr auto;border-top:1px solid var(--line);padding:1.25rem 0}
+.entry:hover {text-decoration:none;background:#efefe6}
+.entry span {font-size:1.52rem;line-height:1.2}
+.entry small {color:#50635c;font-size:.95rem}
+.entry b {font-weight:400;font-size:1.3rem;color:#963d27}
+.filters {margin-bottom:1.5rem;gap:.8rem}
+.filters>* {flex:1 1 270px;background:white;border:1px solid #adb8ad;padding:.85rem;border-radius:5px;font:inherit;color:inherit;min-width:0}
+.filters select {padding-right:2.3rem}
+blockquote {margin:2rem 0;border-left:3px solid #c69f55;padding-left:1.4rem;font-size:1.8rem;max-width:40ch}
+article {font-size:1.3rem;max-width:68ch}
+footer.bar {margin-top:4rem;border-top:1px solid var(--line)}
+@media(max-width:760px){
+  .bar,nav {gap:.75rem}
+  nav {font-size:.83rem}
+  .hero {grid-template-columns:1fr;padding:2rem 1.3rem;position:relative;overflow:hidden}
+  .hero svg {position:absolute;right:-110px;width:280px;top:-40px;opacity:.13;pointer-events:none}
+  .hero div {z-index:1}
+  .hero h1 {font-size:clamp(2.35rem,12vw,4.5rem)}
+  .entry {grid-template-columns:1fr auto;gap:.4rem}
+  .entry small {grid-column:1}
+  .entry b {grid-column:2;grid-row:1/3}
+}
+
+/* ==========================================
+   PHILOSOPHIA PERENNIS
+   Encyclopaedia articles
+========================================== */
+
+.philosopher-article {
+  max-width: 760px;
+  margin-top: 2rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: #292b28;
+}
+
+.philosopher-article p {
+  margin-bottom: 1.4rem;
+}
+
+.philosopher-article .full-name {
+  font-size: 1.3rem;
+  color: var(--ink);
+  margin-bottom: .35rem;
+}
+
+.philosopher-article .original-name {
+  font-family: "Amiri", "Geeza Pro", serif;
+  font-size: 2rem;
+  color: var(--ink);
+  text-align: left;
+  margin-bottom: .4rem;
+}
+
+.philosopher-article .epithet {
+  color: #84714b;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.article-summary {
+  font-size: 1.32rem;
+  line-height: 1.75;
+  color: #31493f;
+  margin-top: 2rem;
+  padding-bottom: 1.8rem;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Table of contents */
+
+.article-toc {
+  background: #f0efe6;
+  border: 1px solid #e1dfd1;
+  border-radius: 6px;
+  padding: 1.8rem 2rem;
+  margin: 3rem 0;
+}
+
+.article-toc h2 {
+  font-size: 1.65rem;
+  margin: 0 0 1.2rem;
+  color: var(--ink);
+}
+
+.article-toc ol {
+  margin: 0;
+  padding-left: 1.4rem;
+}
+
+.article-toc li {
+  padding: .25rem 0 .25rem .4rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.article-toc li::marker {
+  color: #927b47;
+}
+
+.article-toc a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.article-toc a:hover {
+  color: #963d27;
+  text-decoration: underline;
+}
+
+/* Article sections */
+
+.article-section {
+  margin-top: 3.5rem;
+  scroll-margin-top: 2rem;
+}
+
+.article-section h2 {
+  font-size: 2rem;
+  color: var(--ink);
+  padding-bottom: .8rem;
+  margin-bottom: 1.4rem;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.25;
+}
+
+.article-section h3 {
+  font-size: 1.35rem;
+  font-weight: normal;
+  color: var(--ink);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Bibliography */
+
+.bibliography {
+  border-top: 2px solid #b7a16d;
+  padding-top: 1rem;
+  margin-bottom: 4rem;
+}
+
+.bibliography ul {
+  padding-left: 1.3rem;
+}
+
+.bibliography li {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  padding-left: .4rem;
+  overflow-wrap: anywhere;
+}
+
+.bibliography li::marker {
+  color: #a68b4b;
+}
+
+@media (max-width: 768px) {
+  .philosopher-article {
+    font-size: 1.08rem;
+    line-height: 1.8;
+  }
+
+  .article-summary {
+    font-size: 1.18rem;
+  }
+
+  .article-section h2 {
+    font-size: 1.65rem;
+  }
+
+  .article-toc {
+    padding: 1.2rem;
+  }
+}

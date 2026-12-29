@@ -1,0 +1,106 @@
+{
+  "id": "anaxagoras",
+  "name": "Anaxagoras of Clazomenae",
+  "fullName": "",
+  "originalName": "Ἀναξαγόρας ὁ Κλαζομένιος",
+  "epithet": "",
+  "aliases": [
+    "Anaxagoras of Klazomenai",
+    "DK 59"
+  ],
+  "dates": "c. 500–c. 428 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Clazomenae",
+  "deathplace": "",
+  "dk": 59,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Mixture",
+    "Mind",
+    "Infinity",
+    "Causation",
+    "Nutrition",
+    "Teleology"
+  ],
+  "question": "How can the bread I eat become hair, flesh and bone?",
+  "summary": "Anaxagoras brought an account of nature developed in the Greek world of Asia Minor into the intellectual life of fifth-century Athens. Two claims have made him famous. There is a share of everything in everything, and Mind, or Nous, is unmixed. The second claim is his carefully argued exception to the first.",
+  "body": [
+    "If I told you that I had eaten bread for breakfast, you would hardly conclude that I had eaten hair. But if it is from my food that my hair grows, and if hair cannot come from what is in no way hair, it seems that something very like this conclusion awaits us."
+  ],
+  "sections": [
+    {
+      "id": "food",
+      "title": "A difficulty about becoming",
+      "body": [
+        "The question about hair and flesh reaches us in a scholium on Gregory of Nazianzus (DK 59 B10). Whatever the exact history of its wording, it is an excellent introduction to the difficulty of generation. Anaxagoras explicitly corrects the ordinary Greek way of speaking about birth and destruction. What we call coming to be is a mixing of things already there. What we call perishing is a separation (B17).",
+        "Think of the change in scale between an infant and an adult. An appeal to the small stock of flesh already present in the infant will hardly account for the difference. Something must be supplied from outside. If feeding on bread can supply it, we ought to reconsider what bread contains."
+      ]
+    },
+    {
+      "id": "shares",
+      "title": "How small is a share?",
+      "body": [
+        "One might imagine tiny hairs packed away in the loaf, each invisible to the naked eye. But this picture makes it too easy to arrive, by cutting the loaf finely enough, at a bit of pure hair. Anaxagoras denies that there is a smallest among small things (B3). However far we carry the division, we have no warrant for declaring the mixture exhausted.",
+        "Consider the difference between the question “What is in this?” and the question “What shall we call it?” The answer to the first may be indefinitely long. The second can be answered by what predominates and is most manifest in the mixture (B12). The name tells us considerably less about the contents than we might have supposed.",
+        "Which things count as ingredients is controversial. Aristotle emphasises stuffs such as flesh and bone whose parts bear the name of the whole. The fragments themselves give considerable attention to opposites such as hot and cold. It would be rash to conclude that every loaf contains a share of every artefact, down to the knife with which we cut it."
+      ]
+    },
+    {
+      "id": "rotation",
+      "title": "When everything was together",
+      "body": [
+        "At the beginning of the book all things are together and the mixture is such that none of its constituents is individually apparent (B1). A rotation begins in a small region and extends ever further. Differences emerge as the dense separates from the rare and the bright from the dark.",
+        "The language of separation must be handled with care. If we separate the cream from milk, we may be satisfied long before the separation is complete. For Anaxagoras there is a principled obstacle to complete isolation. Even the most conspicuous mass of an ingredient retains shares of others."
+      ]
+    },
+    {
+      "id": "nous",
+      "title": "Why must Mind be unmixed?",
+      "body": [
+        "Suppose Mind were mixed with one other thing. Since that other thing contains a share of everything, Mind would immediately find itself sharing in everything. Anaxagoras thinks the other ingredients would hinder its ability to govern them (B12). The exception follows from the very generality of the rule.",
+        "Nous knows the ingredients, initiates the rotation and orders its course. It also governs living beings. Fragment B11 distinguishes the presence of Mind in some things from the universal sharing that holds among the other ingredients. How something can be present without being mixed is a genuine problem for the theory.",
+        "Anaxagoras calls Nous the finest and purest of things. The reader familiar with the immaterial Intellect of later Platonism should pause over that description. Being exempt from mixture is a particular claim. Whether it amounts to being incorporeal is a further question."
+      ]
+    },
+    {
+      "id": "socrates",
+      "title": "Why was Socrates disappointed?",
+      "body": [
+        "In Plato’s Phaedo Socrates remembers his excitement on hearing that Mind orders everything. Here at last, he thought, was someone who could explain why it was best for the earth to be arranged as it is. He acquired the book and found explanations invoking air, aether and water (97b–99c).",
+        "Socrates illustrates the disappointment by pointing to his own predicament. An account of his bones and sinews might explain how he can sit in prison. To discover why he remained there when escape was possible, one must ask what he judged it right to do.",
+        "Did Anaxagoras promise that the best possible arrangement would be the reason for every detail of the cosmos? Read B12 again before accepting Socrates’ verdict. An intelligence which knows and orders all things has yet to tell us what end, if any, it pursues."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Anaxagoras, DK 59 B1, B3–6, B10–14 and B17, especially Simplicius, Commentary on Aristotle’s Physics 156.13–157.4.",
+        "Aristotle, Physics I.4, 187a23–b7, and On Generation and Corruption I.1, 314a18–24.",
+        "Plato, Phaedo 96a–99d, and Apology 26d–e."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Patricia Curd, Anaxagoras of Clazomenae. Fragments, Text and Translation with Notes and Essays (University of Toronto Press, 2007).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 9.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 116–132."
+      ]
+    }
+  ],
+  "status": "draft"
+}

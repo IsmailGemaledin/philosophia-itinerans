@@ -1,0 +1,109 @@
+{
+  "id": "empedocles",
+  "name": "Empedocles of Acragas",
+  "fullName": "",
+  "originalName": "Ἐμπεδοκλῆς ὁ Ἀκραγαντῖνος",
+  "epithet": "",
+  "aliases": [
+    "Empedokles",
+    "Empedocles of Agrigentum",
+    "Empedocles of Akragas",
+    "DK 31"
+  ],
+  "dates": "c. 490–c. 430 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "Acragas",
+  "deathplace": "",
+  "dk": 31,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Four roots",
+    "Love and Strife",
+    "Mixture",
+    "Biology",
+    "Transmigration",
+    "Ethics"
+  ],
+  "question": "If nothing comes to be out of nothing, what exactly happens when a living being is born?",
+  "summary": "Empedocles of Acragas wrote in verse about the composition of bodies, the history of the cosmos and the wanderings of living beings through successive embodiments. Four enduring roots and two opposed powers, Love and Strife, enable him to explain how a world of astonishing variety can arise without any of its basic ingredients coming into existence.",
+  "body": [
+    "How many colours would a painter need in order to paint a man, a tree, a fish and a god? Would we have to supply him with a distinct pigment for every creature he wished to represent? Empedocles thinks the painter can teach us something about how nature goes about her work."
+  ],
+  "sections": [
+    {
+      "id": "painting",
+      "title": "What the painter can do",
+      "body": [
+        "In fragment B23 painters take a small stock of pigments, mixing more of one and less of another to produce the likenesses of all manner of things. The point of the comparison is easily missed. We are invited to marvel at the variety obtainable from a limited set of materials while keeping track of what was actually put into the mixture.",
+        "Empedocles calls his ingredients roots and gives them divine names (DK 31 B6). The ancient tradition identifies them with earth, water, air and fire, although the assignment of some of the names is disputed. No fifth material has to be produced when a combination acquires a name of its own.",
+        "What ordinary people call birth and death can accordingly be described as mixture and separation (B8–9). The language of ordinary life remains convenient. Even a philosopher who has understood the four roots may congratulate a friend on the birth of a child."
+      ]
+    },
+    {
+      "id": "bone",
+      "title": "How much fire is there in a bone?",
+      "body": [
+        "One remarkable passage gives something like a recipe for white bone. Of eight portions, two are assigned to Nestis, generally understood as water, and four to Hephaestus, fire. Earth supplies the remaining two on the customary reading (B96). A different mixture is associated with flesh and blood (B98).",
+        "Suppose we collect the right ingredients in the wrong proportions. We may possess everything out of which the bone is made and still possess no bone. Aristotle will seize on just this point. The ratio has a claim to enter the account of what a bone is. We have come surprisingly close to a question about form by asking a question about ingredients."
+      ]
+    },
+    {
+      "id": "cycle",
+      "title": "Would complete Love be good for us?",
+      "body": [
+        "Love brings unlike roots together and Strife separates them. Their relative predominance changes over the course of a cosmic cycle. In the condition of complete union the sphere has no recognisable human limbs (B27–29). How many distinct human beings could survive such a triumph of Love?",
+        "The difficulty runs in the other direction as well. If each root were gathered entirely apart from every other, there could be no mixed bodies. The very possibility of a world inhabited by animals depends on relations between the two powers. We should hesitate before assigning one all the work of creation and the other all the work of destruction.",
+        "The details of the cycle, particularly the number and order of periods during which living things emerge, remain disputed. The extraordinary verses about wandering limbs and creatures with incongruous parts belong to this larger attempt to explain how organised bodies appear (B57–61)."
+      ]
+    },
+    {
+      "id": "breath",
+      "title": "A child at play",
+      "body": [
+        "A girl dips a perforated bronze vessel into water with her hand over its upper opening. Water fails to enter as expected. She removes her hand and the water comes in as the air escapes. With the vessel full she can perform the operation in reverse (B100).",
+        "Empedocles uses this familiar play with a clepsydra to make an invisible body evident by its effects. The air already occupying the vessel does something. He then uses the exchange of air and water to think through the movements of air and blood in breathing. Even a reader unconvinced by the physiology can appreciate how the toy helps isolate a cause."
+      ]
+    },
+    {
+      "id": "kinship",
+      "title": "Whom are we sacrificing?",
+      "body": [
+        "A speaker in the poems remembers having been a boy, a girl, a bush, a bird and a fish (B117). Elsewhere a father slaughters a victim without recognising his own child in another form (B137). The horror of the second passage depends on the possibility announced by the first.",
+        "One might now ask a question which the account of mixture has made more difficult. If a body dissolves into its constituent roots, what bears the history of these successive lives? Empedocles speaks of exiled daimones (B115). How their identity is related to the physical cycle remains a central problem in reading him.",
+        "The old habit of assigning all the physics to one poem and all the religious teaching to another can make the problem disappear too easily. The Strasbourg papyrus has given readers fresh reasons to consider the two together. For the person about to sacrifice an animal, the question of what persists through a change of body could hardly be more practical."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Empedocles, DK 31 B6, B8–9, B17, B23, B26–30, B57–61, B96, B98, B100, B115, B117 and B137.",
+        "Aristotle, Metaphysics I.10, 993a15–24, on the ratio in bone. See also On Respiration 473a–474a, on the clepsydra."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, 1960 printing, no. 31.",
+        "Brad Inwood, The Poem of Empedocles, revised ed. (University of Toronto Press, 2001).",
+        "Alain Martin and Oliver Primavesi, L’Empédocle de Strasbourg (de Gruyter, 1999).",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., trans. Richard D. McKirahan and Patricia Curd (Hackett, 2011), ch. 8.",
+        "Robin Waterfield, The First Philosophers. The Presocratics and Sophists (Oxford University Press, 2000), pp. 133–163."
+      ]
+    }
+  ],
+  "status": "draft"
+}

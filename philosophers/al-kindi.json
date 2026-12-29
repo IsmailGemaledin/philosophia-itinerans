@@ -1,0 +1,419 @@
+{
+    "id": "al-kindi",
+    "name": "Al-Kindī",
+    "fullName": "Abū Yūsuf Yaʿqūb ibn Isḥāq al-Kindī",
+    "originalName": "أبو يوسف يعقوب بن إسحاق الكندي",
+    "epithet": "Faylasūf al-ʿArab — The Philosopher of the Arabs",
+    "aliases": [
+      "Al-Kindi",
+      "Alkindus",
+      "Alchindus",
+      "Yaʿqūb ibn Isḥāq al-Kindī",
+      "الكندي"
+    ],
+    "dates": "c. 800–c. 870 CE",
+    "collections": [
+      "islamica",
+      "platonica"
+    ],
+    "question": "If everything we encounter is in some respect both one and many, what accounts for its unity?",
+    "summary": "Al-Kindī was a ninth-century philosopher, mathematician and scientist associated with the intellectual life of the Abbasid court in Baghdad. He stands at the beginning of the Arabic philosophical tradition known as falsafa. His surviving writings bring together Aristotelian logic and natural philosophy, Neoplatonic metaphysics, mathematical reasoning and Islamic theological concerns. His principal philosophical achievement was an account of the relationship between unity, existence and creation, culminating in his identification of God with the True One.",
+    "body": [
+      "Consider a house. We refer to it quite naturally as one house, although it consists of several walls, stones, pieces of wood and numerous other things. Each of these, in turn, possesses a certain unity of its own, while remaining susceptible to further division.",
+      "Now suppose that we were to enumerate all the things of which the house consists. At what point in our enumeration would we encounter its unity?",
+      "Would we find it somewhere between the stones and the mortar? And if we were to add another stone to the house, would we thereby increase its unity?",
+      "The example of the house occurs in al-Kindī's On First Philosophy. The questions it raises bring us remarkably close to the central difficulty of his metaphysics. Everything encountered in the sensible world possesses unity while admitting multiplicity. Yet if this association of unity and multiplicity is universal, what accounts for it?",
+      "Al-Kindī's answer eventually takes us from the analysis of ordinary objects to the existence of God. Understanding how he makes this transition requires some familiarity with the extraordinary intellectual circumstances in which he lived."
+    ],
+    "sections": [
+      {
+        "id": "life",
+        "title": "Life and historical circumstances",
+        "body": [
+          "Abū Yūsuf Yaʿqūb ibn Isḥāq al-Kindī was born around the beginning of the ninth century into an aristocratic Arab family belonging to the tribe of Kinda. His father, Isḥāq ibn al-Ṣabbāḥ, had served as governor of Kufa. Later biographical accounts emphasise the distinction of his ancestry, tracing it to al-Ashʿath ibn Qays, a prominent figure in early Islamic history.",
+          "His association with this family contributed to the appellation by which he became widely known, faylasūf al-ʿArab, the Philosopher of the Arabs.",
+          "The precise circumstances of his early life remain uncertain. Basra is reported as his birthplace, while Baghdad became the principal centre of his education and intellectual activity.",
+          "By the reign of the Abbasid caliph al-Maʾmūn (813–833), al-Kindī appears to have already acquired some standing as a scholar. His career reached its height under al-Muʿtaṣim (833–842), to whom he dedicated his most important surviving philosophical work, On First Philosophy. He also served as tutor to the caliph's son Aḥmad, the recipient of several of his treatises.",
+          "Much of what we know about his personal circumstances comes from later biographical and bibliographical literature. These accounts must be approached with some caution, particularly where they describe the rivalries and intrigues of court life.",
+          "According to Ibn Abī Uṣaybiʿa, the mathematicians Muḥammad and Aḥmad ibn Mūsā, two of the celebrated Banū Mūsā brothers, persuaded the caliph al-Mutawakkil to have al-Kindī beaten and his library confiscated. The account continues with a rather curious reversal of fortune in which the brothers, having encountered difficulties in an engineering project, were compelled to return the philosopher's books as a condition for receiving the assistance of another scholar.",
+          "The historical details of the episode are difficult to establish. It nevertheless illustrates the dependence of intellectual activity upon patronage and the considerable dangers associated with losing it.",
+          "The date of al-Kindī's death is similarly uncertain. An astrological work attributed to him mentions an uprising which occurred in 866, providing a lower chronological limit for his death. He is generally thought to have died around 870.",
+          "For the biographical evidence, see Adamson, Al-Kindī, pp. 3–12, and Adamson and Pormann, The Philosophical Works of al-Kindī, Introduction and Biography and Bibliographical Reports."
+        ]
+      },
+      {
+        "id": "translation",
+        "title": "The translation movement and the Kindian circle",
+        "body": [
+          "The emergence of Arabic philosophy cannot be adequately understood without considering the translation movement which developed under the Abbasids.",
+          "During the eighth, ninth and tenth centuries, a considerable portion of the Greek philosophical and scientific inheritance became available in Arabic. The process involved scholars of different religious, linguistic and intellectual backgrounds, including a particularly significant number of Christians educated within Syriac scholarly traditions.",
+          "What emerged from this activity was a philosophical vocabulary through which readers of Arabic could engage with questions previously investigated in Greek and Syriac. The development of this vocabulary was itself a considerable philosophical undertaking, since the relationships between terms belonging to different languages were rarely straightforward.",
+          "Al-Kindī occupied a central position within one of the earliest identifiable groups of translators and scholars, conventionally referred to as the Kindian circle.",
+          "There is little evidence that al-Kindī possessed sufficient knowledge of Greek to undertake the translations himself. His principal contribution consisted in directing, commissioning, revising and philosophically appropriating the work of others.",
+          "Among the translations associated with his circle was an early Arabic version of Aristotle's Metaphysics produced by Ustāth. The circle also made available writings and adaptations associated with Alexander of Aphrodisias, Nicomachus of Gerasa, John Philoponus, Plotinus and Proclus, among others.",
+          "The differences between these translations are particularly instructive. Some followed the Greek closely enough to produce a rather difficult Arabic text. Others involved extensive paraphrase, rearrangement and philosophical interpretation.",
+          "The expression 'translation movement' consequently covers several distinct intellectual activities. A scholar who translated a Greek text, a scholar who revised its terminology and a philosopher who reorganised its arguments for a new readership could all contribute to the production of a single Arabic work.",
+          "Al-Kindī's own philosophical writings developed alongside this activity. He was among the first figures for whom the newly available Greek corpus became the material out of which an extensive and independent philosophical programme could be constructed in Arabic.",
+          "See D'Ancona, Greek Sources in Arabic and Islamic Philosophy, section 3, and Adamson, Al-Kindī, chapter 2."
+        ]
+      },
+      {
+        "id": "neoplatonism",
+        "title": "Aristotle, Plotinus and the Arabic Neoplatonic tradition",
+        "body": [
+          "One of the more remarkable circumstances surrounding the formation of Arabic philosophy concerns the identity of Aristotle himself.",
+          "The Aristotle encountered by an Arabic-speaking reader of the ninth century could differ considerably from the Aristotle reconstructed by a modern historian of Greek philosophy. Alongside genuine Aristotelian works circulated writings attributed to him which contained doctrines originating in considerably later philosophical traditions.",
+          "The most famous example is the Theology of Aristotle, known in Arabic as Uthūlūjiyā Arisṭūṭālīs.",
+          "Much of the material of this work derives from the fourth, fifth and sixth Enneads of Plotinus. It deals with the nature of the soul, the intelligible world, the first principle and the procession of reality from its ultimate source.",
+          "The preface attributes the translation to Ibn Nāʿima al-Ḥimṣī and identifies al-Kindī as having corrected the work for Aḥmad ibn al-Muʿtaṣim. The precise extent of al-Kindī's involvement in the philosophical transformation and organisation of the text remains a matter of scholarly disagreement.",
+          "The Arabic Plotinus frequently employs theological language which brings the first principle into a more explicit relationship with the notion of creation. It also introduces explanations and formulations which have no straightforward equivalent in the surviving Greek text.",
+          "A similar history surrounds the Arabic reception of Proclus' Elements of Theology. Material deriving from this work circulated in several Arabic adaptations, the most famous of which became known as The Book on the Pure Good. Its Latin descendant, the Liber de Causis, subsequently exercised considerable influence upon medieval European philosophy.",
+          "These circumstances help explain the remarkable ease with which Aristotelian and Neoplatonic doctrines could sometimes be incorporated into a common philosophical framework.",
+          "It would nevertheless be misleading to explain al-Kindī's philosophical synthesis entirely through mistaken attribution. The conviction that Plato and Aristotle were substantially in agreement had already occupied an important place in late antique philosophy. Several generations of Greek commentators had attempted to reconcile the two philosophers before the emergence of the Arabic translation movement.",
+          "Al-Kindī inherited this conviction and pursued it within an intellectual environment in which the relationship between philosophical demonstration, divine unity and creation had acquired particular importance.",
+          "His treatment of the True One, the intelligible world and the purification of the soul displays a pronounced affinity with the Platonic tradition. His logical vocabulary, classification of knowledge and much of his natural philosophy, on the other hand, reveal the extensive influence of Aristotle and his commentators.",
+          "For a detailed examination of the textual history, see Adamson, The Theology of Aristotle, and D'Ancona, Greek Sources in Arabic and Islamic Philosophy, section 3."
+        ]
+      },
+      {
+        "id": "corpus",
+        "title": "The philosophical and scientific corpus",
+        "body": [
+          "The tenth-century bookseller and bibliographer Ibn al-Nadīm preserves in his Fihrist a list of nearly three hundred titles attributed to al-Kindī.",
+          "The range of subjects is extraordinary. Metaphysics, logic, psychology, mathematics, optics, astronomy, astrology, medicine, pharmacology, music, meteorology and ethics occupy different portions of the catalogue. Other works concern subjects as particular as perfumes, precious stones and the manufacture of swords.",
+          "Only a fraction of this literary production has survived. Our knowledge of al-Kindī's philosophical writings is particularly indebted to a manuscript preserved in Istanbul, Ayasofya 4832, which contains many of the treatises upon which modern interpretations of his thought depend.",
+          "His preferred literary form was the risāla, an epistle or relatively short treatise frequently addressed to a particular recipient and devoted to a relatively well-defined question.",
+          "This circumstance creates a difficulty for anyone attempting to reconstruct his philosophical system. A treatise composed to explain a particular Aristotelian doctrine may employ a vocabulary or adopt a perspective considerably different from that of a work concerned with the immortality of the soul. The relationship between the two cannot always be established with certainty.",
+          "The chronology of many of his writings is also uncertain. Apparent differences between them may reflect different purposes, different philosophical sources, developments in his own thinking or genuine inconsistencies.",
+          "Among his most important surviving philosophical writings are On First Philosophy, On the True Agent, On the Intellect, On Recollection, That There Are Incorporeal Substances, Discourse on the Soul, On the Quantity of Aristotle's Books, On the Definitions and Descriptions of Things, On the Prostration of the Outermost Body and On Dispelling Sorrows.",
+          "His scientific writings are equally important for understanding his philosophical method. The distinction between philosophy and the particular sciences was considerably less pronounced within his own conception of knowledge than it is within contemporary academic institutions."
+        ]
+      },
+      {
+        "id": "defence",
+        "title": "The defence of philosophy and the universality of truth",
+        "body": [
+          "The introduction to On First Philosophy contains one of the most celebrated defences of philosophical inquiry in the Arabic tradition.",
+          "Al-Kindī begins by defining philosophy as the human acquisition of knowledge of things as they really are, to the extent that this is possible for human beings. The philosopher seeks truth through knowledge and endeavours to act in accordance with it.",
+          "The qualification concerning human capacity is important. Al-Kindī recognises the limitations of individual inquiry and draws from them a remarkably generous understanding of intellectual history.",
+          "No individual, however gifted, could discover in the course of a single lifetime everything which successive generations have acquired through sustained investigation. Even those who have contributed relatively little to the acquisition of truth deserve our gratitude, since their discoveries have made possible the considerably greater achievements of others.",
+          "This provides the context for his famous insistence that the origin of a truth, however geographically or culturally distant, should never constitute an obstacle to its acceptance.",
+          "The argument possesses a further implication which is occasionally overlooked. If the task of philosophy consists in the acquisition of truth, fidelity to an earlier philosopher must ultimately remain subordinate to fidelity to the truth itself.",
+          "Al-Kindī accordingly presents his own undertaking as involving both the exposition of what his predecessors discovered and the completion of those investigations which they left incomplete.",
+          "His defence of philosophy becomes considerably more polemical when he turns to its opponents. Some of those who condemn philosophical inquiry, he argues, exploit religion for the acquisition of influence and authority.",
+          "He then offers an argument whose ancestry can be traced to the ancient tradition of philosophical exhortation. Suppose an opponent maintains that philosophy ought to be rejected. He must either provide a reason for his judgement or leave it unsupported. If he attempts to demonstrate that philosophy ought to be rejected, he has already entered into the sort of rational investigation whose legitimacy he disputes.",
+          "The argument is particularly effective against a wholesale rejection of rational inquiry. It is less decisive against someone who accepts rational demonstration while disputing the conclusions or methods of a particular philosophical tradition.",
+          "This distinction becomes especially important when considering the considerably later relationship between falsafa and Islamic theology.",
+          "Primary text: On First Philosophy, I–III, in Adamson and Pormann, pp. 10–14."
+        ]
+      },
+      {
+        "id": "knowledge",
+        "title": "The classification of knowledge, mathematics and revelation",
+        "body": [
+          "In On the Quantity of Aristotle's Books, al-Kindī offers an account of the philosophical sciences and the order in which they ought to be studied.",
+          "The work is particularly revealing because it combines a survey of the Aristotelian corpus with an examination of the conditions under which human beings acquire knowledge.",
+          "Al-Kindī assigns a fundamental educational role to four mathematical disciplines, namely arithmetic, geometry, astronomy and harmonics. Arithmetic possesses a certain priority among them, since the investigation of mathematical relationships presupposes number.",
+          "A student who attempts to acquire the higher philosophical sciences without the appropriate preliminary training may, through the possession of a particularly good memory, reproduce what the philosophers have written. Whether he understands what he reproduces is another matter entirely.",
+          "Mathematics trains the intellect to distinguish necessary relationships from accidental associations and provides methods of demonstration which can be extended, with appropriate qualifications, to other domains of investigation.",
+          "Al-Kindī nevertheless recognises that different subjects require different methods. One should be particularly cautious about demanding sensible representations of things whose nature exceeds the conditions of sensible experience.",
+          "Alongside this account of human knowledge he distinguishes a form of knowledge proper to the prophets. Ordinary human beings acquire knowledge through education, investigation, demonstration and the gradual development of their intellectual capacities. Prophetic knowledge is granted directly by God, independently of this lengthy educational process.",
+          "Al-Kindī illustrates the distinction through his interpretation of Qur'an 36:78–82, where the possibility of the resurrection of decayed bones is questioned.",
+          "The answer appeals to the power of the one who brought them into existence in the first place. Al-Kindī examines the philosophical reasoning contained in this answer and argues that a philosopher, after considerable intellectual labour, would find it difficult to express the same conclusion with comparable brevity and comprehensiveness.",
+          "The relationship between philosophy and revelation consequently involves an agreement concerning certain truths alongside a considerable difference in their modes of acquisition.",
+          "This confidence in the rational intelligibility of revealed statements also informs his treatment of divine unity, the resurrection and the obedience of the celestial bodies to their Creator.",
+          "Primary text: On the Quantity of Aristotle's Books, especially IV–VI, in Adamson and Pormann, pp. 284–289."
+        ]
+      },
+      {
+        "id": "first-philosophy",
+        "title": "First philosophy and the investigation of causes",
+        "body": [
+          "Al-Kindī's principal metaphysical work, Fī al-falsafa al-ūlā, survives only partially. The surviving portion consists of four sections devoted respectively to the nature and defence of philosophy, the finitude of the world, the relationship between unity and multiplicity, and the nature of the True One.",
+          "At the beginning of the treatise, al-Kindī identifies the highest philosophical science with knowledge of the First Truth, which is the cause of every truth.",
+          "To understand the significance of this formulation, we must consider the relationship which he establishes between knowledge, causality and existence.",
+          "Following Aristotle, al-Kindī maintains that complete knowledge of something involves knowledge of its causes. To understand why a thing is what it is requires more than the recognition that it exists. We must also understand the principles responsible for its constitution, generation and purpose.",
+          "He accordingly discusses the familiar Aristotelian distinction between material, formal, efficient and final causes.",
+          "The investigation of causes gives rise to a hierarchy of knowledge. The knowledge of a cause possesses a certain priority over the knowledge of its effect, since the latter becomes fully intelligible through the former. The noblest philosophical science will therefore concern itself with the first cause.",
+          "There is, however, a further step in al-Kindī's reasoning. Everything which possesses being possesses truth, and the cause of a thing's existence is consequently related to the truth of that thing. The investigation of the First Truth becomes an investigation of the ultimate cause of existence.",
+          "What is particularly interesting is the route through which al-Kindī attempts to establish the existence of such a cause. The central concept of his metaphysics is unity.",
+          "This distinguishes his project from the considerably later metaphysical programme of Avicenna, for whom the proper subject of metaphysics is being insofar as it is being, and the existence of God is among the conclusions to be established within that science.",
+          "The distinction also illustrates why it would be misleading to treat the history of Arabic metaphysics as the gradual exposition of a single philosophical system.",
+          "Primary text: On First Philosophy, I.1–5, in Adamson and Pormann, pp. 10–11."
+        ]
+      },
+      {
+        "id": "unity",
+        "title": "Unity, multiplicity and the existence of the True One",
+        "body": [
+          "The relationship between unity and multiplicity constitutes the central problem of al-Kindī's surviving metaphysics.",
+          "Consider the proposition that humanity is one species. Humanity possesses unity insofar as a common definition applies to all human beings. Yet the species encompasses a multiplicity of individuals. The genus animal similarly possesses unity while admitting a multiplicity of species.",
+          "The same difficulty arises when we descend from universals to particulars. An individual human being is one, although his body consists of numerous organs and parts. A house is one, although it is constructed from numerous materials. A continuous magnitude possesses unity while remaining divisible.",
+          "Even an object which cannot in practice be divided may possess parts. Al-Kindī uses the example of a diamond whose hardness prevents its division by an available instrument. The inability of the instrument to divide it hardly establishes that the diamond is absolutely simple.",
+          "By examining the different ways in which unity can be predicated, al-Kindī attempts to establish that sensible things and the determinations associated with them admit both unity and multiplicity.",
+          "Multiplicity without any unity is equally problematic. A multiplicity is a multiplicity of units. Remove every principle of unity and one eventually removes the very things of which the multiplicity was supposed to consist.",
+          "Having established the association of unity and multiplicity within the sensible order, al-Kindī proceeds to inquire into its cause.",
+          "His argument may be reconstructed in the following manner.",
+          "First, everything belonging to the sensible order exhibits an association of unity and multiplicity.",
+          "Second, this association cannot be attributed to chance. If it were merely accidental in this sense, it would be possible for the things under consideration to possess multiplicity entirely independently of unity, or unity entirely independently of multiplicity, possibilities which his preceding arguments attempt to exclude.",
+          "Third, the association cannot ultimately explain itself. A thing cannot be the cause of its own coming-to-be, and an explanation which continually appeals to another instance of the same association threatens to produce an infinite regress.",
+          "Fourth, the ultimate cause of this association must consequently be distinct from the things characterised by it.",
+          "Fifth, this cause cannot itself be multiple. Whatever is multiple requires unity, and would consequently possess the very association whose ultimate cause we are attempting to establish.",
+          "There must therefore exist a principle which is one without being multiple in any respect.",
+          "Al-Kindī calls this principle al-wāḥid al-ḥaqq, the True One.",
+          "The argument belongs to a recognisably Neoplatonic philosophical tradition, particularly when considered alongside the opening propositions of Proclus' Elements of Theology.",
+          "Its most interesting difficulty concerns the transition from the necessary association of unity and multiplicity to the existence of a distinct cause of that association.",
+          "Suppose that unity and multiplicity are necessarily associated in sensible things. Why should this necessary association require a cause external to them? Could it belong to the constitution of the sensible order itself?",
+          "Al-Kindī's argument depends upon the conviction that the coexistence of distinct principles requires an explanation, that a derivative unity cannot ultimately account for its own possession of unity and that an infinite regress of such explanations is impossible.",
+          "These are substantial metaphysical commitments. A reader who accepts his analysis of multiplicity may nevertheless dispute one or several of them.",
+          "Primary text: On First Philosophy, IX–XVI, especially pp. 26–41 in Adamson and Pormann. See also Adamson, Al-Kindī, chapter 3."
+        ]
+      },
+      {
+        "id": "plato",
+        "title": "Al-Kindī and the Platonic problem of the One and the Many",
+        "body": [
+          "There is a particularly interesting comparison to be made between al-Kindī's investigation of unity and a difficulty which Plato raises in the first part of the Parmenides.",
+          "In that dialogue, Parmenides asks the young Socrates to consider the manner in which a plurality of things possessing a common characteristic is related to the Form through which they possess it.",
+          "If several things are large in virtue of Largeness itself, and Largeness itself is also large, it appears possible to consider the original large things together with Largeness itself and ask what accounts for the largeness common to them all.",
+          "A further Form seems to be required. The same procedure can then be repeated indefinitely.",
+          "This difficulty, subsequently associated with the Third Man argument, raises a question concerning the relationship between an explanatory principle and the plurality which it explains.",
+          "If the principle possesses the relevant characteristic in precisely the same manner as the things whose possession of it it is intended to explain, what prevents the original explanatory difficulty from arising once again?",
+          "Al-Kindī's distinction between the unity of ordinary things and the unity of the True One offers an interesting perspective from which to examine this problem.",
+          "The unity of a house is compatible with its possession of parts. The unity of a species is compatible with its predication of numerous individuals. The unity of the True One, by contrast, excludes every form of multiplicity.",
+          "Consequently, to classify the True One alongside ordinary unified objects as one further instance of the same kind of unity would undermine the very distinction upon which al-Kindī's argument depends.",
+          "A contemporary structural interpretation of this relationship has been proposed by Ismail Gemaledin and Iusuf Gemaledin in Forms as Structure. On this interpretation, particular attention ought to be given to the distinction between the members of a plurality and the explanatory principles through which that plurality becomes intelligible.",
+          "This comparison is philosophically fruitful, although its historical and metaphysical limits should be observed. Al-Kindī did not formulate a modern mathematical theory of explanatory levels, and the True One of On First Philosophy possesses a causal significance which exceeds the activity of intellectual abstraction.",
+          "There is a considerable difference between the unity which the intellect recognises in a plurality and the principle which, according to al-Kindī, ultimately accounts for the existence and unity of that plurality.",
+          "The comparison with Plato therefore illuminates a common philosophical difficulty while leaving open the question of whether the two philosophers would have accepted the same solution.",
+          "See Plato, Parmenides, 132a–b, and Gemaledin and Gemaledin, Forms as Structure, section 6.3."
+        ]
+      },
+      {
+        "id": "divine-unity",
+        "title": "Divine simplicity, negative theology and creation",
+        "body": [
+          "Having established the existence of the True One, al-Kindī proceeds to examine what can legitimately be said of it.",
+          "The consequences of his argument are considerably more radical than the simple affirmation that there exists only one God.",
+          "A human being may be one in number while possessing numerous characteristics. A species may possess unity while being divided among its members. An intellect may be one while contemplating a multiplicity of intelligible objects.",
+          "None of these forms of unity satisfies the requirements imposed upon the first principle.",
+          "Al-Kindī accordingly denies that the True One possesses matter or form, belongs to a genus or species, admits a specific difference, or is characterised by quantity, quality and relation in the manner appropriate to created things.",
+          "Even the identification of the first principle with intellect becomes problematic. Intellectual activity involves distinctions which appear incompatible with absolute simplicity.",
+          "In this respect al-Kindī stands particularly close to Plotinus, for whom the One transcends Intellect. His position also bears an interesting relationship to the contemporary theological discussions of divine unity and attributes associated with the Muʿtazila, although the precise extent of his dependence upon Muʿtazilite theology remains uncertain.",
+          "The True One possesses unity essentially. Everything else possesses a unity which it receives and which is compatible with multiplicity.",
+          "The next step in al-Kindī's argument is perhaps the most significant. If multiplicity cannot exist without unity, and if everything belonging to the created order depends upon the unity through which it is constituted, the ultimate cause of unity must also be the ultimate cause of existence.",
+          "The bestowal of unity consequently becomes the bestowal of being.",
+          "Near the conclusion of On First Philosophy, al-Kindī employs the Neoplatonic vocabulary of emanation, fayḍ, to describe the derivation of unity from the True One. In the same passage he identifies this principle with the Originator and Creator of all things.",
+          "His use of the language of emanation should therefore be considered alongside his explicit commitment to creation. Reading him through philosophical systems developed by later thinkers risks obscuring the particular combination of doctrines he is attempting to defend.",
+          "A related discussion appears in the short treatise On the True Agent. Here al-Kindī distinguishes the agency of God from that of created causes.",
+          "God acts without being acted upon and possesses the distinctive power of originating being from non-being, an act designated by the term ibdāʿ. Created agents, by contrast, exercise their causal powers while themselves depending upon other causes.",
+          "Al-Kindī calls these secondary agents metaphorical agents. His acknowledgement of their dependence nevertheless allows him to investigate the natural processes through which particular effects occur.",
+          "An interesting difficulty remains. If the True One transcends the ordinary conditions of predication, in what sense can we legitimately describe it as a cause, a creator or a giver of unity?",
+          "This tension between divine transcendence and the necessity of speaking about divine action would remain one of the central problems of philosophical theology.",
+          "Primary texts: On First Philosophy, XVII–XX, especially pp. 54–56, and On the True Agent, pp. 73–75, in Adamson and Pormann."
+        ]
+      },
+      {
+        "id": "eternity",
+        "title": "The finitude of the world and the impossibility of an actual infinite",
+        "body": [
+          "Al-Kindī's rejection of the eternity of the world provides one of the clearest examples of his willingness to disagree with Aristotle.",
+          "Aristotle maintained that motion and time had no beginning and that the cosmos had always existed. The majority of the later Greek Neoplatonists similarly defended the eternity of the cosmos, although they understood its dependence upon higher principles in ways which differed considerably from Aristotle's own account.",
+          "An important exception was the sixth-century Christian philosopher John Philoponus, who subjected the Aristotelian and Neoplatonic arguments for eternity to extensive criticism.",
+          "Al-Kindī's arguments against the eternity of the world display a substantial dependence upon this Philoponian tradition.",
+          "One of his principal strategies consists in employing Aristotle's own rejection of an actual infinite against the doctrine of an eternal world.",
+          "Consider first the distinction between an actual and a potential infinite.",
+          "A line of finite length can be divided into successively smaller segments without our arriving at a final division beyond which further division is impossible. Similarly, given any finite number, we can always add another unit.",
+          "Neither operation requires us to possess a completed infinite quantity at any particular stage of the procedure.",
+          "Al-Kindī accepts the possibility of such indefinite extension or division while rejecting the existence of an actually infinite magnitude. His demonstrations draw upon geometrical considerations concerning equality, inequality and the relationship between a whole and its parts.",
+          "He then attempts to extend his conclusions concerning magnitude to the duration of the universe. Body, motion and time are intimately connected. Time measures motion, and the motion under consideration belongs to the physical universe. Al-Kindī argues that these cannot be separated from one another in their existence.",
+          "One of his most interesting arguments concerns the arrival of the present moment.",
+          "If the past were beginningless, an infinite succession of earlier temporal intervals would have preceded the present. Yet an infinite succession, he argues, cannot be traversed. Since the present moment has in fact been reached, the duration preceding it must be finite.",
+          "An Aristotelian might respond by asking from which moment this supposed traversal began.",
+          "For every particular moment in a beginningless past, the interval between that moment and the present could be finite. There would be no infinitely distant first moment from which the entire succession had to be traversed.",
+          "The disagreement consequently concerns the ontological status of a succession whose members have ceased to exist and whether their having occurred commits us to a completed actual infinity.",
+          "It is important here to distinguish two propositions which are occasionally treated as interchangeable. One is that the world depends upon God for its existence. The other is that the world began to exist.",
+          "Al-Kindī affirms both and offers arguments intended to establish them. The first proposition, however, does not by itself establish the second, as the considerably later metaphysics of Avicenna will make particularly clear.",
+          "Furthermore, if time belongs to the created physical order, the beginning of the world cannot be understood as an event occurring after an indefinitely long period during which God existed alone. Such a description would already presuppose the existence of the time whose beginning we are attempting to explain.",
+          "Primary texts: On First Philosophy, section two, and Three Texts against the Infinity of the World, in Adamson and Pormann, pp. 58–72. See also Adamson, Al-Kindī, chapter 4."
+        ]
+      },
+      {
+        "id": "soul",
+        "title": "The soul and its relationship to the body",
+        "body": [
+          "Al-Kindī's philosophical psychology draws upon several different strands of Greek thought. His surviving works approach the human soul through logical analysis, metaphysical argument, the interpretation of earlier philosophers and reflections concerning the proper conduct of human life.",
+          "Two particularly important texts are That There Are Incorporeal Substances and the Discourse on the Soul.",
+          "In the former, al-Kindī employs concepts derived from Aristotle's Categories in an attempt to establish that the soul is an incorporeal substance.",
+          "The argument proceeds through an identification of the soul with the intelligible form or species of the living thing. Since the living thing is a substance, and the species of a substance possesses substantial status, the soul must also be a substance. The species, however, cannot itself be a body, since it is common to a plurality of bodily individuals.",
+          "The conclusion is that the soul possesses substantial existence independently of corporeality.",
+          "The argument gives rise to an obvious difficulty. If the human soul is identified with the species common to human individuals, how are we to account for the numerical distinction between the souls of particular human beings?",
+          "The problem illustrates the difficulties involved in employing the Aristotelian distinction between primary and secondary substances to establish a strongly dualist conception of the soul.",
+          "The Discourse on the Soul adopts a rather different approach. Much of the work consists of statements attributed to Greek philosophers, particularly Plato, Pythagoras and Aristotle. These reports belong to a complex late antique tradition of philosophical transmission, and their attribution to the named philosophers cannot always be accepted literally.",
+          "The general orientation of the work is unmistakably Platonic. The rational soul is represented as a simple substance whose proper activity consists in the contemplation of intelligible reality.",
+          "The appetitive and irascible tendencies associated with embodied existence can interfere with this activity. The task of philosophical education consequently involves the purification and ordering of the soul.",
+          "An analogy employed in the text compares the soul to a mirror. A mirror covered with rust fails to reflect the objects placed before it with clarity. Once polished, its capacity to receive their images becomes manifest. Similarly, the purification of the soul enables it to apprehend intelligible things more clearly.",
+          "Philosophy acquires here an explicitly ethical significance. The quality of our intellectual life depends, at least in part, upon the manner in which we have ordered our desires.",
+          "Primary texts: That There Are Incorporeal Substances, pp. 107–110, and Discourse on the Soul, pp. 111–118, in Adamson and Pormann."
+        ]
+      },
+      {
+        "id": "intellect",
+        "title": "The four intellects, knowledge and recollection",
+        "body": [
+          "Al-Kindī's short treatise On the Intellect occupies an important place in the history of philosophical psychology. It belongs to the tradition of interpreting Aristotle's difficult remarks concerning intellect in the third book of De Anima.",
+          "The treatise begins by presenting its account as substantially consistent with the positions of both Aristotle and Plato. The doctrine which follows distinguishes four senses or conditions of intellect.",
+          "I. The intellect which is always in actuality.",
+          "II. The intellect which exists potentially in the human soul.",
+          "III. The intellect which has passed from potentiality into actuality and has become a possession of the soul.",
+          "IV. The intellect manifested in the actual exercise of acquired knowledge, sometimes called the second intellect.",
+          "The distinction becomes considerably easier to understand through an example which al-Kindī himself employs.",
+          "Consider a person who has never learned to write. Assuming the relevant natural capacities, he is potentially a writer. After acquiring the art of writing, he possesses something which he previously lacked. Yet he does not cease to possess this art when he puts down his pen. Finally, when he actually writes, the knowledge which he possesses becomes manifest in an activity.",
+          "The distinction between the possession and the exercise of knowledge allows us to explain how a person may know something without continuously thinking about it.",
+          "There is, however, a more fundamental question. How does the human intellect first acquire the intelligible forms which it subsequently possesses?",
+          "Al-Kindī appeals to the principle that what exists merely potentially requires something already actual to bring it into actuality. If the potential intellect were sufficient to actualise itself simply by possessing its own nature, it would be difficult to explain why it was ever merely potential.",
+          "He consequently introduces an intellect which is always in actuality and which serves as the source of intelligible forms for the human soul.",
+          "The four intellects should therefore not be understood as four separate faculties residing within an individual human being. The first intellect possesses a distinctive explanatory status, while the remaining distinctions concern the intellectual capacities and activities of the human soul.",
+          "Al-Kindī develops an analogy between sensation and intellection. A sensible object actualises the faculty of sensation, while an intelligible form actualises the intellectual capacity of the soul.",
+          "The analogy is particularly significant because it allows him to distinguish intellectual apprehension from the reception of sensible images. The intelligible form of a triangle, for instance, cannot be identified with any particular triangle which happens to be drawn on a surface.",
+          "In On Recollection, al-Kindī develops a considerably more explicitly Platonic account of intellectual knowledge. The soul is represented as remembering intelligible things which it possessed independently of its present bodily condition.",
+          "The relationship between this account and the theory of acquisition presented in On the Intellect is difficult to determine. One might attempt to understand the activity of the first intellect as the condition through which the soul becomes aware of what it already possesses in another respect. Whether this adequately reconciles the two texts remains open to discussion.",
+          "The later accounts of intellect developed by al-Fārābī and Avicenna would establish considerably more elaborate relationships between human cognition and separate intellects. Al-Kindī's short treatise represents an important early stage in this development, although the precise historical relationships between these theories must be established independently.",
+          "Primary texts: On the Intellect, especially paragraphs 2–8, and On Recollection, in Adamson and Pormann, pp. 93–106."
+        ]
+      },
+      {
+        "id": "ethics",
+        "title": "Ethics and the philosophical treatment of sorrow",
+        "body": [
+          "Among al-Kindī's surviving works, the epistle On Dispelling Sorrows, Fī al-ḥīla li-dafʿ al-aḥzān, is perhaps the most immediately accessible to a contemporary reader.",
+          "The work belongs to the ancient tradition of philosophical consolation. Its central concern is the manner in which a human being might acquire a greater degree of stability and freedom from distress through the examination and reformation of his desires.",
+          "Al-Kindī begins by identifying sorrow as a pain of the soul arising from the loss of something loved or the failure to acquire something desired.",
+          "The definition immediately suggests two possible approaches to the problem. We might attempt to secure the permanent possession of everything we love, or we might examine the character of our attachments and the extent to which the objects of our desires are capable of providing lasting satisfaction.",
+          "The first possibility encounters a fundamental difficulty. Everything belonging to the sensible world is subject to generation, corruption, alteration and loss. To desire the permanent possession of something whose nature makes its permanent possession impossible is to desire that the thing should cease to possess the characteristics which make it what it is.",
+          "Al-Kindī accordingly recommends directing our aspirations towards goods of the intellect, whose enjoyment does not depend upon the exclusive possession of perishable objects.",
+          "There is a particularly interesting relationship between this argument and his metaphysics. Sensible things possess a unity which is compatible with division and dissolution. The instability which characterises them metaphysically becomes a source of suffering when human beings demand from them a permanence which they cannot provide.",
+          "The epistle develops several practical means of cultivating a more appropriate relationship to external goods.",
+          "One consists in considering possessions as things temporarily entrusted to us. The return of a borrowed object to its owner may be unpleasant, yet it would be peculiar to describe the owner's request as an injustice merely because we had become accustomed to possessing what belonged to him.",
+          "Another is expressed through an extended analogy involving passengers who disembark from a ship during a temporary stop on an island.",
+          "Some attend to their needs and return promptly. Others become interested in the flowers, stones and shells which they encounter and carry them back to the ship. Their possessions gradually become burdensome, the flowers wither and the shells begin to decay. Still others wander so far in pursuit of what pleases them that they fail to return to the vessel.",
+          "Our passage through the sensible world, according to al-Kindī, resembles this temporary visit to the island.",
+          "The philosophical question concerns the extent to which our enjoyment of the things encountered during the journey interferes with the attainment of its purpose.",
+          "The argument also invites a serious objection. Does the instability of something provide sufficient reason to diminish our attachment to it? Might the love of another human being, for instance, possess a value which is inseparable from the possibility of grief?",
+          "Al-Kindī's answer depends upon his understanding of the rational soul, its proper perfection and its ultimate destination. The reader who rejects this metaphysical framework may nevertheless find considerable value in his examination of the relationship between desire, expectation and suffering.",
+          "The work displays affinities with Stoic, Platonic and Socratic ethical traditions, although the precise channels through which many of these materials reached its author remain uncertain.",
+          "Primary text: On Dispelling Sorrows, especially sections I–II, VIII and XI–XII, in Adamson and Pormann, pp. 245–266."
+        ]
+      },
+      {
+        "id": "science",
+        "title": "Mathematics, optics, music and medicine",
+        "body": [
+          "A reconstruction of al-Kindī's thought which restricted itself to metaphysics and philosophical psychology would leave unexplained a considerable portion of his intellectual activity.",
+          "His scientific investigations reveal an especially strong conviction concerning the capacity of mathematics to disclose the relationships underlying natural phenomena.",
+          "In optics, al-Kindī worked within the geometrical tradition associated with Euclid and Ptolemy. He defended an account of vision involving visual rays proceeding from the eye towards the objects of perception.",
+          "One difficulty concerned the relationship between the geometrical representation of visual rays and the apparent continuity of the visual field.",
+          "If vision were literally produced by a collection of distinct lines separated by intervening spaces, why should the surface of an object appear continuous to us? Al-Kindī accordingly developed an account of the visual cone as continuous, while retaining the possibility of analysing it geometrically through individual lines.",
+          "Although the physical theory of vision which he accepted was subsequently superseded, his investigation illustrates an important distinction between a mathematical representation and the physical reality which it represents.",
+          "His treatment of music similarly belongs to a mathematical tradition in which differences in pitch and the relationships between musical intervals are investigated through numerical proportion.",
+          "Perhaps the most striking application of this approach occurs in his pharmacological work commonly known in Latin as De gradibus, On Degrees.",
+          "Galenic medicine classified substances according to degrees of qualities such as heat, coldness, moisture and dryness. Al-Kindī attempted to establish a mathematical relationship between these degrees and to account for the properties of compound medicines through the proportions of their ingredients.",
+          "The historical interest of the undertaking lies partly in the attempt to move beyond the qualitative classification of substances towards a quantitative account of their relationships.",
+          "The attempt also reveals a difficulty which extends considerably beyond medieval pharmacology. From the fact that a mathematical progression possesses particularly elegant properties, it does not follow that the natural phenomenon under investigation conforms to that progression.",
+          "Al-Kindī's scientific writings are especially interesting in this respect because they allow us to examine both the explanatory power and the limitations of his mathematical conception of knowledge.",
+          "See Adamson, Al-Kindī, chapter 7, especially pp. 160–174."
+        ]
+      },
+      {
+        "id": "cosmology",
+        "title": "The heavens, natural causation and divine providence",
+        "body": [
+          "Al-Kindī's cosmological writings investigate the relationship between celestial motion and the processes of generation and corruption occurring in the world below the moon.",
+          "Following important elements of Aristotelian cosmology, he distinguishes the celestial region from the region composed of the four familiar elements of earth, water, air and fire.",
+          "The celestial bodies possess a nature different from that of the substances which undergo ordinary generation and corruption. Their regular movements contribute to the ordering of the lower world and to the production of the conditions under which terrestrial life becomes possible.",
+          "The annual movement of the sun and its relationship to seasonal changes provide a particularly accessible illustration of this general conception of celestial causality.",
+          "Al-Kindī extends this explanatory framework considerably further, attempting to account for the generation and alteration of minerals, plants and animals through the relationships between celestial movements and the elemental composition of terrestrial bodies.",
+          "His account displays an important debt to the philosophical tradition associated with Alexander of Aphrodisias.",
+          "The relationship between cosmology and theology becomes particularly evident in his treatise On the Prostration of the Outermost Body, which examines the Qur'anic statement that the stars and the trees prostrate themselves (55:6).",
+          "Al-Kindī begins by examining the different meanings of the Arabic verb sajada. Among its possible meanings is obedience, a usage which allows the apparent difficulty concerning the physical prostration of celestial bodies to be reformulated as a question concerning their obedience to divine command.",
+          "He then develops an account of the regular and purposive activity of the heavens, arguing that celestial bodies possess life and rationality and that their movement expresses their obedience to the Creator.",
+          "The interpretation offers an unusually clear example of his philosophical method. An investigation beginning with an ambiguity in Arabic vocabulary develops into a discussion of natural philosophy, psychology, celestial motion and divine providence.",
+          "His interest in astrology should also be understood within this historical conception of natural causality. Al-Kindī believed that a sufficiently developed knowledge of celestial relationships could provide a basis for predicting terrestrial occurrences.",
+          "A particularly ambitious account of celestial influence survives in Latin under the title De radiis, On Rays. Its attribution to al-Kindī has been seriously challenged in modern scholarship, and its doctrines should therefore be distinguished from those securely attested in his Arabic cosmological writings.",
+          "Primary texts: On the Proximate, Agent Cause of Generation and Corruption and On the Prostration of the Outermost Body, in Adamson and Pormann, pp. 153–186. See also Adamson, Al-Kindī, chapter 8."
+        ]
+      },
+      {
+        "id": "reception",
+        "title": "The Kindian tradition and the reception of al-Kindī",
+        "body": [
+          "The historical importance of al-Kindī must be distinguished from the extent to which later philosophers explicitly accepted his doctrines.",
+          "His immediate intellectual legacy included figures such as Aḥmad ibn al-Ṭayyib al-Sarakhsī and Abū Zayd al-Balkhī. Through the latter, an identifiable line of philosophical transmission extends to Abū al-Ḥasan al-ʿĀmirī.",
+          "These thinkers shared several characteristics with al-Kindī, including an interest in the relationship between philosophical knowledge and religious commitments, an extensive engagement with the particular sciences and an understanding of intellectual activity as contributing to the perfection of human life.",
+          "The expression 'Kindian tradition' is useful in describing these relationships, although it should not suggest an institution whose members subscribed to a fixed body of doctrines.",
+          "The development of Aristotelian philosophy in Baghdad during the tenth century introduced a somewhat different philosophical orientation. Philosophers associated with this later tradition devoted considerable attention to the logical corpus of Aristotle, its interpretation and its relationship to the other philosophical sciences.",
+          "Al-Fārābī and Avicenna would depart from al-Kindī on several fundamental questions, including the organisation of metaphysics and the eternity of the world.",
+          "Indeed, the frequency with which a philosopher is mentioned by his successors can provide a rather misleading indication of his historical importance. Al-Kindī helped establish the intellectual conditions under which later philosophers could formulate philosophical programmes considerably different from his own.",
+          "His writings also attracted explicit criticism. Abū Bakr al-Rāzī is reported to have responded to his criticism of alchemy. Averroes criticised his treatment of compound medicines. An Andalusian refutation traditionally attributed to Ibn Ḥazm preserves evidence concerning portions of On First Philosophy which are no longer extant, although the attribution of the refutation has itself been questioned.",
+          "In the Latin West, where he became known principally as Alkindus, his scientific and psychological writings attracted particular attention. On the Intellect circulated in two Latin translations, commonly associated with the titles De intellectu and De ratione.",
+          "His investigations in optics, astrology and pharmacology likewise became available to Latin readers. The Latin reception consequently developed an image of al-Kindī which differed in certain respects from that suggested by his surviving Arabic metaphysical works.",
+          "What ultimately distinguishes al-Kindī is the manner in which a considerable number of philosophical questions first acquired a sustained common expression in Arabic through his work.",
+          "How can the multiplicity of existing things depend upon an absolutely simple first principle? Can the world possess a temporal beginning? How does the human intellect acquire universal knowledge? What relationship exists between philosophical demonstration and prophetic revelation? Can the rational examination of our desires contribute to human happiness?",
+          "His answers to these questions would frequently be challenged. The questions themselves would occupy the attention of philosophers and theologians for centuries.",
+          "There is consequently a certain appropriateness in returning to the understanding of philosophical history which he expressed at the beginning of On First Philosophy. The value of an earlier thinker may consist partly in having made possible the discovery of truths which he himself did not discover.",
+          "Al-Kindī deserves to be read both for the philosophical possibilities which he opened to others and for the arguments which he advanced on his own behalf.",
+          "See Adamson, Al-Kindī, pp. 12–20, and Adamson, Al-Kindi, Stanford Encyclopedia of Philosophy, section 6."
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "category": "Primary texts and Arabic editions",
+        "entries": [
+          "Al-Kindī. Rasāʾil al-Kindī al-falsafiyya. Edited by Muḥammad ʿAbd al-Hādī Abū Rīda. 2 vols. Cairo, 1950–1953.",
+          "Rashed, Roshdi, and Jean Jolivet, eds. Œuvres philosophiques et scientifiques d'al-Kindī. Vol. II, Métaphysique et cosmologie. Leiden, Brill, 1998.",
+          "Ibn al-Nadīm. Kitāb al-Fihrist.",
+          "Ibn Abī Uṣaybiʿa. ʿUyūn al-anbāʾ fī ṭabaqāt al-aṭibbāʾ.",
+          "Ṣāʿid al-Andalusī. Ṭabaqāt al-umam.",
+          "Al-Qifṭī. Taʾrīkh al-ḥukamāʾ."
+        ]
+      },
+      {
+        "category": "English translations",
+        "entries": [
+          "Adamson, Peter, and Peter E. Pormann. The Philosophical Works of al-Kindī. Oxford University Press, 2012.",
+          "Ivry, Alfred L. Al-Kindi's Metaphysics. A Translation of Yaʿqūb ibn Isḥāq al-Kindī's Treatise On First Philosophy. Albany, State University of New York Press, 1974.",
+          "McGinnis, Jon, and David C. Reisman, eds. Classical Arabic Philosophy. An Anthology of Sources. Indianapolis, Hackett, 2007."
+        ]
+      },
+      {
+        "category": "Monographs and historical studies",
+        "entries": [
+          "Adamson, Peter. Al-Kindī. Great Medieval Thinkers. Oxford University Press, 2007.",
+          "Adamson, Peter. The Arabic Plotinus. A Philosophical Study of the Theology of Aristotle. London, Duckworth, 2002.",
+          "Gutas, Dimitri. Greek Thought, Arabic Culture. The Graeco-Arabic Translation Movement in Baghdad and Early Abbasid Society. London, Routledge, 1998.",
+          "Endress, Gerhard. The Circle of al-Kindī. Early Arabic Translations from the Greek and the Rise of Islamic Philosophy. In The Ancient Tradition in Christian and Islamic Hellenism, edited by Gerhard Endress and Remke Kruk. Leiden, 1997.",
+          "Jolivet, Jean. L'Intellect selon Kindī. Leiden, Brill, 1971."
+        ]
+      },
+      {
+        "category": "Encyclopaedia articles",
+        "entries": [
+          "Adamson, Peter. Al-Kindi. Stanford Encyclopedia of Philosophy. Substantive revision, 2024.",
+          "Adamson, Peter. The Theology of Aristotle. Stanford Encyclopedia of Philosophy. Summer 2025 edition.",
+          "D'Ancona, Cristina. Greek Sources in Arabic and Islamic Philosophy. Stanford Encyclopedia of Philosophy. Spring 2022 edition."
+        ]
+      },
+      {
+        "category": "Comparative philosophy and contemporary interpretations",
+        "entries": [
+          "Gemaledin, Ismail, and Iusuf Gemaledin. Forms as Structure. Level and Regress in Plato, Aristotle, and al-Kindī. Manuscript, 2026.",
+          "Plato. Parmenides, especially 130a–135d.",
+          "Aristotle. Metaphysics, especially books I, III and XIII.",
+          "Aristotle. De Anima, book III.",
+          "Plotinus. Enneads, especially IV–VI.",
+          "Proclus. Elements of Theology, especially propositions 1–13."
+        ]
+      }
+    ]
+  }

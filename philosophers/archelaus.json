@@ -1,0 +1,96 @@
+{
+  "id": "archelaus",
+  "name": "Archelaus of Athens",
+  "fullName": "",
+  "originalName": "Ἀρχέλαος",
+  "epithet": "",
+  "aliases": [
+    "Archelaos",
+    "Archelaus of Miletus",
+    "DK 60"
+  ],
+  "dates": "5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 60,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Classical Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Natural philosophy",
+    "Origins of society",
+    "Mind",
+    "Nature and convention",
+    "Justice"
+  ],
+  "question": "At what point in a history of the natural world should we begin talking about laws?",
+  "summary": "Archelaus is often remembered as the pupil of Anaxagoras and the teacher of Socrates. A much more interesting reason for reading the reports about him is that a single narrative appears to have taken his audience from the separation of hot and cold to the establishment of human institutions.",
+  "body": [
+    "Imagine that you have just finished a perfectly satisfactory account of how human beings came to inhabit the earth. Have you thereby explained how one of them came to be a magistrate, another a citizen and a third an exile?"
+  ],
+  "sections": [
+    {
+      "id": "teacher",
+      "title": "Between Anaxagoras and Socrates",
+      "body": [
+        "Diogenes Laertius gives us two possible places of origin, Athens and Miletus. He also gives Archelaus an unusually convenient position in the history of philosophy. The study of nature passes from Ionia to Athens and, with Socrates, gives way to ethics. Archelaus is made to stand at the point of transition.",
+        "There is evidence of an association beyond this tidy succession. Diogenes reports that Ion of Chios knew of a journey to Samos made by Socrates in the company of Archelaus. Travelling together and receiving a philosophical education from someone are different things. The anecdote cannot establish the extent of Socrates’ debt."
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "From a mixture to living beings",
+      "body": [
+        "The account preserved by Hippolytus begins in territory familiar from Anaxagoras. There is an original mixture and an account of the separation of hot and cold (DK 60 A4). The precise relation of Mind to the mixture is difficult to reconstruct from the text.",
+        "The story becomes particularly interesting when the earth has taken shape. As it is warmed, living creatures, human beings among them, emerge where hot and cold mingle. The mud which produced them also supplies their earliest nourishment. Later they reproduce from one another.",
+        "The first humans thus face much the same difficulty as Anaximander’s. Whatever account we give of the origin of a living thing has to explain how it survives long enough to reproduce. A history of life is already more demanding than a list of the materials of a body."
+      ]
+    },
+    {
+      "id": "animals",
+      "title": "A difference of degree",
+      "body": [
+        "Hippolytus also reports that animals generally possess mind, though they differ in the speed with which they make use of it. Compare Alcmaeon’s sharp distinction between the animals which perceive and the human being who also understands. The two accounts make very different demands upon an explanation of human society.",
+        "If some intelligence is already present in other animals, we can hardly end our enquiry by saying that people founded cities because people alone are intelligent. We must ask what human beings did with a capacity which, in some measure, they shared with other creatures."
+      ]
+    },
+    {
+      "id": "law",
+      "title": "Who made an act unjust?",
+      "body": [
+        "In the same report human beings distinguish themselves through leaders, laws, crafts and communities. Diogenes adds that the just and the shameful depend upon convention (nomos) rather than nature (physis). How far Archelaus developed this claim into an ethical doctrine is disputed.",
+        "Consider a law determining who inherits a field. We may explain how human beings came to cultivate land without having decided whether a daughter should inherit it on the same terms as a son. To explain why a particular rule came into force is yet another task. And even after completing both explanations we can still ask whether the rule is just.",
+        "It is for this reason that the traditional division of labour between Archelaus the natural philosopher and Socrates the moral philosopher is so unsatisfactory. The further a history of nature follows human beings into their common life, the harder it becomes to say exactly where the questions of ethics begin."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius II.16–17 (DK 60 A1) and II.23, on Ion’s report of the journey to Samos.",
+        "Hippolytus, Refutation I.9 (DK 60 A4), on the formation of the world, animals and civic life.",
+        "Compare Plato, Phaedo 96a–c, where the proposed explanations are left anonymous."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Gábor Betegh, “Archelaus on Cosmogony and the Origins of Social Institutions”, Oxford Studies in Ancient Philosophy 51 (2016).",
+        "“Archelaus (1)”, Oxford Classical Dictionary."
+      ]
+    }
+  ],
+  "status": "draft"
+}

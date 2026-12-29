@@ -1,0 +1,27 @@
+[
+  {
+    "id": "graeca",
+    "title": "Philosophia Graeca",
+    "description": "Greek philosophy from the Presocratics to late antiquity."
+  },
+  {
+    "id": "platonica",
+    "title": "Philosophia Platonica",
+    "description": "Plato, the Academy and the many lives of Platonism."
+  },
+  {
+    "id": "latina",
+    "title": "Philosophia Latina",
+    "description": "Philosophical writing in Latin, from Rome onwards."
+  },
+  {
+    "id": "islamica",
+    "title": "Philosophia Islamica",
+    "description": "Philosophy in the Islamic world, from the translation movement to Mullā Ṣadrā."
+  },
+  {
+    "id": "europaea",
+    "title": "Philosophia Europaea",
+    "description": "Modern European philosophy and its readings of earlier traditions."
+  }
+]
