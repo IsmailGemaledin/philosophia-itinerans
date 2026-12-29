@@ -1193,7 +1193,7 @@ async function loadPhilosopher(id) {
 async function loadPhilosophers() {
 
   const path =
-    './data/philosophers/philosophers.json';
+    './philosophers/philosophers.json';
 
   const index = await loadJSON(path);
 
