@@ -6,7 +6,7 @@ createServer(async (req,res) => {
   const file = path === '/' ? '/index.html' : path;
   const mime = types[file.split('.').pop()];
   try {
-    if (!mime || !/^\/(index\.html|(?:data|assets)\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+(?:\.[a-zA-Z0-9_-]+)*\.(js|css|json))$/.test(file)) throw Error();
+    if (!mime || !/^\/(index\.html|(?:data|assets|philosophers)\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+(?:\.[a-zA-Z0-9_-]+)*\.(js|css|json))$/.test(file)) throw Error();
     const data = await readFile(new URL('..' + file, import.meta.url));
     res.writeHead(200,{'Content-Type':mime + '; charset=utf-8','Cache-Control':'no-store'});
     res.end(data);

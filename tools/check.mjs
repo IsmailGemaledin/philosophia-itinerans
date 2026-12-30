@@ -1,4 +1,4 @@
-import {readdirSync, readFileSync} from 'node:fs';
+import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 const keys = {
   philosophers:['name','question','dates'],
@@ -10,15 +10,18 @@ const db = {};
 for (const type of Object.keys(keys)) {
   let list;
   if (type === 'philosophers') {
-    const ids = JSON.parse(readFileSync(new URL('../data/philosophers/philosophers.json', import.meta.url)));
+    const root = new URL('../philosophers/', import.meta.url);
+    const directory = existsSync(new URL('philosophers.json', root))
+      ? root : new URL('../data/philosophers/', import.meta.url);
+    const ids = JSON.parse(readFileSync(new URL('philosophers.json', directory)));
     assert(Array.isArray(ids) && ids.every(id => typeof id === 'string' && /^[a-z0-9-]+$/.test(id)), 'Philosopher index must be an array of IDs');
     assert.equal(new Set(ids).size, ids.length, 'Duplicate philosopher ID in index');
-    const files = readdirSync(new URL('../data/philosophers/', import.meta.url))
+    const files = readdirSync(directory)
       .filter(file => file.endsWith('.json') && file !== 'philosophers.json')
       .map(file => file.slice(0, -5))
       .sort();
     assert.deepEqual([...ids].sort(), files, 'Philosopher index and individual files must match');
-    list = ids.map(id => JSON.parse(readFileSync(new URL('../data/philosophers/' + id + '.json', import.meta.url))));
+    list = ids.map(id => JSON.parse(readFileSync(new URL(id + '.json', directory))));
     list.forEach((x, i) => assert.equal(x.id, ids[i], 'Philosopher file ID must match index: ' + ids[i]));
   } else {
     list = JSON.parse(readFileSync(new URL('../data/' + type + '.json', import.meta.url)));
