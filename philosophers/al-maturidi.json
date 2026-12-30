@@ -1,0 +1,52 @@
+{
+  "id": "al-maturidi",
+  "name": "Abū Manṣūr al-Māturīdī",
+  "originalName": "أبو منصور محمد بن محمد الماتريدي",
+  "dates": "Died 944",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How can an inherited belief be justified when my neighbour has inherited its opposite?",
+  "aliases": [
+    "Abu Mansur al-Maturidi",
+    "Maturidism",
+    "Samarqand",
+    "أبو منصور الماتريدي"
+  ],
+  "summary": "Al-Māturīdī of Samarqand opens his Book of Divine Unity with an inquiry into the grounds on which human beings claim knowledge. His opponents include the Baghdad Muʿtazilite al-Kaʿbī.",
+  "body": [
+    "My teacher is trustworthy. Your teacher is trustworthy. Our teachers disagree. Repeating the first two sentences a little more loudly seems unlikely to settle the third."
+  ],
+  "sections": [
+    {
+      "id": "the-problem-of-imitation",
+      "title": "The problem of imitation",
+      "body": [
+        "Conflicting communities can offer exactly the same appeal to the authority of their predecessors. An inquirer needs a way to discriminate between them. The demand applies with particular force to the grounds for recognising a messenger."
+      ]
+    },
+    {
+      "id": "three-resources",
+      "title": "Three resources",
+      "body": [
+        "Perception, reports and rational consideration all enter al-Māturīdī’s account. What I have seen for myself covers a very small portion of the world. Reports extend that range enormously. Judgement is required both to assess a report and to understand what a perceived event indicates about its cause.",
+        "The person who offers me an argument against the use of rational reflection has already given me an interesting example of its use."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Māturīdī, Kitāb al-Tawḥīd, opening discussion of the means of knowledge."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Ulrich Rudolph, Al-Māturīdī and the Development of Sunnī Theology in Samarqand (English translation, 2015)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "al-khayyat",
+  "name": "Abū l-Ḥusayn al-Khayyāṭ",
+  "originalName": "أبو الحسين عبد الرحيم الخياط",
+  "dates": "Late 9th and early 10th centuries",
+  "collections": [
+    "islamica"
+  ],
+  "question": "When I say that God can create a thing, what does the word “thing” refer to before He creates it?",
+  "aliases": [
+    "Abu al-Husayn al-Khayyat",
+    "ʿAbd al-Raḥīm al-Khayyāṭ",
+    "أبو الحسين الخياط"
+  ],
+  "summary": "A Baghdad Muʿtazilite, al-Khayyāṭ defended his school against Ibn al-Rāwandī and became a teacher of Abū l-Qāsim al-Balkhī.",
+  "body": [
+    "The house I intend to build has two doors. If I abandon the project tomorrow, how many doors will the house have had?"
+  ],
+  "sections": [
+    {
+      "id": "a-possible-object",
+      "title": "A possible object",
+      "body": [
+        "The dispute about whether the nonexistent is a thing turns in part on the need to distinguish one object of knowledge or power from another. God can create a body. He can also create a colour. Even before creation it seems we can say which of the two would occupy a place.",
+        "Al-Khayyāṭ acquired a reputation for granting particularly extensive determinations to what has yet to exist. His critics wondered how much work this left for creation."
+      ]
+    },
+    {
+      "id": "a-defence-that-preserves-an-attack",
+      "title": "A defence that preserves an attack",
+      "body": [
+        "The Intiṣār answers Ibn al-Rāwandī’s attack on the Muʿtazila. One of its attractions is the insistence that an author’s report of an opinion, a hypothetical concession and his own considered judgement can be three quite different things."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Khayyāṭ, Kitāb al-Intiṣār, ed. H. S. Nyberg."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Richard M. Frank, Beings and Their Attributes (1978), for the Basran development of the question."
+      ]
+    }
+  ],
+  "status": "draft"
+}

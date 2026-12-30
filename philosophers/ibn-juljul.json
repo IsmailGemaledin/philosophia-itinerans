@@ -1,0 +1,52 @@
+{
+  "id": "ibn-juljul",
+  "name": "Ibn Juljul",
+  "originalName": "سليمان بن حسان ابن جلجل",
+  "dates": "Born 944, active in 987",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What does it take to translate the name of a plant?",
+  "aliases": [
+    "Ibn Juljul al-Andalusi",
+    "Sulayman ibn Hassan",
+    "Cordoba"
+  ],
+  "summary": "Ibn Juljul was a physician in Córdoba. In 987 he completed a history of physicians and sages in which the careers of his Andalusian predecessors take their place alongside those of the ancients.",
+  "body": [
+    "Suppose the Greek text of Dioscorides is in perfect condition. I can pronounce the name of a drug, decline it and translate every word of the directions for administering it. Which of the plants on the table am I to administer?"
+  ],
+  "sections": [
+    {
+      "id": "a-book-arrives-in-cordoba",
+      "title": "A book arrives in Córdoba",
+      "body": [
+        "In Ibn Juljul’s account, a Greek manuscript of Dioscorides sent from Byzantium created a practical problem for the court of ʿAbd al-Raḥmān III. A previous Arabic version had left a number of names in Greek. The work of the monk Nicholas and the local scholars involved matching names, descriptions and substances.",
+        "There is an epistemological lesson in the story. Agreement between two dictionaries is quite compatible with both readers pointing to the wrong plant."
+      ]
+    },
+    {
+      "id": "generations-of-sages",
+      "title": "Generations of sages",
+      "body": [
+        "Ibn Juljul’s Ṭabaqāt supplies another kind of identification. It gives the people who practised and transmitted a science a time, a place and colleagues. The Andalusian lives in particular allow us to compare the history of a book with the history of the skills required to use it."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn Juljul, Ṭabaqāt al-aṭibbāʾ wa-l-ḥukamāʾ and the account of Dioscorides in his Tafsīr asmāʾ al-adwiya al-mufrada."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Oliver Kahl, trans., Ibn Juljul’s Generations of Physicians and Sages (Brill).",
+        "Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (2005), chronology, p. xvi."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "abu-zayd-al-balkhi",
+  "name": "Abū Zayd al-Balkhī",
+  "originalName": "أبو زيد أحمد بن سهل البلخي",
+  "dates": "849/850–934",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Why should the healthy man study the passions before he is overcome by one?",
+  "aliases": [
+    "Abu Zayd al-Balkhi",
+    "Ahmad ibn Sahl",
+    "Sustenance of Bodies and Souls",
+    "أبو زيد البلخي"
+  ],
+  "summary": "Abū Zayd studied with al-Kindī and taught al-ʿĀmirī. His Sustenance of Bodies and Souls gives the preservation of psychic well-being a place beside the preservation of bodily health.",
+  "body": [
+    "I can give an excellent account of the disadvantages of anger, provided you have the courtesy to ask me when I am calm."
+  ],
+  "sections": [
+    {
+      "id": "an-argument-kept-in-reserve",
+      "title": "An argument kept in reserve",
+      "body": [
+        "Al-Balkhī distinguishes preserving a good condition from restoring it after a disturbance. One can prepare considerations against fear, anger and grief in advance, when one is still capable of judging their worth. The angry man who has to invent his entire philosophy of anger on the spot is at a considerable disadvantage."
+      ]
+    },
+    {
+      "id": "whose-thought-is-it",
+      "title": "Whose thought is it?",
+      "body": [
+        "Help may come from a trusted companion or from thoughts a person has made his own. The distinction makes a small philosophical problem visible. If I agreed yesterday with a proposition which seems absurd to me today, what has altered? Sometimes a passion has changed the importance I assign to the very same facts."
+      ]
+    },
+    {
+      "id": "an-inheritance",
+      "title": "An inheritance",
+      "body": [
+        "Compare al-Kindī’s On the Means of Dispelling Sorrows. Both writers take the ordering of attachment seriously. Al-Balkhī gives us a particularly rich account of the occasions on which our ordinary resources for reasoning become least available."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Zayd al-Balkhī, Maṣāliḥ al-abdān wa-l-anfus, second part, especially the chapters on preservation and anger."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Peter Adamson, “Al-Kindī and the reception of Greek philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 51.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), p. 95, note 69."
+      ]
+    }
+  ],
+  "status": "draft"
+}

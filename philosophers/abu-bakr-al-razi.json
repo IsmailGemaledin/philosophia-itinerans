@@ -1,0 +1,78 @@
+{
+  "id": "abu-bakr-al-razi",
+  "name": "Abū Bakr al-Rāzī",
+  "originalName": "أبو بكر محمد بن زكريا الرازي",
+  "dates": "c. 865–925 or 932",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How closely must a philosopher imitate the life of Socrates?",
+  "aliases": [
+    "Rhazes",
+    "Abu Bakr al-Razi",
+    "Muhammad ibn Zakariyya al-Razi",
+    "al-Razi",
+    "أبو بكر الرازي",
+    "أبو بكر محمد بن زكريا الرازي"
+  ],
+  "summary": "A physician from Rayy, Abū Bakr wrote on the treatment of bodies and souls, disputed the authority of Galen and defended a cosmology of five eternal principles. His critics had questions about his standard of living.",
+  "body": [
+    "I wonder how many of us, on announcing our admiration for Socrates, would be prepared to have somebody inspect our wardrobe. Al-Rāzī appears to have had acquaintances of precisely this disposition."
+  ],
+  "sections": [
+    {
+      "id": "the-two-lives-of-socrates",
+      "title": "The two lives of Socrates",
+      "body": [
+        "His accusers in The Philosopher’s Way of Life have a formidable list. Socrates avoided kings, ate sparingly and lived in extraordinary poverty. Some details, including the barrel, will sound familiar to readers of the life of Diogenes. How is a prosperous physician who frequents courts to call himself a follower of such a man?",
+        "Al-Rāzī allows that Socrates surpassed him. The concession is carefully limited. A student can fall short of his master in the degree of his devotion to knowledge while pursuing the very same end. Moreover, the life of Socrates itself had changed. Why should his most austere period alone bind his admirers?"
+      ]
+    },
+    {
+      "id": "what-would-count-as-excessive-asceticism",
+      "title": "What would count as excessive asceticism?",
+      "body": [
+        "We may inflict pain to avert a greater injury. The principle makes immediate sense in the hands of a surgeon. Al-Rāzī extends it to the treatment of animals, including the beasts we overwork and those a ruler hunts for pleasure.",
+        "Now include the ascetic himself among the creatures whose suffering requires justification. It becomes possible to be unjust to oneself by refusing the ordinary comforts of life. Philosophy imposes a lower limit on self-denial as well as an upper limit on indulgence."
+      ]
+    },
+    {
+      "id": "five-eternals",
+      "title": "Five eternals",
+      "body": [
+        "The traditional list comprises the Creator, soul, matter, absolute place and absolute time. Consider an empty room. Remove its contents, then its walls. Have you succeeded in removing the possibility of pointing in one direction rather than another? The argument for absolute place draws on the difficulty of imagining its elimination.",
+        "A critic might reply that I have retained an observer with an outstretched arm. The question is whether such an exercise discloses a reality independent of bodies or a condition under which a human being imagines their absence. Much of the cosmology reaches us through quotations and refutations."
+      ]
+    },
+    {
+      "id": "learning-to-disagree-with-galen",
+      "title": "Learning to disagree with Galen",
+      "body": [
+        "In the Doubts, al-Rāzī proposes to examine even passages where Galen reached the right conclusion with insufficient proof. A successful answer can therefore leave a scientific failure entirely intact. It is difficult to imagine a more exacting expression of loyalty to the author of a work on demonstration."
+      ]
+    },
+    {
+      "id": "the-other-al-razi",
+      "title": "The other al-Rāzī",
+      "body": [
+        "Abū Ḥātim al-Rāzī presents a disputant who questions the need for prophets. The identification with the physician has a long history. The literary setting, the loss of relevant works and competing reports about his treatment of revelation make a verbatim reconstruction of his creed especially precarious."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Bakr al-Rāzī, The Philosopher’s Way of Life, especially §§6–24, and Doubts against Galen, opening."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 36–53.",
+        "Abū Ḥātim al-Rāzī, Aʿlām al-nubuwwa. See Peter Adamson, “Abu Bakr al-Razi”, Stanford Encyclopedia of Philosophy."
+      ]
+    }
+  ],
+  "status": "draft"
+}

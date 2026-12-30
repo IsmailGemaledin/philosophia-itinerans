@@ -1,0 +1,59 @@
+{
+  "id": "al-ashari",
+  "name": "Abū l-Ḥasan al-Ashʿarī",
+  "originalName": "أبو الحسن علي بن إسماعيل الأشعري",
+  "dates": "c. 873–935/936",
+  "collections": [
+    "islamica"
+  ],
+  "question": "If God creates my action, in what sense is the action mine?",
+  "aliases": [
+    "Abu al-Hasan al-Ashari",
+    "Asharism",
+    "kasb",
+    "أبو الحسن الأشعري"
+  ],
+  "summary": "Al-Ashʿarī studied with Abū ʿAlī al-Jubbāʾī before developing a rival theology. His account of acquisition became a starting point for centuries of argument about divine and human agency.",
+  "body": [
+    "My hand rises because I wish to greet a friend. On another occasion it trembles. I can distinguish these experiences even with my eyes shut. A theory of divine power owes me an explanation of the difference."
+  ],
+  "sections": [
+    {
+      "id": "created-power",
+      "title": "Created power",
+      "body": [
+        "Al-Ashʿarī reserves the creation of acts to God. An acquired act occurs in connection with a power God creates in the human agent. A tremor and an intentional greeting thus differ in their relation to the person in whom the movement occurs. The term kasb designates acquisition."
+      ]
+    },
+    {
+      "id": "responsibility",
+      "title": "Responsibility",
+      "body": [
+        "The critic can concede that the relation distinguishes voluntary motion and still ask whether it is sufficient for responsibility. Must I produce the act in order to deserve praise for it? How long before acting must I have the power to act? Later Ashʿarīs developed different accounts of the contribution of created power."
+      ]
+    },
+    {
+      "id": "reading-an-opponent",
+      "title": "Reading an opponent",
+      "body": [
+        "His Maqālāt preserves a remarkable range of competing accounts of bodies, attributes and action. The reader interested in al-Ashʿarī’s own answer should set this survey alongside his more directly argumentative works."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Ashʿarī, Kitāb al-Lumaʿ, sections on capacity and acquisition, and Maqālāt al-islāmiyyīn."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Richard J. McCarthy, The Theology of al-Ashʿarī (1953).",
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. xxviii–xxxi."
+      ]
+    }
+  ],
+  "status": "draft"
+}

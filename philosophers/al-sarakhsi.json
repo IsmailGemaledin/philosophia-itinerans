@@ -1,0 +1,52 @@
+{
+  "id": "al-sarakhsi",
+  "name": "Aḥmad ibn al-Ṭayyib al-Sarakhsī",
+  "originalName": "أحمد بن الطيب السرخسي",
+  "dates": "Died 899",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How much of a teacher’s philosophy can one recover from a pupil’s account of another religion?",
+  "aliases": [
+    "al-Sarakhsi",
+    "Ahmad ibn al-Tayyib",
+    "al-Saraksi"
+  ],
+  "summary": "A pupil of al-Kindī, al-Sarakhsī wrote on subjects ranging from music to geography and the religious practices of the Sabians. His career eventually took him into the service of the Abbasid caliph al-Muʿtaḍid.",
+  "body": [
+    "We have lost a great deal of what al-Kindī wrote. Occasionally a bibliographer tells us that one of his pupils recorded what he had said. Then we discover that we have lost the pupil’s book as well."
+  ],
+  "sections": [
+    {
+      "id": "the-sabians-of-harran",
+      "title": "The Sabians of Ḥarrān",
+      "body": [
+        "In his account of the religious communities of his day, Ibn al-Nadīm transmits material on the Harranians through al-Sarakhsī, who invokes al-Kindī. A description of a religion has passed through several acts of selection before it reaches us. The philosopher interested in first causes and the worshipper describing a rite need hardly begin in the same place."
+      ]
+    },
+    {
+      "id": "the-fortunes-of-a-pupil",
+      "title": "The fortunes of a pupil",
+      "body": [
+        "The catalogue of al-Sarakhsī’s writings includes works on the mathematical sciences, music and the conduct of life. His work as tutor and court companion gave such learning an audience in government. He was imprisoned and eventually killed. Reports about the secret that supposedly cost him his position have rather more narrative detail than certainty."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn al-Nadīm, Fihrist, accounts of al-Sarakhsī and the Harranians."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Franz Rosenthal, Aḥmad b. aṭ-Ṭayyib as-Saraḫsî (1943).",
+        "Peter Adamson, “Al-Kindī and the reception of Greek philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 51.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), p. 95, note 69."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ibn-masarra",
+  "name": "Ibn Masarra",
+  "originalName": "محمد بن عبد الله بن مسرة الجبلي",
+  "dates": "883–931",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Could somebody who had never heard a prophet read the signs to which the prophets point?",
+  "aliases": [
+    "Muhammad ibn Masarra",
+    "Ibn Masarra al-Jabali",
+    "ابن مسرة"
+  ],
+  "summary": "Ibn Masarra of Córdoba wrote about contemplation and the meanings of letters. His Epistle on Reflection leads the reader from ordinary visible things towards knowledge of their source.",
+  "body": [
+    "We speak of reading two books, scripture and the world. What would it be to misread a mountain?"
+  ],
+  "sections": [
+    {
+      "id": "following-the-signs",
+      "title": "Following the signs",
+      "body": [
+        "The Qurʾānic word āya can designate both a verse and a sign. Ibn Masarra’s contemplative begins with features of the world whose dependence calls for explanation. A thing that receives an arrangement, changes or serves an end directs the inquirer beyond itself. Even the heavens become a stage in the ascent."
+      ]
+    },
+    {
+      "id": "two-directions",
+      "title": "Two directions",
+      "body": [
+        "The messenger brings guidance down to the human listener. The reflective reader travels upwards from the effects. One test of the journey is whether the traveller recognises in revelation what he has reached by reflection. The convergence leaves us a question about education. How independently could we have made the ascent once somebody had taught us which signs to attend to?"
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn Masarra, Risālat al-Iʿtibār and Kitāb Khawāṣṣ al-ḥurūf."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Sarah Stroumsa and Sara Sviri, “The Beginnings of Mystical Philosophy in al-Andalus. Ibn Masarra and his Epistle on Contemplation” (2009)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

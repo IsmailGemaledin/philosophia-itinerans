@@ -1,0 +1,63 @@
+{
+  "id": "abu-hayyan-al-tawhidi",
+  "name": "Abū Ḥayyān al-Tawḥīdī",
+  "originalName": "أبو حيان علي بن محمد التوحيدي",
+  "dates": "c. 930–early 11th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Why must we learn to know things when nobody has to teach us to be ignorant?",
+  "aliases": [
+    "Abu Hayyan al-Tawhidi",
+    "al-Muqabasat",
+    "al-Imta wa-l-Muanasa",
+    "Hawamil",
+    "Baghdad",
+    "أبو حيان التوحيدي"
+  ],
+  "summary": "Al-Tawḥīdī studied with Yaḥyā ibn ʿAdī and frequented the gatherings of Abū Sulaymān al-Sijistānī. His writings preserve an entire society of arguers, many of whom we should otherwise know only by their names.",
+  "body": [
+    "I should recommend beginning with the fifteenth question of the Hawāmil. It takes very little time to read and rather longer to decide whether the question is as silly as it first appears."
+  ],
+  "sections": [
+    {
+      "id": "does-ignorance-require-instruction",
+      "title": "Does ignorance require instruction?",
+      "body": [
+        "A child ignorant of geometry can acquire knowledge of it. But a man can also acquire an impressive number of false geometrical convictions from a bad teacher. If ignorance means the mere absence of knowledge, it is easy to see why it requires no teacher. If it means a settled disposition to give a false answer, the matter looks very different.",
+        "This is one way of feeling the force of al-Tawḥīdī’s question before reading Miskawayh’s response. Try deciding whether the philosopher has answered the question his correspondent asked or improved it into a different question."
+      ]
+    },
+    {
+      "id": "writing-down-a-conversation",
+      "title": "Writing down a conversation",
+      "body": [
+        "In the Muqābasāt, philosophical questions pass from speaker to speaker. In the Imtāʿ we encounter the famous contest between the grammarian al-Sīrāfī and the logician Mattā. The choice of where to interrupt, whom to allow a reply and which joke to preserve can decide how an argument appears to posterity."
+      ]
+    },
+    {
+      "id": "the-claims-of-friendship",
+      "title": "The claims of friendship",
+      "body": [
+        "In his writing on friendship al-Tawḥīdī brings a more personal difficulty to the literature of ethics. The very man who can tell you exactly what a friend ought to be may be unable to name anybody who answers to the description. He was wonderfully attentive to the difference between a definition and a person."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Tawḥīdī, al-Muqābasāt, al-Imtāʿ wa-l-muʾānasa, al-Ṣadāqa wa-l-ṣadīq and al-Hawāmil wa-l-shawāmil, question 15, with Miskawayh."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Sophia Vasalou and James E. Montgomery, trans., The Philosopher Responds (2019).",
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–122.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), pp. 163–164."
+      ]
+    }
+  ],
+  "status": "draft"
+}

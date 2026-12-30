@@ -1,0 +1,51 @@
+{
+  "id": "qusta-ibn-luqa",
+  "name": "Qusṭā ibn Lūqā",
+  "originalName": "قسطا بن لوقا البعلبكي",
+  "dates": "c. 820–c. 912",
+  "collections": [
+    "islamica"
+  ],
+  "question": "When the physician speaks of a spirit moving through the body, has he located the soul?",
+  "aliases": [
+    "Qusta ibn Luqa",
+    "Costa ben Luca",
+    "Qusta ibn Luqa al-Baalbakki"
+  ],
+  "summary": "Qusṭā, a Christian physician and translator from Baalbek, wrote a treatise on the distinction between soul and spirit that also circulated widely in Latin.",
+  "body": [
+    "A person loses sensation in a hand. Has a portion of the soul left by the fingertips? The question sounds peculiar until one considers how easily we speak of the soul as present throughout a living body."
+  ],
+  "sections": [
+    {
+      "id": "two-explanations",
+      "title": "Two explanations",
+      "body": [
+        "In the Difference between Spirit and Soul, rūḥ can name a subtle body. The medical account follows the production and distribution of vital and psychic spirit through the organs. A pathway can be obstructed and a bodily instrument damaged. The philosophical inquiry into nafs asks what accounts for the capacities of a living thing."
+      ]
+    },
+    {
+      "id": "what-the-distinction-buys-us",
+      "title": "What the distinction buys us",
+      "body": [
+        "Suppose I identify the means by which sensation reaches an organ. I have yet to say what it is for an animal to sense anything. Qusṭā gives the physician and the philosopher a way of specifying their respective questions while continuing to investigate the same patient."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Qusṭā ibn Lūqā, On the Difference between Spirit and Soul, known in Latin as De differentia spiritus et animae."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Judith Carol Wilcox, On the Transmission and Influence of Qusṭā ibn Lūqā’s “On the Difference between Spirit and Soul”, doctoral dissertation.",
+        "For the Latin reception of his other works, see Charles Burnett, “Arabic into Latin”, in The Cambridge Companion to Arabic Philosophy (2005), pp. 371–372."
+      ]
+    }
+  ],
+  "status": "draft"
+}

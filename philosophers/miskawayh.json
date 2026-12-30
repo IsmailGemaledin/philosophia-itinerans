@@ -1,0 +1,71 @@
+{
+  "id": "miskawayh",
+  "name": "Miskawayh",
+  "originalName": "أبو علي أحمد بن محمد مسكويه",
+  "dates": "c. 932–1030",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Could a man become just by withdrawing to a mountain where there was nobody left to wrong?",
+  "aliases": [
+    "Ibn Miskawayh",
+    "Miskawaih",
+    "Ibn Maskawayh",
+    "Ahmad ibn Muhammad",
+    "Tahdhib al-Akhlaq",
+    "ابن مسكويه"
+  ],
+  "summary": "Miskawayh was a historian and philosopher associated with the Buyid courts. The Refinement of Character asks how actions which initially cost us a struggle can come to flow from us with ease.",
+  "body": [
+    "I can go for an extraordinarily long time without quarrelling with anybody if I am permitted to spend the entire time alone. I am less confident about what will happen five minutes after the return of my family. Which of the two periods tells you more about my progress in philosophy?"
+  ],
+  "sections": [
+    {
+      "id": "can-character-change",
+      "title": "Can character change?",
+      "body": [
+        "Miskawayh defines character by a condition of the soul from which actions proceed without the need for fresh deliberation. That definition might appear to put virtue beyond the reach of education. If a generous man gives readily, what good is there in my laboriously persuading myself to give?",
+        "Think of the care a child takes over each letter when he begins to write. An accomplished writer can give his attention to the thought because the hand has acquired its facility through all those previous efforts. The absence of deliberation now may be the result of a great deal of it earlier."
+      ]
+    },
+    {
+      "id": "three-powers-four-virtues",
+      "title": "Three powers, four virtues",
+      "body": [
+        "The power by which we understand can acquire wisdom. The spirited power can acquire courage and appetite can acquire temperance. Justice concerns the fitting relation of these powers to one another. It is worth asking why this fourth virtue should also have so much to do with my dealings with my neighbours."
+      ]
+    },
+    {
+      "id": "the-mountain-and-the-city",
+      "title": "The mountain and the city",
+      "body": [
+        "A man who never handles a common fund has little occasion for embezzlement. He has equally little occasion to practise dividing it fairly. Generosity, forbearance and justice need other people. In his criticism of withdrawal Miskawayh presses the difference between leaving a capacity idle and perfecting it through exercise.",
+        "The later discussion of love and friendship goes further. Can someone who wishes good to a friend for the friend’s own sake continue to regard other people principally as occasions for his own moral improvement?"
+      ]
+    },
+    {
+      "id": "when-the-philosopher-receives-a-letter",
+      "title": "When the philosopher receives a letter",
+      "body": [
+        "Read a few questions from the Hawāmil alongside the systematic treatise. Al-Tawḥīdī can ask in a sentence about an awkward feature of ordinary life which the philosopher must spend a page distinguishing into its several senses. The exchange gives the reader a rare opportunity to judge an ethical writer in the act of dealing with another person."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Miskawayh, Tahdhīb al-akhlāq, especially discourses I, II and V, and al-Hawāmil wa-l-shawāmil with al-Tawḥīdī."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Constantine K. Zurayk, trans., The Refinement of Character (1968).",
+        "Sophia Vasalou and James E. Montgomery, trans., The Philosopher Responds (2019).",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), p. 95, note 69."
+      ]
+    }
+  ],
+  "status": "draft"
+}

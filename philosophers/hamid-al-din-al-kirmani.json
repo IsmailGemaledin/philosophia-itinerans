@@ -1,0 +1,64 @@
+{
+  "id": "hamid-al-din-al-kirmani",
+  "name": "Ḥamīd al-Dīn al-Kirmānī",
+  "originalName": "حميد الدين أحمد بن عبد الله الكرماني",
+  "dates": "Active in Iraq and Egypt, last dated work 1021",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "If the soul begins with the body, how can it outlive it?",
+  "aliases": [
+    "Hamid al-Din al-Kirmani",
+    "Ahmad ibn Abdallah",
+    "Rahat al-Aql",
+    "Fatimid",
+    "Ismaili",
+    "حميد الدين الكرماني"
+  ],
+  "summary": "A philosopher of the Fatimid mission, al-Kirmānī reworked the cosmology of his Ismāʿīlī predecessors in the Repose of the Intellect. The reader who arrives expecting a universal intellect followed by a universal soul is in for a surprise.",
+  "body": [
+    "Think of two claims often made together. The human soul came down here from a higher world. The human soul can attain a life independent of the body. Al-Kirmānī thinks he can keep the second while giving up the first."
+  ],
+  "sections": [
+    {
+      "id": "ten-intellects",
+      "title": "Ten intellects",
+      "body": [
+        "In the cosmology of Abū Yaʿqūb al-Sijistānī, universal soul proceeds from intellect. Al-Kirmānī develops a hierarchy of ten intellects comparable in important respects to that of al-Fārābī. The first originated intellect is already on the created side of the distinction between the Originator and everything we can understand.",
+        "Walker draws attention to a striking comparison. The first intellect delights in its own perfection and radiates an image of itself as involuntarily as a person blushes. With every further intellect there is more to comprehend of the order preceding it."
+      ]
+    },
+    {
+      "id": "two-perfections-of-a-human-being",
+      "title": "Two perfections of a human being",
+      "body": [
+        "An individual soul begins together with the living body of which it is the first perfection. Its earliest acquaintance with the world depends upon sense. The rational power must develop. Knowledge and good action can bring the soul to a second perfection in which it can subsist apart.",
+        "If one takes this seriously, the years in which one acquires knowledge are helping to constitute the very life one hopes to enjoy after death. What then becomes of a person who has no teacher?"
+      ]
+    },
+    {
+      "id": "why-the-imam-matters",
+      "title": "Why the imam matters",
+      "body": [
+        "The last of the celestial intellects has a special responsibility for the world below. Prophetic teaching and the guidance of the imam give human beings access to an intellectual order they would struggle to apprehend unaided. This is how the problem of authority in the community enters a book on the perfection of intellect."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ḥamīd al-Dīn al-Kirmānī, Rāḥat al-ʿaql and Kitāb al-Riyāḍ."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Paul E. Walker, “The Ismāʿīlīs”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 77–78, 84–88.",
+        "Paul E. Walker, Ḥamīd al-Dīn al-Kirmānī. Ismaili Thought in the Age of al-Ḥākim (1999)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

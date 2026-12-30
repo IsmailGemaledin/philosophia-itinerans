@@ -1,0 +1,51 @@
+{
+  "id": "abu-ali-al-jubbai",
+  "name": "Abū ʿAlī al-Jubbāʾī",
+  "originalName": "أبو علي محمد بن عبد الوهاب الجبائي",
+  "dates": "c. 849–915/916",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How can we say several true things about a God who is one?",
+  "aliases": [
+    "Abu Ali al-Jubbai",
+    "Muhammad ibn Abd al-Wahhab al-Jubbai",
+    "أبو علي الجبائي"
+  ],
+  "summary": "Abū ʿAlī led the Basran Muʿtazilite school. Two of his pupils, his son Abū Hāshim and Abū l-Ḥasan al-Ashʿarī, made the problems of his theology the starting points of quite different projects.",
+  "body": [
+    "I know a little geometry. I acquired this knowledge, and with sufficient neglect I might lose it. How much of this description survives when I say that God knows geometry?"
+  ],
+  "sections": [
+    {
+      "id": "knowing-through-oneself",
+      "title": "Knowing through oneself",
+      "body": [
+        "Abū ʿAlī holds that God knows and is powerful by virtue of His very essence. If knowledge and power were themselves distinct eternal realities alongside God, the theologian would owe us an account of how many eternal things there are."
+      ]
+    },
+    {
+      "id": "why-use-two-predicates",
+      "title": "Why use two predicates?",
+      "body": [
+        "An account of unity must also explain why the man who has understood the meaning of knowledge might still have a question about power. Abū Hāshim’s theory of states belongs to the history of this difficulty. Much of the father’s position has to be recovered through reports of disagreements within the school."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Ashʿarī, Maqālāt al-islāmiyyīn, reports on the divine attributes."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Encyclopaedia Iranica, “Jobbāʾi”.",
+        "Marwan Rashed, “Natural philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 290–291."
+      ]
+    }
+  ],
+  "status": "draft"
+}

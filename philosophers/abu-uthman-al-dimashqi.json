@@ -1,0 +1,49 @@
+{
+  "id": "abu-uthman-al-dimashqi",
+  "name": "Abū ʿUthmān al-Dimashqī",
+  "originalName": "أبو عثمان الدمشقي",
+  "dates": "Active c. 900",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What should we know about a word before attempting to define a thing?",
+  "aliases": [
+    "Abu Uthman al-Dimashqi",
+    "Abū ʿUthmān Saʿīd ibn Yaʿqūb"
+  ],
+  "summary": "Abū ʿUthmān translated Porphyry’s Introduction into Arabic from Syriac. His readers encountered the problem of universals on the threshold of the study of logic.",
+  "body": [
+    "A horse is an animal. A horse is also capable of neighing. Have I told you twice what a horse is?"
+  ],
+  "sections": [
+    {
+      "id": "the-five-predicables",
+      "title": "The five predicables",
+      "body": [
+        "Genus, species, difference, property and accident give the beginner five ways in which something may be said of a subject. A characteristic can help us recognise a horse perfectly well while occupying a different place in an account of its essence from the genus animal."
+      ]
+    },
+    {
+      "id": "a-question-put-aside",
+      "title": "A question put aside",
+      "body": [
+        "Porphyry famously postpones the question whether genera and species subsist independently or reside in thoughts alone. In the Arabic version a student can thus encounter a major metaphysical question together with a reason for proceeding with logic before settling it. The decision to postpone belongs to Porphyry. The Arabic vocabulary through which readers learned it belongs to the history of translation."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Porphyry, Isagoge, opening, Arabic version of Abū ʿUthmān al-Dimashqī, ed. ʿAbd al-Raḥmān Badawī, Manṭiq Arisṭū, vol. III."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Cristina D’Ancona, “Greek into Arabic: Neoplatonism in translation”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 22."
+      ]
+    }
+  ],
+  "status": "draft"
+}

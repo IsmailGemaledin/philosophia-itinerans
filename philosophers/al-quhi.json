@@ -1,0 +1,55 @@
+{
+  "id": "al-quhi",
+  "name": "Abū Sahl al-Qūhī",
+  "originalName": "أبو سهل ويجن بن رستم القوهي",
+  "dates": "Active in the second half of the 10th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Can a shadow travel an infinite distance before sunset?",
+  "aliases": [
+    "al-Quhi",
+    "al-Kuhi",
+    "Abu Sahl",
+    "Wayjan ibn Rustam",
+    "infinite motion",
+    "أبو سهل القوهي"
+  ],
+  "summary": "Al-Qūhī, a mathematician and astronomer active in Baghdad, uses a geometrical construction to test a thesis about what can move in a finite time.",
+  "body": [
+    "Imagine a lamp travelling at a steady pace on a semicircle from one end of its horizontal diameter to the other. There is a little upright rod at the centre. Extend the ground line as far as you please in both directions. Now watch the shadow of the tip of the rod."
+  ],
+  "sections": [
+    {
+      "id": "where-did-the-shadow-begin",
+      "title": "Where did the shadow begin?",
+      "body": [
+        "Pick a point on the ground as far away as you like and insist that this was the first position of the shadow. Draw the line from that point through the tip of the rod until it meets the lamp’s path. There is still an arc between that position of the lamp and its starting point. Bisect the arc.",
+        "At the intermediate position the lamp already casts the shadow farther out than your proposed first point. The same argument at the other end deprives the shadow of a last point. The lamp, meanwhile, has only a semicircle to traverse."
+      ]
+    },
+    {
+      "id": "what-exactly-has-moved",
+      "title": "What exactly has moved?",
+      "body": [
+        "No parcel of matter need have run along the ground from one end of the universe to the other. The construction forces a distinction between the motion of the source and the successive positions of a projected boundary. A reader of Aristotle must decide which of these his prohibition was meant to cover."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Qūhī, short treatise on infinite motion in finite time, Ayasofya 4830, fols. 180b–181a."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Aydın Sayılı, “Al Qûhî on the Possibility of Infinite Motion in Finite Time”, Belleten.",
+        "Marwan Rashed, “Natural philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 295."
+      ]
+    }
+  ],
+  "status": "draft"
+}

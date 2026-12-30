@@ -1,0 +1,52 @@
+{
+  "id": "al-masudi",
+  "name": "Al-Masʿūdī",
+  "originalName": "أبو الحسن علي بن الحسين المسعودي",
+  "dates": "Died 956",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How much of the shape of a sea can be established by talking to sailors?",
+  "aliases": [
+    "al-Masudi",
+    "Muruj al-Dhahab",
+    "Meadows of Gold",
+    "Kitab al-Tanbih"
+  ],
+  "summary": "Al-Masʿūdī wrote history and geography, travelled extensively and took an interest in theological disputes. His accounts of the seas make an instructive study of what observation and testimony can establish together.",
+  "body": [
+    "A sailor has followed a coast for many days. Another has sailed the opposite shore. A geographer who has done neither may be the first of the three to ask whether they sailed the same sea."
+  ],
+  "sections": [
+    {
+      "id": "a-body-of-water-with-many-names",
+      "title": "A body of water with many names",
+      "body": [
+        "The Caspian could take its name from different peoples and towns around its shores. Establishing that several names have a single referent is already a considerable achievement. It requires comparing reports whose authors may have had little occasion to adopt one another’s vocabulary."
+      ]
+    },
+    {
+      "id": "the-limits-of-experience",
+      "title": "The limits of experience",
+      "body": [
+        "Al-Masʿūdī recognised the enclosed character of the Caspian while accepting an erroneous account of a river connection with the Black Sea. A reliable report of two stretches of navigable water and an inference about what joins them have different credentials. His geography lets us examine the difference in a case where the result can be checked."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Masʿūdī, Murūj al-dhahab and Kitāb al-Tanbīh wa-l-ishrāf, accounts of the seas."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Encyclopaedia Iranica, “Masʿudi” and “Caspian Sea”, section on the history of geographical knowledge.",
+        "Ahmad Shboul, Al-Masʿūdī and His World (1979)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

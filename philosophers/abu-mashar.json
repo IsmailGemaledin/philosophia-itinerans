@@ -1,0 +1,52 @@
+{
+  "id": "abu-mashar",
+  "name": "Abū Maʿshar al-Balkhī",
+  "originalName": "أبو معشر جعفر بن محمد البلخي",
+  "dates": "787–886",
+  "collections": [
+    "islamica"
+  ],
+  "question": "If an astrologer predicts my decision, have I ceased to decide?",
+  "aliases": [
+    "Albumasar",
+    "Abu Mashar",
+    "Jaʿfar ibn Muḥammad",
+    "أبو معشر البلخي"
+  ],
+  "summary": "Abū Maʿshar defended astrology as part of the study of nature. His association with al-Kindī placed him close to a philosophical attempt to explain how the heavens affect terrestrial life.",
+  "body": [
+    "A man has decided to put to sea. His physician predicted that the voyage would appeal to a man of his temperament. Would he be any less free if the physician had also explained how he came by his temperament?"
+  ],
+  "sections": [
+    {
+      "id": "a-place-for-the-heavens",
+      "title": "A place for the heavens",
+      "body": [
+        "In the Great Introduction, Abū Maʿshar has to persuade readers that celestial motions have consequences in the region of generation and corruption. The dependence of seasonal growth upon the sun supplies a familiar starting point. The considerable distance from an account of the seasons to a prediction about a particular traveller still has to be traversed."
+      ]
+    },
+    {
+      "id": "the-possible",
+      "title": "The possible",
+      "body": [
+        "Abū Maʿshar devotes attention to what can happen otherwise. A human power of deliberation belongs to the natural order whose causes the astrologer studies. On one reading of his defence, my acting through a choice explains how the event comes about even if my choosing has causes of its own. Would a critic who demands the ability to choose otherwise under precisely the same conditions be satisfied?"
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Maʿshar, The Great Introduction to Astrology, book I."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Peter Adamson, “Abū Maʿshar, al-Kindī and the Philosophical Defense of Astrology” (2002).",
+        "Peter Adamson, “Al-Kindī and the reception of Greek philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 44, 51."
+      ]
+    }
+  ],
+  "status": "draft"
+}

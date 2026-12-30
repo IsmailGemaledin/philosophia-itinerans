@@ -1,0 +1,51 @@
+{
+  "id": "abu-tammam",
+  "name": "Abū Tammām al-Khurāsānī",
+  "originalName": "أبو تمام الخراساني",
+  "dates": "10th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Can a catalogue of errors tell us what its author takes knowledge to be?",
+  "aliases": [
+    "Abu Tammam",
+    "Kitab al-Shajara",
+    "Bab al-Shaytan"
+  ],
+  "summary": "Abū Tammām was an Ismāʿīlī missionary in the eastern tradition of al-Nasafī. Part of his Book of the Tree is an account of the divisions of the Muslim community.",
+  "body": [
+    "Suppose that, before meeting a single one of my opponents, I know how many kinds of opponent I shall meet. What happens when I encounter a man whose opinions fall under two of my headings?"
+  ],
+  "sections": [
+    {
+      "id": "the-chapter-on-satan",
+      "title": "The chapter on Satan",
+      "body": [
+        "Abū Tammām has a particularly arresting way of arranging his material. The founders of the erring sects play the part of devils. The tradition that the community will divide into seventy-three sects supplies him with seventy-two places for error and one for salvation."
+      ]
+    },
+    {
+      "id": "reading-against-the-arrangement",
+      "title": "Reading against the arrangement",
+      "body": [
+        "Ask two questions of each notice. What would somebody have to believe to count as a member of this group? Why would Abū Tammām regard this particular departure from the truth as fundamental enough to generate a group of its own? The second question can be answered even where we have lost the writings that would allow us to check the first."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Tammām, Kitāb al-Shajara, Bāb al-Shayṭān."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Wilferd Madelung and Paul E. Walker, An Ismaili Heresiography (1998).",
+        "Paul E. Walker, “The Ismāʿīlīs”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 74–76."
+      ]
+    }
+  ],
+  "status": "draft"
+}

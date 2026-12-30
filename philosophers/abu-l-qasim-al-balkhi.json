@@ -1,0 +1,52 @@
+{
+  "id": "abu-l-qasim-al-balkhi",
+  "name": "Abū l-Qāsim al-Balkhī",
+  "originalName": "أبو القاسم عبد الله بن أحمد البلخي الكعبي",
+  "dates": "Died 931",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What could an angle teach us about the smallest piece of matter?",
+  "aliases": [
+    "al-Kaʿbī",
+    "Abu al-Qasim al-Balkhi",
+    "al-Kabi",
+    "أبو القاسم البلخي",
+    "أبو القاسم الكعبي"
+  ],
+  "summary": "Al-Kaʿbī was a leading representative of the Baghdad Muʿtazila. Reports of his arguments for indivisible parts take us into the geometry of the circle.",
+  "body": [
+    "Draw a line tangent to a circle and look at the narrow opening between the straight line and the curve. Can you draw another straight line from the point of contact which begins by lying inside that opening?"
+  ],
+  "sections": [
+    {
+      "id": "an-awkward-angle",
+      "title": "An awkward angle",
+      "body": [
+        "Take any straight ray inclined however slightly towards the circle. Near enough to the point of contact it cuts into the circle. The opening between tangent and circumference behaves quite differently from an ordinary angle between straight lines. Al-Balkhī used this peculiarity to put pressure on defenders of indefinite division."
+      ]
+    },
+    {
+      "id": "from-figures-to-bodies",
+      "title": "From figures to bodies",
+      "body": [
+        "An opponent might accept everything in the diagram and question the passage from a limit on the insertion of straight lines to a limit on the division of matter. We owe the survival of the argument to a later Basran theologian, Ibn Mattawayh. The rival schools of Baghdad and Basra shared enough geometry to argue over its consequences."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn Mattawayh, al-Tadhkira fī aḥkām al-jawāhir wa-l-aʿrāḍ, reports on indivisible parts."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Marwan Rashed, “Natural philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 290–292."
+      ]
+    }
+  ],
+  "status": "draft"
+}

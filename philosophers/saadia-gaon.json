@@ -1,0 +1,59 @@
+{
+  "id": "saadia-gaon",
+  "name": "Saadia Gaon",
+  "originalName": "سعيد بن يوسف الفيومي",
+  "dates": "882–942",
+  "collections": [
+    "islamica"
+  ],
+  "question": "If reason can discover the truth, why should revelation arrive first?",
+  "aliases": [
+    "Saadya",
+    "Saʿīd ibn Yūsuf al-Fayyūmī",
+    "Saadiah Gaon",
+    "סעדיה גאון",
+    "سعديا الفيومي"
+  ],
+  "summary": "Saadia, born in Egypt and later head of the academy of Sura, wrote his Book of Beliefs and Opinions in Judaeo-Arabic. His account of knowledge gives trustworthy transmission a central place.",
+  "body": [
+    "I have never seen my great-grandfather. A philosophy which requires me to suspend judgement about whether I had one is going to make considerable difficulties for the historian."
+  ],
+  "sections": [
+    {
+      "id": "how-do-we-know",
+      "title": "How do we know?",
+      "body": [
+        "Saadia distinguishes perception, what the intellect apprehends directly, inference and reliable report. A report reaches us through the senses. We reason about its reliability. Yet the event it discloses may have taken place centuries before our birth."
+      ]
+    },
+    {
+      "id": "the-time-an-argument-takes",
+      "title": "The time an argument takes",
+      "body": [
+        "Even where inquiry could eventually give a demonstration, the inquirer needs time and may go astray. Revelation can teach a community what it needs to practise while its members are still learning to give reasons. The philosopher can now ask whether a conviction acquired through teaching survives examination."
+      ]
+    },
+    {
+      "id": "two-beginnings",
+      "title": "Two beginnings",
+      "body": [
+        "Steven Harvey pairs Saadia with Isaac Israeli. The two wrote within the Arabic intellectual world. Reading a defence of the commandments beside a Neoplatonic analysis of intellect gives a rather good idea of how many projects that common language made possible."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Saadia Gaon, Kitāb al-Amānāt wa-l-iʿtiqādāt, introduction and treatise III."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Steven Harvey, “Islamic philosophy and Jewish philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 350–353."
+      ]
+    }
+  ],
+  "status": "draft"
+}

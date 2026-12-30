@@ -1,0 +1,49 @@
+{
+  "id": "abu-isa-al-warraq",
+  "name": "Abū ʿĪsā al-Warrāq",
+  "originalName": "أبو عيسى الوراق",
+  "dates": "9th century, dates uncertain",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What does a critic owe the person whose doctrine he proposes to refute?",
+  "aliases": [
+    "Abu Isa al-Warraq",
+    "Muḥammad ibn Hārūn"
+  ],
+  "summary": "Al-Warrāq examined rival religious teachings. His criticism of Christian accounts of the Trinity survives at considerable length because a Christian philosopher, Yaḥyā ibn ʿAdī, undertook to answer it.",
+  "body": [
+    "One of the best ways of preserving a book for posterity appears to be to persuade a determined opponent to quote it paragraph by paragraph."
+  ],
+  "sections": [
+    {
+      "id": "one-substance",
+      "title": "One substance",
+      "body": [
+        "The formula of one substance and three hypostases invites an obvious question about counting. What makes the Father distinct from the Son? If one answers by naming a distinguishing property, one has to explain what relation that property bears to the one substance and to the one who possesses it."
+      ]
+    },
+    {
+      "id": "the-difficulties-of-a-common-vocabulary",
+      "title": "The difficulties of a common vocabulary",
+      "body": [
+        "Christians themselves differed over the appropriate account of these terms. Al-Warrāq distinguishes positions before testing their consequences. The later reply allows us to see a further difficulty. Two writers may agree to call something a substance and still disagree about what follows from the application of the word."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Warrāq’s Against the Trinity, preserved in Yaḥyā ibn ʿAdī’s reply."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "David Thomas, Anti-Christian Polemic in Early Islam. Abū ʿĪsā al-Warrāq’s “Against the Trinity” (1992)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

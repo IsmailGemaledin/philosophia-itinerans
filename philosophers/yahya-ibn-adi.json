@@ -1,0 +1,61 @@
+{
+  "id": "yahya-ibn-adi",
+  "name": "Yaḥyā ibn ʿAdī",
+  "originalName": "أبو زكريا يحيى بن عدي التكريتي",
+  "dates": "893–974",
+  "collections": [
+    "islamica"
+  ],
+  "question": "If God knows today that Zayd will walk tomorrow, can Zayd stay at home?",
+  "aliases": [
+    "Yahya ibn Adi",
+    "Yaḥyā ibn ʿAdī al-Takrītī",
+    "John son of Adi",
+    "Baghdad Peripatetics"
+  ],
+  "summary": "A Syriac Orthodox Christian from Tikrit, Yaḥyā copied, translated and taught philosophical texts in Baghdad. He brought the resources of Aristotelian logic to disputes over the Trinity and the possibility of human action.",
+  "body": [
+    "It seems that Zayd has very little choice. If he stays at home he will have rendered God ignorant. If he cannot render God ignorant, apparently he cannot stay at home. In Establishing the Nature of the Possible, Yaḥyā takes the trouble to ask just how many questions we have compressed into this little argument."
+  ],
+  "sections": [
+    {
+      "id": "which-possibility",
+      "title": "Which possibility?",
+      "body": [
+        "Sometimes we use possible to mean simply that something is allowed to be. In that generous sense even what must exist may be admitted. Yaḥyā wants the stricter sense. What is genuinely possible can neither be necessary in its existence nor necessary in its nonexistence.",
+        "If knowledge receives the form of its object, what would it mean for a knower to represent a genuinely possible thing as necessary? It would get the form of its object wrong. Perfect knowledge ought to be peculiarly sensitive to such a difference."
+      ]
+    },
+    {
+      "id": "how-many-things-does-god-know-about-the-walk",
+      "title": "How many things does God know about the walk?",
+      "body": [
+        "Take care with the word tomorrow. We can ask about the walk before it occurs, about Zayd walking when he walks and about the event once it has occurred. We can also ask whether walking belongs to a human being in such a way that he must always walk. Each question picks out something different for the knower to know.",
+        "The conclusion of the treatise brings us back to a man sometimes walking and sometimes at rest. Try the argument again with a more exacting objection. Even if walking belongs contingently to man, have we explained why this particular walk of Zayd’s remains open to him? This is a useful test of what the final example establishes."
+      ]
+    },
+    {
+      "id": "a-teachers-legacy",
+      "title": "A teacher’s legacy",
+      "body": [
+        "Yaḥyā’s students included Ibn Zurʿa, Ibn Suwār and Abū Sulaymān al-Sijistānī. Their common training helps explain why a question about a future-tense statement could pass so readily between a commentary on Aristotle and a theological disputation among Christians and Muslims."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Yaḥyā ibn ʿAdī, On Establishing the Nature of the Possible, especially the treatment of knowledge and the conclusion, §§43–44."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–122, 128–139.",
+        "Gerhard Endress, The Works of Yaḥyā ibn ʿAdī (1977)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

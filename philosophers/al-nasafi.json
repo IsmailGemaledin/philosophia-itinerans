@@ -1,0 +1,60 @@
+{
+  "id": "al-nasafi",
+  "name": "Muḥammad al-Nasafī",
+  "originalName": "محمد بن أحمد النسفي",
+  "dates": "Died 943",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "What does universal soul lack at the beginning of its life?",
+  "aliases": [
+    "al-Nakhshabī",
+    "al-Nasafi",
+    "al-Nasafi al-Dai",
+    "Kitab al-Mahsul",
+    "النخشبي"
+  ],
+  "summary": "An Ismāʿīlī missionary in Khurāsān and Transoxiana, al-Nasafī gave intellect and soul a decisive place in the explanation of creation. His lost Book of the Yield provoked a controversy which preserved part of it.",
+  "body": [
+    "A seed contains a tree in a sense in which a stone does not. We are still going to have to water it."
+  ],
+  "sections": [
+    {
+      "id": "the-first-originated-being",
+      "title": "The first originated being",
+      "body": [
+        "God’s command originates intellect. The priority involved here need imply no waiting period before intellect appears. Intellect possesses its forms completely. Soul, proceeding from intellect, has still to acquire perfection. Its pursuit and reception of what intellect supplies help explain motion and rest, and with them the emergence of the sensible order."
+      ]
+    },
+    {
+      "id": "the-water-of-prophecy",
+      "title": "The water of prophecy",
+      "body": [
+        "In the human case rational knowledge lies concealed like the tree within the seed. Prophetic teaching supplies the water. A person can accordingly possess the power of understanding and still stand in need of a teacher from outside."
+      ]
+    },
+    {
+      "id": "how-a-lost-book-survives",
+      "title": "How a lost book survives",
+      "body": [
+        "Abū Ḥātim criticised the account of soul. Abū Yaʿqūb al-Sijistānī defended al-Nasafī, and al-Kirmānī reviewed the controversy. Reconstructing the Maḥṣūl requires listening to an argument that lasted longer than the life of its author."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Nasafī, Kitāb al-Maḥṣūl, fragments through Abū Ḥātim’s Iṣlāḥ and al-Kirmānī’s Riyāḍ."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Paul E. Walker, “The Ismāʿīlīs”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 74–80."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "abu-yaqub-al-sijistani",
+  "name": "Abū Yaʿqūb al-Sijistānī",
+  "originalName": "أبو يعقوب إسحاق بن أحمد السجستاني",
+  "dates": "Active in the later 10th century, alive c. 971",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "If God is beyond our understanding, how did we come to understand even that?",
+  "aliases": [
+    "Abu Yaqub al-Sijistani",
+    "Ishaq ibn Ahmad",
+    "Book of Wellsprings",
+    "Ismaili",
+    "أبو يعقوب السجستاني"
+  ],
+  "summary": "Abū Yaʿqūb defended the philosophy of the eastern Ismāʿīlī mission. In the Wellsprings he pursues the consequences of placing the Originator beyond the reach even of universal intellect.",
+  "body": [
+    "It is easy enough to give up imagining God as a body. A philosopher who has done so may be rather pleased with himself until Abū Yaʿqūb asks why he has gone on to imagine God as an intellect."
+  ],
+  "sections": [
+    {
+      "id": "a-second-denial",
+      "title": "A second denial",
+      "body": [
+        "To say that God is outside time appears to distinguish him from bodies. It also seems to put him in some very distinguished company. Intelligible realities too can be timeless. Have I simply moved God into a more respectable class of things?",
+        "Al-Sijistānī therefore withdraws the negative description as well. If we hear this second operation as an ordinary logical double negation we shall be back where we started. The ambition is to deprive both members of the opposition of their authority to describe the Originator. Whether language will permit him to do this is the interesting difficulty."
+      ]
+    },
+    {
+      "id": "the-command",
+      "title": "The command",
+      "body": [
+        "The first object of origination is intellect. It would be a mistake to picture a command hovering for a moment between its speaker and its effect. There is no earlier moment in which the command has been issued and intellect is still waiting to exist. Universal soul proceeds from intellect and its activity helps account for the changing sensible order."
+      ]
+    },
+    {
+      "id": "what-a-prophet-does",
+      "title": "What a prophet does",
+      "body": [
+        "How does a timeless truth become a law addressed to a community on a particular occasion? The prophet receives intelligible content and gives it expression in words, images and prescriptions. Interpretation must make the return journey possible. This gives the problem of reading a revealed text a place within the account of the soul’s return to intellect.",
+        "The logician who held philosophical meetings in Baghdad was Abū Sulaymān al-Sijistānī. The two men share a geographical designation."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Yaʿqūb al-Sijistānī, Kitāb al-Yanābīʿ and Kitāb al-Iftikhār."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Paul E. Walker, The Wellsprings of Wisdom (1994).",
+        "Paul E. Walker, “The Ismāʿīlīs”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 74–84."
+      ]
+    }
+  ],
+  "status": "draft"
+}

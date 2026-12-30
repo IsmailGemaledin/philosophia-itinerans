@@ -1,0 +1,52 @@
+{
+  "id": "ibn-al-rawandi",
+  "name": "Ibn al-Rāwandī",
+  "originalName": "أبو الحسين أحمد بن يحيى الراوندي",
+  "dates": "9th century, death date disputed",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What could a prophet possibly teach a rational man?",
+  "aliases": [
+    "Ibn al-Rawandi",
+    "Ibn al-Riwandi",
+    "Kitāb al-Zumurrud",
+    "ابن الراوندي"
+  ],
+  "summary": "Ibn al-Rāwandī moved through the controversies of the Muʿtazila and became one of the most frequently invoked critics of prophecy in medieval Arabic literature. Much of the evidence comes from his opponents.",
+  "body": [
+    "Suppose somebody arrives with a message from God. Am I to use my reason in deciding whether to believe him?"
+  ],
+  "sections": [
+    {
+      "id": "the-dilemma-of-the-emerald",
+      "title": "The dilemma of the Emerald",
+      "body": [
+        "In arguments transmitted from the Kitāb al-Zumurrud, often through the literary figure of the Brahmans, the messenger appears to face a dilemma. If reason already approves what he teaches, why send him? If reason condemns it, why believe him?",
+        "Consider a third possibility. I may have perfectly good grounds for believing a trustworthy traveller about a country I could never visit. The content of his report was beyond my independent discovery. My grounds for accepting it can still be rational. The burden now falls on whoever proposes to establish the prophet’s credentials."
+      ]
+    },
+    {
+      "id": "who-held-the-view",
+      "title": "Who held the view?",
+      "body": [
+        "The Emerald is lost as an independent work. Its dramatised objections, the views of its author and the charges of later polemicists have often been made to coincide. Al-Khayyāṭ’s defence of the Muʿtazila gives us a vivid sense of the quarrel in which Ibn al-Rāwandī wrote. It also gives us a very interested witness."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Khayyāṭ, Kitāb al-Intiṣār. Compare the extracts from the Emerald in al-Muʾayyad fī l-Dīn’s Majālis."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Sarah Stroumsa, Freethinkers of Medieval Islam (1999), chapters on Ibn al-Rāwandī."
+      ]
+    }
+  ],
+  "status": "draft"
+}

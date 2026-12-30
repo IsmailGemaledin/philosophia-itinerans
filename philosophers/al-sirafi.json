@@ -1,0 +1,55 @@
+{
+  "id": "al-sirafi",
+  "name": "Abū Saʿīd al-Sīrāfī",
+  "originalName": "أبو سعيد الحسن بن عبد الله السيرافي",
+  "dates": "c. 893–979",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Can a logician tell me what the Arabic letter wāw means?",
+  "aliases": [
+    "Abu Said al-Sirafi",
+    "Sirafi",
+    "grammar",
+    "Baghdad debate",
+    "أبو سعيد السيرافي"
+  ],
+  "summary": "The grammarian al-Sīrāfī is a principal speaker in al-Tawḥīdī’s account of a Baghdad debate about the respective claims of grammar and logic. His opponent is Abū Bishr Mattā ibn Yūnus.",
+  "body": [
+    "Consider the distance between saying that Zayd and ʿAmr arrived and saying that Zayd arrived with ʿAmr. What precisely did the speaker commit himself to about the time of the two arrivals? The difference can turn on a particle and a case ending."
+  ],
+  "sections": [
+    {
+      "id": "who-judges-an-argument",
+      "title": "Who judges an argument?",
+      "body": [
+        "Mattā claims a universal instrument for distinguishing sound reasoning from unsound reasoning. Al-Sīrāfī invites the logician to explain the uses of wāw. Before an inference can be tested, somebody must decide which assertions the speaker made. Where does the logician acquire that competence?",
+        "The question has special force when the logic being taught has travelled through Greek, Syriac and Arabic. How does one distinguish a necessity of thought from a habit of the language in which the rule was first formulated?"
+      ]
+    },
+    {
+      "id": "what-the-audience-heard",
+      "title": "What the audience heard",
+      "body": [
+        "We owe the scene to a literary account written decades later. The humiliation of Mattā is part of the drama. A profitable sequel is to read al-Fārābī on the relations between grammar and logic and ask how much of al-Sīrāfī’s criticism he can concede while retaining a universal science of inference."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Ḥayyān al-Tawḥīdī, al-Imtāʿ wa-l-muʾānasa, eighth night, debate between Mattā and al-Sīrāfī."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), p. 121.",
+        "David C. Reisman, “Al-Fārābī and the philosophical curriculum”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 65–66.",
+        "Tony Street, “Logic”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 252–253."
+      ]
+    }
+  ],
+  "status": "draft"
+}

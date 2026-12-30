@@ -1,8 +1,100 @@
 {
   "id": "al-farabi",
   "name": "Al-Fārābī",
-  "dates": "c. 870–950",
-  "collections": ["islamica"],
+  "originalName": "أبو نصر محمد بن محمد الفارابي",
+  "dates": "c. 870–950/951",
+  "collections": [
+    "islamica"
+  ],
   "question": "What sort of city makes human happiness possible?",
-  "aliases": []
+  "aliases": [
+    "Abu Nasr al-Farabi",
+    "Abū Naṣr",
+    "Alfarabi",
+    "Alpharabius",
+    "Second Teacher",
+    "al-Muʿallim al-thānī",
+    "أبو نصر الفارابي",
+    "المعلم الثاني"
+  ],
+  "summary": "Al-Fārābī studied logic in Baghdad and spent his last years in Syria. Readers called him the Second Teacher, Aristotle being the first. His account of the best city begins with the First Cause and takes a remarkably long time to reach a single citizen.",
+  "body": [
+    "What would you say of a physician who had mastered every means of producing health and was still undecided as to what health was? I suspect we should find him a little dangerous. And yet, how often do we make the same demand of a ruler? A man may be very accomplished at getting us what we want. Has he any idea whether it is good for us to want it?",
+    "I think this is as good a reason as any for reading al-Fārābī’s logic alongside his politics. For the question with which a ruler must concern himself is precisely one about which almost anybody can deliver a persuasive speech."
+  ],
+  "sections": [
+    {
+      "id": "knowing-that-and-knowing-why",
+      "title": "Knowing that and knowing why",
+      "body": [
+        "Imagine two men predicting an eclipse of the moon. One possesses a very good record of previous eclipses and recognises a recurrence. The other can show what must happen when the earth comes between the moon and the sun. They may agree down to the minute. Have they understood the same thing?",
+        "A demonstration in the fullest sense gives us the cause through which the fact obtains. The middle term of the syllogism does double duty. It accounts for our knowing the conclusion and for the state of affairs expressed in it. The distinction between establishing a fact and giving its cause runs through the Book of Demonstration.",
+        "This leaves a great deal for other arts to do. A dialectician may start with what his interlocutor accepts. A rhetorician may persuade somebody to act. A poet may cause the very thought of an action to repel us. To decide whether each has succeeded we must first ask what he set out to do."
+      ]
+    },
+    {
+      "id": "why-is-there-so-little-theology-in-the-metaphysics",
+      "title": "Why is there so little theology in the Metaphysics?",
+      "body": [
+        "A reader who has been told that Aristotle’s book concerns God might reasonably wonder why he must spend so much time on the meanings of one, prior, potential and actual. Al-Fārābī addresses the difficulty at the beginning of his short account of the aims of the book.",
+        "A geometer can ask of two figures whether they are one or many. A physician can ask the same of two illnesses. Neither discipline as such can tell us what unity is wherever it occurs. There is room, then, for an inquiry into what belongs to beings quite generally. The inquiry into a principle common to all beings has its place within that science. This explains both the importance of theology and the length of the journey to it.",
+        "Avicenna tells us that a copy of this little work, bought in the booksellers’ market, finally made Aristotle’s project intelligible to him. It is worth reading the few pages for oneself before turning to Avicenna’s much longer account of the subject of metaphysics."
+      ]
+    },
+    {
+      "id": "what-the-first-gives",
+      "title": "What the First gives",
+      "body": [
+        "The Political Regime opens with six kinds of principle. First come the First Cause, the secondary causes and the active intellect. Then come soul, form and matter. The first three ranks are separate from bodies. Members of the other three enter into the constitution or activity of embodied things.",
+        "The First depends on nothing for its existence. Its understanding of itself is already perfect. If it needed us in order to become generous, for instance, it would depend upon its beneficiaries for a perfection. Al-Fārābī therefore has to explain how a world can follow from the First without supplying it with anything it lacks.",
+        "In the Best City, a separate intellect understands the First and also understands itself. From these two objects of thought al-Fārābī accounts for the procession of another intellect and a celestial body. The series brings us down to the active intellect and the changing world in which we live."
+      ]
+    },
+    {
+      "id": "what-the-eye-owes-the-sun",
+      "title": "What the eye owes the sun",
+      "body": [
+        "I can have perfectly healthy eyes, sit opposite a red cloak and see absolutely nothing. What is missing at midnight? Light makes the colour actually visible and the eye actually seeing. Al-Fārābī uses the comparison to explain the relation between the active intellect and our capacity for understanding.",
+        "We begin able to think. We become actual thinkers as intelligible forms become ours. Once I have understood something, I can also turn my attention to the form as it exists in my intellect. In the Epistle on the Intellect the distinction between potential, actual and acquired intellect traces the stages of this achievement. The sun in the comparison corresponds to a further, separate intellect.",
+        "Why bring this into politics? If the highest human good consists in a certain perfection of understanding, being comfortably fed and well defended leaves the most difficult part of political life unaccounted for."
+      ]
+    },
+    {
+      "id": "the-philosopher-the-prophet-and-the-citizen",
+      "title": "The philosopher, the prophet and the citizen",
+      "body": [
+        "Al-Fārābī knows perfectly well that being told what is good for me seldom suffices to make me do it. I need practice. I may also need somebody able to represent a good to me in a form which I can love before I am able to give an account of it.",
+        "The imagination can preserve and combine sensible forms. It can also imitate something which has no sensible form of its own. Think of what a picture of a balance can convey about justice. In the exceptional individual whose imaginative faculty receives an overflow from the active intellect this capacity helps account for prophecy.",
+        "A legislator has to give determinate shape to actions and opinions. Different peoples may acquire images of the same intelligible realities through different familiar things. Here one can begin to see why al-Fārābī allows for a plurality of excellent communities. It also raises an uncomfortable question. Who can tell the difference between an image which leads a citizen towards the truth and one which merely keeps him obedient?"
+      ]
+    },
+    {
+      "id": "reading-al-farabi-after-al-ghazali",
+      "title": "Reading al-Fārābī after al-Ghazālī",
+      "body": [
+        "In the introduction to the Incoherence, al-Ghazālī singles out al-Fārābī and Avicenna as the two transmitters on whom he will concentrate. This is a decision about how to argue with a tradition. How much does it tell us about the agreement of the two men?",
+        "Take the third discussion. The account under attack distinguishes what an intellect knows of its cause, its own necessity through another and its own possibility in itself. Compare the twofold account in the Best City. The extra distinction makes a difference to how many effects the philosopher can derive. Marmura draws attention to precisely this difficulty in his introduction.",
+        "Or take the question of God’s knowledge of particulars. As Frank Griffel cautions, one should ask where al-Fārābī actually formulates the thesis later associated with the two philosophers. An excellent exercise is to put a finger on the passage in al-Ghazālī and then try to put another on the corresponding passage in al-Fārābī. The second half of the exercise is considerably harder."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Fārābī, Book of Demonstration, Epistle on the Intellect, On the Aims of the Metaphysics, Political Regime, The Principles of the Opinions of the People of the Virtuous City and Book of Religion."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 54–120.",
+        "David C. Reisman, “Al-Fārābī and the philosophical curriculum”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 52–71.",
+        "Abū Ḥāmid al-Ghazālī, The Incoherence of the Philosophers, trans. Michael E. Marmura, 2nd ed. (Brigham Young University Press, 2000), pp. xix–xx, introduction §11 and discussions 3 and 13.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), pp. 93–95.",
+        "Richard Walzer, ed. and trans., Al-Farabi on the Perfect State (1985). Charles E. Butterworth, trans., Alfarabi, The Political Writings, vol. I (2001)."
+      ]
+    }
+  ],
+  "status": "draft"
 }

@@ -1,0 +1,54 @@
+{
+  "id": "al-himsi",
+  "name": "Ibn Nāʿima al-Ḥimṣī",
+  "originalName": "عبد المسيح بن عبد الله بن ناعمة الحمصي",
+  "dates": "Active in the mid-9th century",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "How did Aristotle come to describe an experience which Plotinus had of his own soul?",
+  "aliases": [
+    "al-Himsi",
+    "ʿAbd al-Masīḥ ibn Nāʿima",
+    "Arabic Plotinus",
+    "Theology of Aristotle",
+    "ابن ناعمة الحمصي"
+  ],
+  "summary": "Ibn Nāʿima, a Christian from Ḥimṣ, translated material from Plotinus for the circle of al-Kindī. The prologue of the Theology of Aristotle preserves his name.",
+  "body": [
+    "Imagine opening a book by Aristotle and finding its author describing how he has repeatedly withdrawn from his body, entered into himself and beheld a beauty of extraordinary splendour. A reader of the Enneads will recognise the opening of IV.8. What was a reader in Baghdad to make of it?"
+  ],
+  "sections": [
+    {
+      "id": "three-people-in-a-prologue",
+      "title": "Three people in a prologue",
+      "body": [
+        "The prologue names Ibn Nāʿima as translator, al-Kindī as reviser and Aḥmad, son of the caliph al-Muʿtaṣim, as the intended recipient. Its attribution to Aristotle makes a fourth name considerably more famous than the other three. Precisely when and how that attribution arose remains a question."
+      ]
+    },
+    {
+      "id": "whose-first-principle",
+      "title": "Whose first principle?",
+      "body": [
+        "The Arabic work rearranges and expands material from the last three Enneads. Its author can speak of the First as a creator and of the origination of intellect. A reader who also knew the Metaphysics now had an excellent reason to ask how the unmoved mover could account for the very being of what it moved.",
+        "Ibn Nāʿima belongs to al-Kindī’s own generation. His place here follows the passage of a text from that circle to its later readers. We can identify the translator with more confidence than we can assign each philosophical intervention in the Arabic text to his pen."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Theology of Aristotle, prologue and first mīmar. Compare Plotinus, Enneads IV.8.1."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Cristina D’Ancona, “Greek into Arabic: Neoplatonism in translation”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 22–26."
+      ]
+    }
+  ],
+  "status": "draft"
+}

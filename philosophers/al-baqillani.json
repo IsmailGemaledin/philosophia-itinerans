@@ -1,0 +1,53 @@
+{
+  "id": "al-baqillani",
+  "name": "Al-Bāqillānī",
+  "originalName": "أبو بكر محمد بن الطيب الباقلاني",
+  "dates": "Died 1013",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What would count as evidence that a work of language is beyond human imitation?",
+  "aliases": [
+    "Abu Bakr al-Baqillani",
+    "Ibn al-Tayyib",
+    "Ashari",
+    "Ijaz al-Quran",
+    "أبو بكر الباقلاني"
+  ],
+  "summary": "The Ashʿarite theologian al-Bāqillānī treats the claim that the Qurʾān is a prophetic sign as a question requiring careful literary judgement. His book on the subject includes an extraordinary exercise in reading Arabic poetry.",
+  "body": [
+    "I produce a beautiful line by a poet whom you admire. You produce a passage from the Qurʾān. How much could our preference for one of them possibly establish about the authorship of a whole book?"
+  ],
+  "sections": [
+    {
+      "id": "why-read-imru-al-qays",
+      "title": "Why read Imruʾ al-Qays?",
+      "body": [
+        "Al-Bāqillānī takes up the celebrated ode of Imruʾ al-Qays and follows its changes of subject, descriptions and transitions. A reader who remembers a handful of splendid lines may be surprised by the unevenness he claims to detect when he obliges us to read on."
+      ]
+    },
+    {
+      "id": "the-scale-of-the-comparison",
+      "title": "The scale of the comparison",
+      "body": [
+        "Devices such as metaphor occur frequently in ordinary human speech. Identifying one exquisite instance leaves the theological question open. Al-Bāqillānī wants us to judge the sustained organisation of discourse across very different subjects and purposes.",
+        "The critic now owes us an account of the judge. What competence in Arabic does it take to recognise such a distinction, and how can a reader without that competence come to know the result? A question in poetics has become a question about testimony."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Bāqillānī, Iʿjāz al-Qurʾān, discussion of the aspects of inimitability and criticism of the Muʿallaqa of Imruʾ al-Qays."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "G. E. von Grunebaum, A Tenth-Century Document of Arabic Literary Theory and Criticism (1950)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

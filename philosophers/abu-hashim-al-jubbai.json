@@ -1,0 +1,52 @@
+{
+  "id": "abu-hashim-al-jubbai",
+  "name": "Abū Hāshim al-Jubbāʾī",
+  "originalName": "أبو هاشم عبد السلام بن محمد الجبائي",
+  "dates": "c. 888–933",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What is the difference between a man and his being knowledgeable?",
+  "aliases": [
+    "Abu Hashim al-Jubbai",
+    "Bahshamiyya",
+    "aḥwāl",
+    "أبو هاشم الجبائي"
+  ],
+  "summary": "Abū Hāshim introduced the theory of states into Basran Muʿtazilite theology. The theory allowed a theologian to distinguish several respects in which one subject can be described.",
+  "body": [
+    "Zayd knows grammar and is capable of carrying a chair. I can distinguish his knowing from his being powerful with remarkable ease. Can I make the same distinction when the subject is God?"
+  ],
+  "sections": [
+    {
+      "id": "a-state-of-the-subject",
+      "title": "A state of the subject",
+      "body": [
+        "Abū Hāshim’s term ḥāl, plural aḥwāl, marks a determination of a subject. We grasp a subject as qualified in a certain respect. Trying to take the qualification away and examine it as another independently knowable thing has already changed the terms of the proposal."
+      ]
+    },
+    {
+      "id": "what-is-being-counted",
+      "title": "What is being counted?",
+      "body": [
+        "Divine knowledge and power have different implications. The difference must survive any adequate account of unity. By declining to count states among independently existing things, Abū Hāshim can retain distinctions in what we affirm of God. A critic will ask how much reality a distinction can possess if we may neither count its terms as beings nor dismiss them as inventions of speech."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn Mattawayh, al-Tadhkira, and the later Bahshamī tradition."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Encyclopaedia Iranica, “Jobbāʾi”. Richard M. Frank, Beings and Their Attributes (1978).",
+        "Marwan Rashed, “Natural philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 290."
+      ]
+    }
+  ],
+  "status": "draft"
+}

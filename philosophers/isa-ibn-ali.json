@@ -1,0 +1,52 @@
+{
+  "id": "isa-ibn-ali",
+  "name": "ʿĪsā ibn ʿAlī",
+  "originalName": "أبو القاسم عيسى بن علي بن عيسى بن الجراح",
+  "dates": "Died 1001",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Where did the readers of Aristotle meet the people who supplied their books?",
+  "aliases": [
+    "Isa ibn Ali",
+    "Ibn al-Jarrah",
+    "Abu al-Qasim",
+    "Baghdad Peripatetics"
+  ],
+  "summary": "ʿĪsā ibn ʿAlī, son of the vizier ʿAlī ibn ʿĪsā, studied with Yaḥyā ibn ʿAdī. The bibliographer Ibn al-Nadīm moved in his circle.",
+  "body": [
+    "The most informative fact about a pupil can sometimes be the name of somebody else who was in the room. Here the two names worth setting beside one another are those of a philosopher who copied books for a living and a bookseller who wrote a history of the sciences."
+  ],
+  "sections": [
+    {
+      "id": "two-overlapping-circles",
+      "title": "Two overlapping circles",
+      "body": [
+        "The anthology places ʿĪsā among Yaḥyā’s pupils. The history of the Fihrist places him in the company of Ibn al-Nadīm. Together these notices help explain how information about translators, revised copies and teachers could reach a bibliographer working in Baghdad."
+      ]
+    },
+    {
+      "id": "the-limits-of-a-school-label",
+      "title": "The limits of a school label",
+      "body": [
+        "It is tempting to fill the gap in our knowledge of a pupil’s arguments with the known views of his master. A teaching relationship gives us evidence of an opportunity to study a question. ʿĪsā’s own answer requires independent testimony."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Evidence",
+      "entries": [
+        "Ibn al-Nadīm, Fihrist, seventh maqāla, for the Baghdad philosophical milieu."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–122.",
+        "Uwe Vagelpohl and Ignacio Sánchez, “Why Do We Translate? Arabic Sources on Translation”, on Ibn al-Nadīm’s circle."
+      ]
+    }
+  ],
+  "status": "draft"
+}

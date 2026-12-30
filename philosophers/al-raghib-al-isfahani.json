@@ -1,0 +1,54 @@
+{
+  "id": "al-raghib-al-isfahani",
+  "name": "Al-Rāghib al-Iṣfahānī",
+  "originalName": "الراغب الأصفهاني",
+  "dates": "Early 11th century, date disputed",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How far beyond the payment of a debt does generosity begin?",
+  "aliases": [
+    "al-Raghib al-Isfahani",
+    "Ragheb Esfahani",
+    "al-Dharia",
+    "Mufradat"
+  ],
+  "summary": "Al-Rāghib wrote on ethics, Qurʾānic vocabulary and theology. In the Dharīʿa he asks how a person who has learned to fulfil religious obligations can acquire the nobler traits of character.",
+  "body": [
+    "I have finally paid you the money I owe you and am a little disappointed to discover that you have failed to praise my generosity. What precisely is missing?"
+  ],
+  "sections": [
+    {
+      "id": "the-claims-of-another-person",
+      "title": "The claims of another person",
+      "body": [
+        "In repaying you I have recognised a claim you possessed before I decided to pay. Excellence in giving raises a further question about what a person will do even where the recipient has no enforceable claim. Al-Rāghib’s treatment of the noble qualities of the religious law allows room for both kinds of achievement."
+      ]
+    },
+    {
+      "id": "training-a-desire",
+      "title": "Training a desire",
+      "body": [
+        "The work of ethical education reaches the powers by which we want, resent and judge. A person may have the strength to restrain an impulse each time it arises and still have a great deal to learn about what is worth desiring. The distance between these conditions helps explain the place of philosophical psychology in a book about religious conduct.",
+        "Compare Miskawayh on the ease with which a settled character acts and al-Ghazālī on disciplining the soul. The dating of al-Rāghib has been disputed. His place among these authors follows the early chronology discussed in the scholarship."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Rāghib, al-Dharīʿa ilā makārim al-sharīʿa, opening discussions of the noble qualities and the formation of character."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Yasien Mohamed, The Path to Virtue (2006).",
+        "Encyclopaedia Iranica, “Rāḡeb Eṣfahāni”.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), p. 95, note 69."
+      ]
+    }
+  ],
+  "status": "draft"
+}

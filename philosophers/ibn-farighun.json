@@ -1,0 +1,50 @@
+{
+  "id": "ibn-farighun",
+  "name": "Ibn Farīghūn",
+  "originalName": "ابن فريغون",
+  "dates": "10th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Can a tree give a false account of the relations between the sciences?",
+  "aliases": [
+    "Ibn Farighun",
+    "Ibn Farigun",
+    "Jawami al-Ulum"
+  ],
+  "summary": "Ibn Farīghūn, associated with the teaching of Abū Zayd al-Balkhī, arranged a compendium of the sciences in branching diagrams. His pages allow the eye to follow the division of a subject into its parts.",
+  "body": [
+    "Where would you put the study of music? A student of arithmetic has a good claim to it on account of ratios. A student of poetry has an equally pressing interest in rhythm. The moment we draw a branch on a page we have made a decision about such claims."
+  ],
+  "sections": [
+    {
+      "id": "the-advantages-of-a-diagram",
+      "title": "The advantages of a diagram",
+      "body": [
+        "In the Jawāmiʿ al-ʿulūm the reader can take in a number of subordinate disciplines at a glance and see how they belong to a larger division. A branch gives us a remarkably economical answer to the question of what falls under what."
+      ]
+    },
+    {
+      "id": "a-different-question",
+      "title": "A different question",
+      "body": [
+        "Which subject ought I to study first? A relation of inclusion and a relation of dependence need not coincide. One can learn a good deal about the philosophical assumptions of an encyclopaedia by comparing its arrangement with the order in which a teacher would introduce the very same subjects. Try the experiment with al-Fārābī’s Enumeration of the Sciences."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn Farīghūn, Jawāmiʿ al-ʿulūm, facsimile edited by Fuat Sezgin."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Sonja Brentjes, Teaching and Learning the Sciences in Islamicate Societies, 800–1700 (2018)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

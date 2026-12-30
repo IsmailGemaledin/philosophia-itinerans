@@ -1,0 +1,60 @@
+{
+  "id": "abu-hatim-al-razi",
+  "name": "Abū Ḥātim al-Rāzī",
+  "originalName": "أبو حاتم أحمد بن حمدان الرازي",
+  "dates": "Died c. 934",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "If reason suffices, why have the philosophers disagreed about almost everything?",
+  "aliases": [
+    "Abu Hatim al-Razi",
+    "Ahmad ibn Hamdan",
+    "Kitab al-Islah",
+    "أبو حاتم الرازي"
+  ],
+  "summary": "Abū Ḥātim was an Ismāʿīlī missionary and philosopher active in Iran. His defence of prophecy and his criticism of al-Nasafī let us see him disputing both with an adversary and within his own tradition.",
+  "body": [
+    "A historian who arranges the opinions of philosophers under the headings of God, matter and soul has already done much of the work required by Abū Ḥātim. All he needs to do now is invite us to compare the answers."
+  ],
+  "sections": [
+    {
+      "id": "the-philosopher-at-rayy",
+      "title": "The philosopher at Rayy",
+      "body": [
+        "In the Signs of Prophecy a formidable critic asks why a just God would single out a few people to instruct everybody else. Abū Ḥātim replies in part by drawing attention to how much even the most accomplished inquirers owe their teachers. A collection of conflicting opinions gives him a further argument for guidance.",
+        "There is an obvious difficulty here. Prophets too have followers who disagree. The demand for a trustworthy interpretation of revelation gives the question of the living teacher a special urgency in Ismāʿīlī thought."
+      ]
+    },
+    {
+      "id": "does-soul-need-improvement",
+      "title": "Does soul need improvement?",
+      "body": [
+        "In the Book of Correction Abū Ḥātim takes issue with al-Nasafī. If universal soul receives its being from intellect and operates in succession, must it begin in a deficient condition? A thing can perform its proper activity perfectly while depending upon a superior cause. Abū Ḥātim accordingly allows soul its perfection from the outset."
+      ]
+    },
+    {
+      "id": "the-craftsmans-effect",
+      "title": "The craftsman’s effect",
+      "body": [
+        "A craftsman can leave his effect in a product without a piece of himself becoming part of it. Abū Ḥātim uses this sort of distinction to make room for a higher influence upon human beings while resisting the division of universal soul into individual human souls."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Ḥātim, Aʿlām al-nubuwwa and Kitāb al-Iṣlāḥ."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Paul E. Walker, “The Ismāʿīlīs”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 74–81."
+      ]
+    }
+  ],
+  "status": "draft"
+}

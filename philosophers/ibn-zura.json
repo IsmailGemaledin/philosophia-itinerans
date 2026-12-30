@@ -1,0 +1,55 @@
+{
+  "id": "ibn-zura",
+  "name": "ʿĪsā ibn Zurʿa",
+  "originalName": "أبو علي عيسى بن إسحاق بن زرعة",
+  "dates": "943–1008",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Can a fallacy survive translation?",
+  "aliases": [
+    "Isa ibn Zura",
+    "Ibn Zurah",
+    "Ibn Zurʿa",
+    "Abu Ali",
+    "Baghdad Peripatetics",
+    "ابن زرعة",
+    "عيسى بن زرعة"
+  ],
+  "summary": "Ibn Zurʿa was a Christian philosopher and translator in Baghdad, a pupil of Yaḥyā ibn ʿAdī. His Arabic version of Aristotle’s Sophistical Refutations gives the question an unusually exact setting.",
+  "body": [
+    "Imagine an argument that depends on a single Greek word having two senses. The translator chooses the correct Arabic word for each occurrence. The result is two different words. In rendering both sentences accurately he may have destroyed the trick that the argument was supposed to exhibit."
+  ],
+  "sections": [
+    {
+      "id": "the-object-of-translation",
+      "title": "The object of translation",
+      "body": [
+        "Aristotle distinguishes refutations that depend upon features of language from others whose source lies elsewhere. The first group makes an unusually severe demand on a translator. Should he preserve the example, explain the equivocation or find an equivalent trap for a speaker of Arabic?"
+      ]
+    },
+    {
+      "id": "a-text-with-margins",
+      "title": "A text with margins",
+      "body": [
+        "The Arabic tradition allows us to set versions and marginal readings beside one another and, in places, to compare the Syriac intermediary. What might look like a philosophical disagreement in a modern translation sometimes turns out to be a decision about how many meanings one expression can bear. The example above illustrates the problem one should look for when comparing the versions."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Aristotle, Sophistical Refutations, especially chapter 4, Arabic version of Ibn Zurʿa, Paris, BnF arabe 2346."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–122.",
+        "Gerhard Endress and Pieter Sjoerd Hasper, “The Arabic Tradition of Aristotle’s Sophistici Elenchi”, Studia graeco-arabica 10 (2020)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

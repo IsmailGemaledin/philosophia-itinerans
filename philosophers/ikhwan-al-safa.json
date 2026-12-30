@@ -1,0 +1,62 @@
+{
+  "id": "ikhwan-al-safa",
+  "name": "The Brethren of Purity",
+  "originalName": "إخوان الصفا وخلان الوفاء",
+  "dates": "10th century, dating disputed",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "If the beasts could plead their own case, what right would we have to rule them?",
+  "aliases": [
+    "Ikhwan al-Safa",
+    "Ikhwān al-Ṣafāʾ",
+    "Brothers of Purity",
+    "Rasa'il",
+    "Basra"
+  ],
+  "summary": "The Brethren’s Epistles lead a reader from arithmetic and music through the natural sciences and the study of soul to questions of religion and law. A lawsuit brought by animals forms part of their zoology.",
+  "body": [
+    "One of the advantages of writing a book on animals is that the animals are seldom in a position to contradict you. In the twenty-second Epistle the Brethren remove this advantage. A group of animals brings a complaint against mankind before the king of the jinn."
+  ],
+  "sections": [
+    {
+      "id": "evidence-for-the-prosecution",
+      "title": "Evidence for the prosecution",
+      "body": [
+        "We appeal to our upright posture, our arts and the service which other creatures render us. The animals ask us to look more closely. What craftsman taught the bee to build? If an ass bears a burden because a man beats it, what has been established concerning the right of the man to beat it?",
+        "The difficulty runs through the whole discussion. An account of how one creature benefits another can be perfectly true while leaving the question of mastery undecided. The human case ultimately turns towards the spiritual destiny of exceptional human beings. One might ask what exactly the saint has proved about the muleteer."
+      ]
+    },
+    {
+      "id": "why-an-encyclopaedia",
+      "title": "Why an encyclopaedia?",
+      "body": [
+        "The reader who began with ratios in arithmetic meets them again in the consonances of music and in the composition of bodies. Moving between disciplines is itself an exercise in recognising order. The Brethren imagine an association of friends whose different aptitudes allow them to undertake this education together."
+      ]
+    },
+    {
+      "id": "whose-brethren",
+      "title": "Whose brethren?",
+      "body": [
+        "Abū Ḥayyān al-Tawḥīdī associates the undertaking with a circle in Basra. Parallels with Ismāʿīlī cosmology are substantial. Paul Walker points to the difficulty of identifying the Brethren’s view of the imamate with the claims of the reigning Fatimids. Authorship, date and subsequent adoption of the Epistles are three separate problems."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ikhwān al-Ṣafāʾ, Rasāʾil, especially Epistles 1, 5 and 22."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Lenn E. Goodman and Richard McGregor, eds. and trans., The Case of the Animals versus Man Before the King of the Jinn (2009).",
+        "Paul E. Walker, “The Ismāʿīlīs”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 76–78."
+      ]
+    }
+  ],
+  "status": "draft"
+}

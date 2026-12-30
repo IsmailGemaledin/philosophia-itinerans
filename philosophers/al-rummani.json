@@ -1,0 +1,52 @@
+{
+  "id": "al-rummani",
+  "name": "Al-Rummānī",
+  "originalName": "أبو الحسن علي بن عيسى الرماني",
+  "dates": "909–994",
+  "collections": [
+    "islamica"
+  ],
+  "question": "If I have preserved the meaning of a verse, what could I possibly have lost in paraphrasing it?",
+  "aliases": [
+    "Abu al-Hasan al-Rummani",
+    "Ali ibn Isa",
+    "al-Nukat",
+    "balagha"
+  ],
+  "summary": "A Baghdad grammarian and Muʿtazilite theologian, al-Rummānī investigates eloquence in a short study of the inimitability of the Qurʾān.",
+  "body": [
+    "It is quite possible to understand every word of a very long explanation, agree with it and forget the whole thing ten minutes later. A single comparison may then bring the matter before us in a way we cannot forget."
+  ],
+  "sections": [
+    {
+      "id": "what-a-comparison-teaches",
+      "title": "What a comparison teaches",
+      "body": [
+        "In al-Rummānī’s account of simile, a speaker can make something obscure accessible through a likeness to something familiar. The comparison can bring a matter of thought within reach of the senses. Its value depends partly on what the hearer was already in a position to grasp."
+      ]
+    },
+    {
+      "id": "economy-and-understanding",
+      "title": "Economy and understanding",
+      "body": [
+        "Brevity is especially instructive here. The shorter of two expressions can require its hearer to supply an intelligible connection. Remove too much and the connection disappears. To identify the achievement of eloquence one has to consider the expression, its meaning and the activity it elicits in a competent listener.",
+        "Compare al-Bāqillānī’s insistence on examining the changing quality of an entire poem."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-Rummānī, al-Nukat fī iʿjāz al-Qurʾān, sections on concision and simile."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Muḥammad Khalaf Allāh and Muḥammad Zaghlūl Sallām, eds., Thalāth rasāʾil fī iʿjāz al-Qurʾān."
+      ]
+    }
+  ],
+  "status": "draft"
+}

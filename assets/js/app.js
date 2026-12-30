@@ -48,8 +48,11 @@ const label = item => item.name || item.title || item.id;
  * Retrieve an individual database entry.
  */
 
-const get = (type, id) =>
-  db[type].find(item => item.id === id);
+const get = (type, id) => {
+  // Keep old links to the physician working after the two al-Rāzīs were separated.
+  const key = type === 'philosophers' && id === 'al-razi' ? 'abu-bakr-al-razi' : id;
+  return db[type].find(item => item.id === key);
+};
 
 
 /**

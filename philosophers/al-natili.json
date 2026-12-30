@@ -1,0 +1,53 @@
+{
+  "id": "al-natili",
+  "name": "Abū ʿAbd Allāh al-Nātilī",
+  "originalName": "أبو عبد الله الناتلي",
+  "dates": "Active in the late 10th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "When can a pupil dispense with his teacher?",
+  "aliases": [
+    "al-Natili",
+    "Abu Abdallah al-Natili",
+    "Avicenna’s teacher",
+    "النائلي"
+  ],
+  "summary": "Al-Nātilī taught logic and mathematics in the household of the young Avicenna near Bukhara. Our most memorable account of these lessons comes from the pupil himself.",
+  "body": [
+    "A father receives a travelling philosopher into his house in order to educate his son. We know the story because the son grew up to tell us how quickly he got the better of the philosopher."
+  ],
+  "sections": [
+    {
+      "id": "the-first-lessons",
+      "title": "The first lessons",
+      "body": [
+        "The curriculum begins with Porphyry. What do a man, a horse and an ox have in common when we answer the question of what each is? The student has to learn in what respect animal is a genus. Avicenna remembers offering an analysis which astonished his teacher."
+      ]
+    },
+    {
+      "id": "who-sets-the-problem",
+      "title": "Who sets the problem?",
+      "body": [
+        "The lessons in Euclid and Ptolemy gradually turn into independent work. There is a revealing change of roles when al-Nātilī has his pupil solve problems and bring the results back to him. The autobiography makes this an episode in the discovery of Avicenna’s powers. It also shows how much a teacher can accomplish by choosing the next book and knowing when to leave the room.",
+        "For a judgement of al-Nātilī’s own philosophical abilities one would like to hear his version of the lessons."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Avicenna, Autobiography, account of the lessons with al-Nātilī, preserved by al-Jūzjānī."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "William E. Gohlman, The Life of Ibn Sina (1974).",
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), p. 146."
+      ]
+    }
+  ],
+  "status": "draft"
+}

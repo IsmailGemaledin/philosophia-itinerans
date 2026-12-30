@@ -1,0 +1,63 @@
+{
+  "id": "al-amiri",
+  "name": "Abū l-Ḥasan al-ʿĀmirī",
+  "originalName": "أبو الحسن محمد بن يوسف العامري",
+  "dates": "Died 991/992",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "What can I do now that will still matter to me when I have no body?",
+  "aliases": [
+    "Abu al-Hasan al-Amiri",
+    "Muhammad ibn Yusuf",
+    "Nishapur",
+    "al-Amad ala al-abad",
+    "أبو الحسن العامري"
+  ],
+  "summary": "Al-ʿĀmirī of Khurasan studied with Abū Zayd al-Balkhī. His writings bring the philosophy of al-Kindī’s successors into conversation with the practical demands of a revealed religion.",
+  "body": [
+    "A curious difficulty attends the idea that happiness after death belongs to the soul. So many of the acts for which I expect to be held accountable have to do with eating, drinking, speaking, giving things away and keeping my hands to myself. How do these bodily preoccupations prepare me for an incorporeal life?"
+  ],
+  "sections": [
+    {
+      "id": "what-survives-an-action",
+      "title": "What survives an action",
+      "body": [
+        "An act of restraint ends as soon as the occasion for it passes. The disposition to attend to a good other than immediate satisfaction can outlast the occasion. In al-ʿĀmirī’s account of the soul, the ordering of our lower powers makes a difference to how far intellect can achieve its proper activity. What we do affects what we become capable of contemplating.",
+        "The Book on the Afterlife also gives a history of ancient wisdom. By the time the reader arrives at the arguments about the soul, he has already been invited to consider what the Greeks themselves owed to prophetic instruction."
+      ]
+    },
+    {
+      "id": "how-to-compare-religions",
+      "title": "How to compare religions",
+      "body": [
+        "In the Announcement of the Merits of Islam al-ʿĀmirī sets out rules of comparison. Consider, for instance, the ease with which I can compare the best teacher of my own community to the most ignorant adherent of yours. He requires comparable instances to be set alongside one another. It is an excellent rule to apply in turn to his own defence of Islam."
+      ]
+    },
+    {
+      "id": "a-different-history-of-philosophy",
+      "title": "A different history of philosophy",
+      "body": [
+        "Griffel draws attention to a tradition in which being a philosopher is bound up with a way of living. Al-ʿĀmirī makes the point particularly vivid. The very question of whether an intellect can approach its perfection sends us back to a person’s daily habits."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Al-ʿĀmirī, Kitāb al-Amad ʿalā l-abad and Kitāb al-Iʿlām bi-manāqib al-Islām."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Everett K. Rowson, A Muslim Philosopher on the Soul and Its Fate (1988).",
+        "Peter Adamson, “Al-Kindī and the reception of Greek philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 51.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), p. 95, note 69."
+      ]
+    }
+  ],
+  "status": "draft"
+}

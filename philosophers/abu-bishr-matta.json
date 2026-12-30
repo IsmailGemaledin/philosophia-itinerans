@@ -1,0 +1,57 @@
+{
+  "id": "abu-bishr-matta",
+  "name": "Abū Bishr Mattā ibn Yūnus",
+  "originalName": "أبو بشر متى بن يونس",
+  "dates": "Died 940",
+  "collections": [
+    "islamica"
+  ],
+  "question": "If a saw must be made of something hard, does the hardness of iron explain why there are saws?",
+  "aliases": [
+    "Abu Bishr Matta ibn Yunus",
+    "Matta ibn Yunus"
+  ],
+  "summary": "Abū Bishr Mattā was a Christian translator, logician and teacher in Baghdad. His commentary on Aristotle’s Physics asks how the purpose of a thing enters into an explanation of its material.",
+  "body": [
+    "Give a carpenter all the iron he wants and ask him to wait until a saw comes into existence. He will probably wish to know what we are waiting for."
+  ],
+  "sections": [
+    {
+      "id": "a-necessity-with-a-condition",
+      "title": "A necessity with a condition",
+      "body": [
+        "Suppose we want a tool that will cut timber. The end places restrictions upon the material. We need something sufficiently hard. Possession of that material, however, leaves the production of this particular implement entirely open. Mattā follows Aristotle in calling attention to the direction in which the necessity runs."
+      ]
+    },
+    {
+      "id": "what-happens-in-nature",
+      "title": "What happens in nature?",
+      "body": [
+        "The carpenter can explain what he had in mind. A plant has rather less to say for itself. Mattā appeals to the regularity with which organised structures arise in generation. He distinguishes a principle which brings successive forms about from the capacities of the living thing once formed. To say that bone comes to be in an embryo hardly explains the process by which it gets there."
+      ]
+    },
+    {
+      "id": "the-grammarians-objection",
+      "title": "The grammarian’s objection",
+      "body": [
+        "In a celebrated encounter with al-Sīrāfī, Mattā defends the general application of logic across languages. His commentary gives us an opportunity to judge the claim. How much Greek grammar did we need to see why the existence of iron fails to entail the existence of a saw?"
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Bishr Mattā, Commentary on Aristotle’s Physics II.7–9, especially §§16–19 in the anthology."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–128.",
+        "Tony Street, “Logic”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 252–253."
+      ]
+    }
+  ],
+  "status": "draft"
+}

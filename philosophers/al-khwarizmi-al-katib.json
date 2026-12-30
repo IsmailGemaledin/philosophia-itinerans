@@ -1,0 +1,52 @@
+{
+  "id": "al-khwarizmi-al-katib",
+  "name": "Al-Khwārizmī the Secretary",
+  "originalName": "أبو عبد الله محمد بن أحمد الخوارزمي الكاتب",
+  "dates": "Active in the later 10th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How can somebody who knows Arabic perfectly well fail to understand a page written in Arabic?",
+  "aliases": [
+    "al-Khwarizmi al-Katib",
+    "Abu Abdallah Muhammad ibn Ahmad",
+    "Mafatih al-Ulum",
+    "Keys of the Sciences"
+  ],
+  "summary": "The secretary Muḥammad ibn Aḥmad al-Khwārizmī compiled the Keys of the Sciences for readers faced with the specialised vocabularies of many disciplines. His namesake, the author of the famous work on algebra, lived more than a century earlier.",
+  "body": [
+    "One can learn the ordinary meaning of the word jawhar, open a book of logic, find it translated as substance and still be quite unprepared for the use a theologian makes of it in a discussion of atoms."
+  ],
+  "sections": [
+    {
+      "id": "what-an-educated-secretary-needs",
+      "title": "What an educated secretary needs",
+      "body": [
+        "The first part of the Keys treats the terminology of such subjects as law, theology, grammar and administration. The second takes up philosophy, logic, medicine, the mathematical disciplines and other sciences associated with the learning of the ancients. A reader who crosses from one part to the other has to learn when a familiar word has changed its employment."
+      ]
+    },
+    {
+      "id": "a-philosophical-use-for-a-glossary",
+      "title": "A philosophical use for a glossary",
+      "body": [
+        "Before asking whether an atomist and a reader of Aristotle have contradicted one another about substance, ask what each takes to be an example of one. A horse and an indivisible constituent of a horse are very different answers. A glossary can bring a disagreement into focus before either party has offered a proof."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Muḥammad ibn Aḥmad al-Khwārizmī, Mafātīḥ al-ʿulūm, first part on kalām and second part on logic."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "G. van Vloten, ed., Liber Mafātīḥ al-Olūm (1895).",
+        "Encyclopaedia Iranica, “Encyclopaedias, Persian”."
+      ]
+    }
+  ],
+  "status": "draft"
+}

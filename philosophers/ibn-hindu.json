@@ -1,0 +1,53 @@
+{
+  "id": "ibn-hindu",
+  "name": "Ibn Hindū",
+  "originalName": "أبو الفرج علي بن الحسين بن هندو",
+  "dates": "Late 10th and early 11th centuries",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Why should the student of medicine have to study logic?",
+  "aliases": [
+    "Ibn Hindu",
+    "Abu al-Faraj Ali ibn al-Husayn",
+    "Miftah al-Tibb",
+    "Ebn Hendu",
+    "ابن هندو"
+  ],
+  "summary": "Ibn Hindū was a Persian secretary, poet and philosopher who wrote in Arabic. His Key to Medicine explains to a beginner what sort of knowledge the medical art promises and how one might acquire it.",
+  "body": [
+    "A competent physician loses a patient. A reckless neighbour suggests a remedy and the patient recovers. Before we allow the neighbour to take over the practice we should perhaps decide what we meant by competence."
+  ],
+  "sections": [
+    {
+      "id": "an-art-under-examination",
+      "title": "An art under examination",
+      "body": [
+        "Ibn Hindū begins his introduction by making room for the sceptic who doubts whether there is such an art as medicine. A defence has to explain what the physician knows, what end he seeks and how much of the result lies within his power. A successful outcome taken in isolation tells us very little about the reasoning that preceded it."
+      ]
+    },
+    {
+      "id": "an-education-before-the-clinic",
+      "title": "An education before the clinic",
+      "body": [
+        "The Key discusses the divisions of medicine, the disciplines useful to it and the books through which a student can enter it. Consider the task of distinguishing two diseases with a common symptom. It already calls for practice in definition, division and inference. One can see why colleagues who liked Ibn Hindū’s introduction to philosophy asked him for a comparable work on medicine."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn Hindū, Miftāḥ al-ṭibb wa-minhāj al-ṭullāb."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Aida Tibi, trans., The Key to Medicine and a Guide for Students (2010).",
+        "Encyclopaedia Iranica, “Ebn Hendū, Abu’l-Faraj ʿAlī”."
+      ]
+    }
+  ],
+  "status": "draft"
+}

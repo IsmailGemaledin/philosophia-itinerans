@@ -1,0 +1,50 @@
+{
+  "id": "yuhanna-ibn-haylan",
+  "name": "Yūḥannā ibn Ḥaylān",
+  "originalName": "يوحنا بن حيلان",
+  "dates": "Died c. 910",
+  "collections": [
+    "islamica"
+  ],
+  "question": "At what point in a course of logic has a student learned how to acquire a science?",
+  "aliases": [
+    "Yuhanna ibn Haylan",
+    "John ibn Haylan",
+    "Ibn Hailan"
+  ],
+  "summary": "Yūḥannā was a Christian teacher of logic whom al-Fārābī names in the account of his own philosophical education.",
+  "body": [
+    "If I know that an argument is valid, I know what I must concede if I concede its premises. I may still be entirely ignorant of the reason why its conclusion is true."
+  ],
+  "sections": [
+    {
+      "id": "the-report-of-a-pupil",
+      "title": "The report of a pupil",
+      "body": [
+        "Al-Fārābī reports studying the Aristotelian logical curriculum with Yūḥannā as far as the Posterior Analytics. This detail matters because that work asks what a demonstration must supply to produce scientific knowledge. A formally excellent syllogism can proceed from entirely false assumptions."
+      ]
+    },
+    {
+      "id": "a-history-told-backwards",
+      "title": "A history told backwards",
+      "body": [
+        "The later history of the school connects the teaching of logic in Baghdad with earlier Christian centres of learning. Al-Fārābī has a particular interest in the continuity of the curriculum he inherited. His account preserves the name of a teacher whose own philosophical voice is difficult to recover."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Evidence",
+      "entries": [
+        "Al-Fārābī’s account of the transmission of philosophy, preserved by Ibn Abī Uṣaybiʿa, Sources of Information on the Classes of Physicians."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "David C. Reisman, “Al-Fārābī and the philosophical curriculum”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 53–55."
+      ]
+    }
+  ],
+  "status": "draft"
+}

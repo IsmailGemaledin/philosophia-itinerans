@@ -1,0 +1,50 @@
+{
+  "id": "ibn-abi-sad",
+  "name": "Ibn Abī Saʿd",
+  "originalName": "ابن أبي سعد",
+  "dates": "10th century, precise dates uncertain",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What can we infer from the survival of a pupil’s name?",
+  "aliases": [
+    "Ibn Abi Sad",
+    "Ibn Abi Sa'd",
+    "Baghdad Peripatetics"
+  ],
+  "summary": "McGinnis and Reisman include Ibn Abī Saʿd in their account of the students of Yaḥyā ibn ʿAdī in Baghdad. Their notice supplies a teaching relationship and leaves his personal views open.",
+  "body": [
+    "The reader who reaches Ibn Abī Saʿd through the anthology will find his name immediately after that of Ibn Suwār. The difference in what can be recovered about these two pupils is itself instructive."
+  ],
+  "sections": [
+    {
+      "id": "what-the-notice-establishes",
+      "title": "What the notice establishes",
+      "body": [
+        "Ibn Abī Saʿd belongs on a map of the people through whom the teaching of Yaḥyā could have circulated. The notice gives us neither a list of his writings nor a report of an argument in his own words. Even his dates can be given here only by reference to his teacher’s lifetime."
+      ]
+    },
+    {
+      "id": "what-to-read-beside-it",
+      "title": "What to read beside it",
+      "body": [
+        "Yaḥyā’s treatise on possibility gives a particularly clear example of a question pursued in this circle. It allows us to reconstruct the intellectual setting of the notice. Assigning the master’s answer to Ibn Abī Saʿd would go beyond the evidence."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Evidence",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, Classical Arabic Philosophy: An Anthology of Sources (2007), “Baghdad Peripatetics”, p. 122, list of pupils."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "For the intellectual setting, see the translation of Yaḥyā ibn ʿAdī on possibility in the same volume, pp. 128–139."
+      ]
+    }
+  ],
+  "status": "draft"
+}

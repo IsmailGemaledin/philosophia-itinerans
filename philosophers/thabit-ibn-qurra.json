@@ -1,0 +1,51 @@
+{
+  "id": "thabit-ibn-qurra",
+  "name": "Thābit ibn Qurra",
+  "originalName": "ثابت بن قرة الحراني",
+  "dates": "c. 826–901",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How many positions does a moving point actually occupy on its journey?",
+  "aliases": [
+    "Thabit ibn Qurra",
+    "Thebit",
+    "Thābit al-Ḥarrānī"
+  ],
+  "summary": "Thābit of Ḥarrān, a Sabian mathematician, physician and translator, pressed the resources of geometry into the service of a decidedly philosophical defence of actual infinity.",
+  "body": [
+    "Take a line one cubit long and another twice its length. From a suitable point we can draw rays which pair every point of the shorter with a point of the longer. What exactly have we counted?"
+  ],
+  "sections": [
+    {
+      "id": "comparing-infinities",
+      "title": "Comparing infinities",
+      "body": [
+        "Thābit was prepared to investigate infinite collections as completed objects. A finite line can thus confront the student of motion with an actual infinity of positions. We must distinguish the length traversed from the multitude of positions through which a moving thing passes."
+      ]
+    },
+    {
+      "id": "the-travelling-soul",
+      "title": "The travelling soul",
+      "body": [
+        "An unexpected setting for the question is the departure of the soul from the body. As Marwan Rashed reconstructs the argument, Thābit can allow something without parts to traverse infinitely many positions in a finite time. A different difficulty remains. If the soul is the form of a body, of what is it the form on its journey?",
+        "A subtle body supplies a bearer. A mathematician could thus remove one motive for assigning the soul a vehicle and still retain a metaphysical reason for doing so."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Thābit ibn Qurra, treatise on actual infinity, discussed by Rashed."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Marwan Rashed, “Natural philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 294–295."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "abd-al-jabbar",
+  "name": "Qāḍī ʿAbd al-Jabbār",
+  "originalName": "القاضي عبد الجبار بن أحمد الهمذاني",
+  "dates": "c. 935–1024/1025",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What is owed to a creature that has suffered through no fault of its own?",
+  "aliases": [
+    "Abd al-Jabbar",
+    "Qadi Abd al-Jabbar",
+    "al-Hamadhani",
+    "Muʿtazila",
+    "al-Mughni"
+  ],
+  "summary": "Chief judge in Rayy, ʿAbd al-Jabbār gave the Basran Muʿtazilite tradition one of its fullest surviving statements in the Mughnī. His treatment of divine justice makes the suffering of animals and children a central philosophical problem.",
+  "body": [
+    "If I take your property on Monday and give you twice its value on Tuesday, have I thereby shown that I had a right to take it? Keep the question in mind when considering one of the most attractive answers to the problem of innocent suffering."
+  ],
+  "sections": [
+    {
+      "id": "why-compensation-matters",
+      "title": "Why compensation matters",
+      "body": [
+        "One can suffer through no wrongdoing of one’s own. An infant is an obvious example. The claim that all suffering is deserved punishment has very little to recommend it here. Nor can an animal ordinarily be said to earn a reward through obedience to a revealed command.",
+        "The distinction between reward and compensation, ʿiwaḍ, does real work. A creature unable to perform a meritorious act may still have a claim arising from a harm suffered. In cases of undeserved pain inflicted by God, the compensation must be sufficiently great to make the exchange advantageous to the sufferer."
+      ]
+    },
+    {
+      "id": "is-payment-enough",
+      "title": "Is payment enough?",
+      "body": [
+        "The problem of Monday’s theft returns. In the Basran discussion one also has to ask what good purpose there was in permitting or inflicting the pain. A warning or lesson may benefit an observer. The benefit to the observer and the claim of the one who suffered need separate accounts."
+      ]
+    },
+    {
+      "id": "how-do-we-know-what-justice-is",
+      "title": "How do we know what justice is?",
+      "body": [
+        "To defend the justice of God by giving reasons presupposes that we can recognise at least some respects in which an act would be wrong. For ʿAbd al-Jabbār, reason can discern the wrong of injustice. This is what gives the objection about innocent suffering its force in the first place."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "ʿAbd al-Jabbār, al-Mughnī fī abwāb al-tawḥīd wa-l-ʿadl, especially the discussions of justice, suffering and compensation. See also the commentary tradition on the Five Principles."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Sophia Vasalou, Moral Agents and Their Deserts (2008).",
+        "Margaretha T. Heemskerk, Suffering in the Muʿtazilite Theology (2000)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

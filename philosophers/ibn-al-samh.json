@@ -1,0 +1,53 @@
+{
+  "id": "ibn-al-samh",
+  "name": "Abū ʿAlī ibn al-Samḥ",
+  "originalName": "أبو علي بن السمح",
+  "dates": "Died 1027",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What becomes of an oral lesson when it enters the margin of a book?",
+  "aliases": [
+    "Ibn al-Samh",
+    "Abu Ali ibn al-Samh",
+    "Baghdad logician",
+    "ابن السمح"
+  ],
+  "summary": "Ibn al-Samḥ taught logic in Baghdad. He stands between Yaḥyā ibn ʿAdī, whose teaching he helped preserve, and students of the next generation, including the Muʿtazilite Abū l-Ḥusayn al-Baṣrī.",
+  "body": [
+    "A teacher can spend a morning explaining a single expression in Aristotle and leave no commentary under his own name. His pupil can preserve the entire point of the lesson in a few words beside the passage."
+  ],
+  "sections": [
+    {
+      "id": "two-pupils-of-yahya",
+      "title": "Two pupils of Yaḥyā",
+      "body": [
+        "Much of what survives of Yaḥyā’s teaching on Aristotle comes through the activity of Ibn al-Samḥ and Ibn Suwār. A record of a reading or an explanation often tells us considerably more about the actual curriculum than a long list of titles."
+      ]
+    },
+    {
+      "id": "the-next-generation",
+      "title": "The next generation",
+      "body": [
+        "Abū l-Ḥusayn al-Baṣrī’s connection with Ibn al-Samḥ is especially interesting for the history of the relations between logic and kalām. The theologian had access to a living tradition of reading Aristotle. Whether he accepted a particular analysis of inference is a further question, to be settled from his own arguments.",
+        "The Andalusian mathematician Aṣbagh ibn al-Samḥ was a contemporary and a different person."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn al-Qifṭī, history of the philosophers, notice of Abū ʿAlī ibn al-Samḥ."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "S. M. Stern, “Ibn al-Samḥ”, Journal of the Royal Asiatic Society.",
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–122."
+      ]
+    }
+  ],
+  "status": "draft"
+}

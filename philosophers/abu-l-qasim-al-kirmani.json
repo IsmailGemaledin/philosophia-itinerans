@@ -1,0 +1,53 @@
+{
+  "id": "abu-l-qasim-al-kirmani",
+  "name": "Abū l-Qāsim al-Kirmānī",
+  "originalName": "أبو القاسم الكرماني غلام العامري",
+  "dates": "Died c. 1020",
+  "collections": [
+    "islamica"
+  ],
+  "question": "Whose book is a collection of the sayings of other people?",
+  "aliases": [
+    "Abu al-Qasim al-Kirmani",
+    "Ghulam al-Amiri",
+    "Ghulām al-ʿĀmirī",
+    "Siwan al-Hikma"
+  ],
+  "summary": "Known as Ghulām al-ʿĀmirī, Abū l-Qāsim belonged to the milieu of Abū Sulaymān al-Sijistānī. One important scholarly proposal identifies him as the compiler of the Ṣiwān al-ḥikma.",
+  "body": [
+    "A philosopher tells a story. A companion writes it down. Someone else places it under the name of an ancient sage in a collection. Two centuries later a reader abbreviates the collection. Which of these people wrote the text that we read?"
+  ],
+  "sections": [
+    {
+      "id": "an-attribution-under-discussion",
+      "title": "An attribution under discussion",
+      "body": [
+        "Wadād al-Qāḍī argued for the authorship of Abū l-Qāsim. Joel Kraemer gave Abū Sulaymān himself a leading role and credited his circle with continuing the enterprise. The original collection has disappeared and much depends on what the surviving abbreviations preserve of their sources."
+      ]
+    },
+    {
+      "id": "the-compilers-judgement",
+      "title": "The compiler’s judgement",
+      "body": [
+        "The choice to place an anecdote about a sage beside a particular doctrine invites us to read his life as evidence for what he taught. This philosophical work of selection remains worth studying whichever attribution one accepts.",
+        "Ḥamīd al-Dīn al-Kirmānī, the Ismāʿīlī author of the Repose of the Intellect, is a different thinker."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Evidence",
+      "entries": [
+        "Ṣiwān al-ḥikma, surviving selections and abridgements. Attribution disputed."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), pp. 163–164, especially note 10.",
+        "Wadād al-Qāḍī, “Kitāb Ṣiwān al-Ḥikma”, on the question of authorship."
+      ]
+    }
+  ],
+  "status": "draft"
+}

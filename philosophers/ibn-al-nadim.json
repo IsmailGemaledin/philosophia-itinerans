@@ -1,0 +1,55 @@
+{
+  "id": "ibn-al-nadim",
+  "name": "Ibn al-Nadīm",
+  "originalName": "أبو الفرج محمد بن إسحاق النديم",
+  "dates": "Active in 987/988, died in the late 10th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "How much of a philosopher can survive in a list of books?",
+  "aliases": [
+    "Ibn an-Nadim",
+    "al-Nadim",
+    "Fihrist",
+    "Muhammad ibn Ishaq",
+    "ابن النديم"
+  ],
+  "summary": "Ibn al-Nadīm, a Baghdad bookseller and bibliographer, compiled the Fihrist. Its seventh division gives us an extraordinary view of the philosophical and scientific literature available to an Arabic reader in the tenth century.",
+  "body": [
+    "Try reconstructing al-Kindī’s interests using only those writings of his which happen to be available in English. Then open the Fihrist at the list of his works. One of the first things to disappear is our confidence about the proportions of his oeuvre."
+  ],
+  "sections": [
+    {
+      "id": "what-a-title-proves",
+      "title": "What a title proves",
+      "body": [
+        "A title can establish that a certain question circulated under an author’s name. It sometimes gives us an addressee, an opponent or a clue to the order in which a controversy unfolded. A book on the eternity of the world could, of course, be devoted in its entirety to disproving it."
+      ]
+    },
+    {
+      "id": "the-life-of-a-translation",
+      "title": "The life of a translation",
+      "body": [
+        "A single work by Aristotle may have several entries in our mental catalogue once we attend to Ibn al-Nadīm’s notices. Who made the Syriac version? Who rendered it into Arabic? Who corrected it, and how much of a commentary was available? Such questions help us decide which Aristotle an argument in Baghdad could presuppose.",
+        "Read the Fihrist alongside the lives and sayings collected in the circle of Abū Sulaymān. Each preserves quite different evidence about what it was to be a philosopher."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ibn al-Nadīm, al-Fihrist, seventh maqāla, especially the notice on al-Kindī."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Bayard Dodge, trans., The Fihrist of al-Nadīm (1970), vol. II, pp. 615–626.",
+        "Peter Adamson, “Al-Kindī and the reception of Greek philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), p. 49, note 7.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), pp. 163–164."
+      ]
+    }
+  ],
+  "status": "draft"
+}

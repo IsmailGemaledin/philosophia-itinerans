@@ -1,0 +1,58 @@
+{
+  "id": "abu-sulayman-al-sijistani",
+  "name": "Abū Sulaymān al-Sijistānī",
+  "originalName": "أبو سليمان محمد بن طاهر السجستاني المنطقي",
+  "dates": "c. 912–late 10th century",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What could a single man have in common with the entire universe?",
+  "aliases": [
+    "Abu Sulayman al-Sijistani",
+    "al-Mantiqi",
+    "the Logician",
+    "Muhammad ibn Tahir",
+    "Siwan al-Hikma",
+    "أبو سليمان السجستاني",
+    "أبو سليمان المنطقي"
+  ],
+  "summary": "Abū Sulaymān studied with Mattā and Yaḥyā ibn ʿAdī. The philosophical gatherings associated with him in Baghdad bring us exceptionally close to the questions which occupied readers of Aristotle outside the classroom.",
+  "body": [
+    "A ruler is told that he possesses every human perfection. One might be tempted to skip the compliment. In the treatise addressed to ʿAḍud al-Dawla it is worth staying for the explanation of what it would take for the compliment to be true."
+  ],
+  "sections": [
+    {
+      "id": "the-many-in-one",
+      "title": "The many in one",
+      "body": [
+        "A stone has certain powers in virtue of its bodily constitution. A plant grows. An animal senses. We find these powers gathered in man along with the capacity to understand the order of which they are parts. In §17 of On the Proper Perfection of the Human Species the comparison extends even to the powers of the heavens.",
+        "There are now two ways of being one at opposite ends of this order. The First is absolutely simple and is the source of the powers dispersed throughout the world. In man they come together again. His unity consists in containing a multiplicity. There is a delightful distance between establishing this of the species and establishing it of one’s patron."
+      ]
+    },
+    {
+      "id": "who-wrote-the-history-of-the-sages",
+      "title": "Who wrote the history of the sages?",
+      "body": [
+        "The Ṣiwān al-ḥikma gathered lives and sayings of philosophers in the intellectual milieu of Abū Sulaymān. It survives through selections and subsequent reworkings. The history of a group’s conversation is difficult to reduce to a single author. Griffel describes the competing attributions and the part that members of this circle may have played.",
+        "For the conversations themselves, turn to al-Tawḥīdī’s Muqābasāt. For the Ismāʿīlī writer on divine transcendence, look under Abū Yaʿqūb al-Sijistānī."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Abū Sulaymān, On the Proper Perfection of the Human Species, especially §§13–17. See also al-Tawḥīdī, al-Muqābasāt."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–122, 139–145.",
+        "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021), pp. 163–164, especially note 10.",
+        "Joel L. Kraemer, Philosophy in the Renaissance of Islam (1986)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

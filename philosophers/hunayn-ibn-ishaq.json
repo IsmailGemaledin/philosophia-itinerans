@@ -1,0 +1,59 @@
+{
+  "id": "hunayn-ibn-ishaq",
+  "name": "Ḥunayn ibn Isḥāq",
+  "originalName": "حنين بن إسحاق",
+  "dates": "c. 808–873",
+  "collections": [
+    "islamica"
+  ],
+  "question": "What should a translator do when the author appears to contradict himself?",
+  "aliases": [
+    "Hunayn ibn Ishaq",
+    "Johannitius",
+    "Ḥunayn al-ʿIbādī",
+    "حنين بن اسحاق"
+  ],
+  "summary": "Ḥunayn, a Christian physician from al-Ḥīra, helped make Greek medicine available in Syriac and Arabic. His account of his work on Galen lets us follow the making of an authoritative text.",
+  "body": [
+    "If the sentence before me makes very little sense, I have at least three persons to suspect. There is the author, there is the copyist and there is myself."
+  ],
+  "sections": [
+    {
+      "id": "a-translation-revised",
+      "title": "A translation revised",
+      "body": [
+        "In his letter to ʿAlī ibn Yaḥyā, Ḥunayn describes translating Galen’s On Sects as a young man from an unsatisfactory Greek copy. Years later, with several copies available, he compared them, established a better Greek text and corrected his Syriac version. The first translation had been an answer to a particular reader working with the materials then available."
+      ]
+    },
+    {
+      "id": "what-counts-as-fidelity",
+      "title": "What counts as fidelity?",
+      "body": [
+        "Suppose two copies of a proof disagree over a negative particle. One makes the conclusion follow. The other makes the argument absurd. Understanding the demonstration gives the translator a reason to prefer one reading. Yet a philosopher occasionally does commit a fallacy. How confidently may an editor make him a better logician?"
+      ]
+    },
+    {
+      "id": "the-work-of-a-circle",
+      "title": "The work of a circle",
+      "body": [
+        "Ḥunayn records who asked for a book, who translated it and in which language. His son Isḥāq and his nephew Ḥubaysh recur in this history. A Greek book could acquire several lives in Baghdad before reaching the Arabic reader whose copy happened to survive."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Ḥunayn, Epistle to ʿAlī ibn Yaḥyā on the translations of Galen, account of On Sects."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "John C. Lamoreaux, trans., Ḥunayn ibn Isḥāq on His Galen Translations (2016).",
+        "Cristina D’Ancona, “Greek into Arabic: Neoplatonism in translation”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 10–31."
+      ]
+    }
+  ],
+  "status": "draft"
+}

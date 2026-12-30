@@ -1,0 +1,54 @@
+{
+  "id": "ibn-suwar",
+  "name": "Al-Ḥasan ibn Suwār",
+  "originalName": "أبو الخير الحسن بن سوار بن الخمار",
+  "dates": "Born c. 942, active after 1017",
+  "collections": [
+    "islamica"
+  ],
+  "question": "When a text of Aristotle gives two readings, which one did its reader study?",
+  "aliases": [
+    "Ibn al-Khammar",
+    "Abu al-Khayr",
+    "al-Hasan ibn Suwar",
+    "Ibn al-Hammar",
+    "ابن سوار",
+    "ابن الخمار"
+  ],
+  "summary": "Ibn Suwār, also known as Ibn al-Khammār, was an East Syriac Christian physician, logician and translator. He studied in Baghdad with Yaḥyā ibn ʿAdī and worked with the texts of Ibn Zurʿa.",
+  "body": [
+    "One rarely encounters Aristotle in a modern edition accompanied by a record of what a tenth-century reader wrote in his margin. In the case of the Arabic Organon we have something remarkably close."
+  ],
+  "sections": [
+    {
+      "id": "behind-the-paris-manuscript",
+      "title": "Behind the Paris manuscript",
+      "body": [
+        "Parts of the collection of logical writings now preserved in Paris, BnF arabe 2346, descend from a copy prepared by Ibn Suwār using the work of his predecessors. Notes on exemplars and alternative readings allow us to trace decisions behind the text. The surviving manuscript has its own later history."
+      ]
+    },
+    {
+      "id": "who-speaks-in-a-commentary",
+      "title": "Who speaks in a commentary?",
+      "body": [
+        "Suppose a marginal explanation gives a second way to understand a premise. It matters whether this was another rendering of the Syriac, a teacher’s interpretation or an objection of the person who copied the book. Identifying the layer to which a remark belongs can change the list of people to whom we attribute a philosophical position."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Arabic Organon, Paris, Bibliothèque nationale de France, arabe 2346, marginalia and colophons."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Jon McGinnis and David C. Reisman, trans. and eds., Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007), pp. 121–122.",
+        "Gerhard Endress and Pieter Sjoerd Hasper, “The Arabic Tradition of Aristotle’s Sophistici Elenchi”, Studia graeco-arabica 10 (2020)."
+      ]
+    }
+  ],
+  "status": "draft"
+}

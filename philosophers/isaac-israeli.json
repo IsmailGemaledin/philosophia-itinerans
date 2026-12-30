@@ -1,0 +1,56 @@
+{
+  "id": "isaac-israeli",
+  "name": "Isaac Israeli",
+  "originalName": "إسحاق بن سليمان الإسرائيلي",
+  "dates": "c. 855–c. 955, dates disputed",
+  "collections": [
+    "islamica",
+    "platonica"
+  ],
+  "question": "What could matter possibly mean in a world without bodies?",
+  "aliases": [
+    "Ishaq al-Israili",
+    "Isḥāq ibn Sulaymān",
+    "Isaac Judaeus",
+    "יצחק בן שלמה הישראלי",
+    "إسحاق الإسرائيلي"
+  ],
+  "summary": "Isaac Israeli, a Jewish physician active in Qayrawān, wrote philosophy in Arabic. His Book of Definitions owes a considerable debt to al-Kindī. His account of the origin of intellect gives an unexpectedly large role to matter.",
+  "body": [
+    "Suppose I tell you that something is an animal. You still have a perfectly sensible question to ask me. What kind of animal? If I answer that it is rational, you can now put together the familiar definition of man."
+  ],
+  "sections": [
+    {
+      "id": "a-logical-analogy",
+      "title": "A logical analogy",
+      "body": [
+        "The genus admits a further determination. A difference determines it to a species. In this respect the genus resembles the matter a craftsman receives and the difference resembles the form he gives it. Nothing in the example requires the genus itself to weigh anything."
+      ]
+    },
+    {
+      "id": "what-is-created-first",
+      "title": "What is created first?",
+      "body": [
+        "Israeli puts the analogy to metaphysical use. The Creator brings forth first matter and first form by his power and will. Their union constitutes intellect. The matter here is spiritual. The hierarchy of souls proceeds from intellect, with corporeal things considerably further down the order.",
+        "There is a real difficulty in the move. Showing that I can analyse a definition into something determinable and something determining leaves open whether the reality I define must itself have two constituents. Read the Book of Definitions with that distinction in mind."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Primary texts and testimonies",
+      "entries": [
+        "Isaac Israeli, Book of Definitions and Book of Substances."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Alexander Altmann and S. M. Stern, Isaac Israeli. A Neoplatonic Philosopher of the Early Tenth Century (1958).",
+        "Steven Harvey, “Islamic philosophy and Jewish philosophy”, in Peter Adamson and Richard C. Taylor, eds., The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005), pp. 350–353.",
+        "Stanford Encyclopedia of Philosophy, “Isaac Israeli”."
+      ]
+    }
+  ],
+  "status": "draft"
+}
