@@ -1,0 +1,72 @@
+{
+  "id": "phaleas-and-hippodamus",
+  "name": "Phaleas and Hippodamus",
+  "fullName": "",
+  "originalName": "Φαλέας καὶ Ἱππόδαμος",
+  "epithet": "",
+  "aliases": [
+    "Phaleas of Chalcedon",
+    "Hippodamus of Miletus",
+    "Hippodamos",
+    "DK 39"
+  ],
+  "dates": "5th–4th centuries BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 39,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Property",
+    "Urban planning",
+    "Citizenship"
+  ],
+  "question": "Can a city be made just by dividing it correctly?",
+  "summary": "Phaleas of Chalcedon proposed equalising property. Hippodamus of Miletus divided the population and land of his ideal city into three classes apiece. Aristotle examines both proposals.",
+  "body": [
+    "Take a map of a city and divide its land into equal plots. One could finish the drawing before deciding who counts as a citizen."
+  ],
+  "sections": [
+    {
+      "id": "what-to-equalise",
+      "title": "What to equalise",
+      "body": [
+        "Phaleas addresses the danger of conflict arising from inequalities of possession. In a new settlement equality could be established at the outset. In an existing city marriage payments might gradually correct the distribution. Aristotle asks about the size of families and the education of desire. Equal possessions leave open what each citizen hopes to acquire."
+      ]
+    },
+    {
+      "id": "who-has-the-weapons",
+      "title": "Who has the weapons?",
+      "body": [
+        "Hippodamus distinguishes artisans, farmers and armed defenders. He also distinguishes sacred, public and private land. Aristotle notices that the neat correspondence is liable to break down. If the soldiers guard the whole city, who works the land set aside to support them? And how much authority will the unarmed citizens really enjoy?"
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Politics II.7–8, 1266a–1269a."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 39, pp. 389–391."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,11 +1,17 @@
 {
   "id": "lysis",
-  "name": "Lysis",
+  "name": "Archippus, Lysis and Opsimus",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἄρχιππος, Λῦσις, Ὄψιμος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Lysis",
+    "Archippus",
+    "Opsimus",
+    "Lysis of Tarentum",
+    "DK 46"
+  ],
+  "dates": "5th–4th centuries BCE, dates uncertain",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +21,54 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Pythagoreanism",
+    "Transmission",
+    "Theology"
+  ],
+  "question": "How does a school survive the loss of its meeting place?",
+  "summary": "Archippus and Lysis appear in narratives of violence against the Pythagoreans. A separate theological report pairs Lysis with Opsimus.",
+  "body": [
+    "One might have expected the history of a philosophical school to depend upon the survival of its books. In this account it depends on two people getting out of a building."
+  ],
+  "sections": [
+    {
+      "id": "two-survivors",
+      "title": "Two survivors",
+      "body": [
+        "Iamblichus sends Archippus back to Tarentum and Lysis eventually to Thebes. There Lysis becomes the teacher of Epaminondas. The chronology and circumstances of the various attacks are disputed. The story gives an ancient explanation for how an Italian tradition could acquire a home in a Theban household."
+      ]
+    },
+    {
+      "id": "the-difference-between-ten-and-nine",
+      "title": "The difference between ten and nine",
+      "body": [
+        "Athenagoras attributes to Opsimus a remarkable account of divinity as the excess of the greatest number over its nearest neighbour. Taking ten as complete, the difference is one. The entire argument depends upon why one should regard ten as a completion. To an ordinary counter the next thing after ten is eleven."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Iamblichus, On the Pythagorean Life 250 and 267.",
+        "Athenagoras, Plea for the Christians 5 (DK 46.4)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 46, pp. 420–421."
+      ]
+    }
+  ],
+  "status": "draft"
 }

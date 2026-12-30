@@ -1,0 +1,72 @@
+{
+  "id": "damon-of-athens",
+  "name": "Damon of Athens",
+  "fullName": "",
+  "originalName": "Δάμων",
+  "epithet": "",
+  "aliases": [
+    "Damon of Oa",
+    "Damon the musician",
+    "DK 37"
+  ],
+  "dates": "5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 37,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Music",
+    "Education",
+    "Politics"
+  ],
+  "question": "Should a legislator be worried about a change of rhythm?",
+  "summary": "Damon was an Athenian authority on music associated with Pericles. Plato invokes him when the education of the guardians begins to look like a problem in musical theory.",
+  "body": [
+    "A young man has learned every word of a song about courage. Has he also learned to enjoy the sound of somebody behaving courageously?"
+  ],
+  "sections": [
+    {
+      "id": "the-education-of-pleasure",
+      "title": "The education of pleasure",
+      "body": [
+        "In the Republic Socrates is quite prepared to discuss which characters the guardians should imitate. When it comes to identifying the rhythms appropriate to them he proposes consulting Damon. A rhythm could train a child to take pleasure in a certain bearing long before the child can give an account of courage."
+      ]
+    },
+    {
+      "id": "a-political-ear",
+      "title": "A political ear",
+      "body": [
+        "Later we hear that changes in music endanger the most important political laws. How much of the argument belongs to Damon is difficult to decide. One can accept the modest claim about habits and still wonder how anybody could predict the constitutional consequences of a new tune."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Republic III, 400a–c, and IV, 424b–c. Compare Laches 180d.",
+        "Plutarch, Pericles 4, on Damon as adviser."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 37, pp. 381–384."
+      ]
+    }
+  ],
+  "status": "draft"
+}

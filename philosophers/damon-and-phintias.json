@@ -1,0 +1,74 @@
+{
+  "id": "damon-and-phintias",
+  "name": "Damon and Phintias",
+  "fullName": "",
+  "originalName": "Δάμων καὶ Φιντίας",
+  "epithet": "",
+  "aliases": [
+    "Damon and Pythias",
+    "Phintias",
+    "Pythias",
+    "DK 55"
+  ],
+  "dates": "4th century BCE, traditional setting",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 55,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Friendship",
+    "Trust",
+    "Tyranny"
+  ],
+  "question": "Can a tyrant make himself the third member of a friendship?",
+  "summary": "The Pythagoreans Damon and Phintias became the subjects of a celebrated story about trust at the court of Dionysius of Syracuse.",
+  "body": [
+    "A condemned man asks for leave to settle his affairs. His friend volunteers to remain behind and be put to death if he fails to return."
+  ],
+  "sections": [
+    {
+      "id": "waiting-with-damon",
+      "title": "Waiting with Damon",
+      "body": [
+        "In Diodorus’ telling the spectators gradually lose confidence as the appointed hour approaches. Phintias returns at the last possible moment. The crowd had known the penalty as well as Damon did. What they lacked was his knowledge of his friend."
+      ]
+    },
+    {
+      "id": "a-third-friend",
+      "title": "A third friend",
+      "body": [
+        "Dionysius asks to be admitted to their friendship. He has just witnessed a form of security that he cannot obtain by threatening anybody. How could the other two ever know whether they were free to refuse him?",
+        "Iamblichus transmits another version in which the trial itself is contrived. The difference matters. A tyrant curious about friendship may be quite as dangerous as one who simply wishes to execute a man."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diodorus Siculus, Library X.4.3–6.",
+        "Iamblichus, On the Pythagorean Life 233–236, reporting Aristoxenus."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 55, pp. 444."
+      ]
+    }
+  ],
+  "status": "draft"
+}

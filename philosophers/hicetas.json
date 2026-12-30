@@ -1,11 +1,15 @@
 {
   "id": "hicetas",
-  "name": "Hicetas",
+  "name": "Hicetas of Syracuse",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἱκέτας",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Hiketas",
+    "Hicetas",
+    "DK 50"
+  ],
+  "dates": "Probably 4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,54 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Rotation",
+    "Earth",
+    "Astronomy"
+  ],
+  "question": "If the whole sky appears to turn, how do we know which way we are facing?",
+  "summary": "Hicetas is credited with explaining the daily motion of the heavens by the rotation of the earth on its axis.",
+  "body": [
+    "Stand in a room and turn slowly to the left. Every object in the room will move across your field of vision to the right. The furniture has performed this manoeuvre without assistance."
+  ],
+  "sections": [
+    {
+      "id": "changing-the-observer",
+      "title": "Changing the observer",
+      "body": [
+        "Cicero, citing Theophrastus, reports that Hicetas let the earth turn very rapidly while leaving the heavens at rest. The appearances would be the same as those produced by turning the heavens around a stationary earth."
+      ]
+    },
+    {
+      "id": "which-appearances",
+      "title": "Which appearances?",
+      "body": [
+        "A daily circuit of the stars is one thing. The different motions of the sun, moon and planets against those stars are another. The short report does not furnish a complete astronomy. Its great interest is that it asks how much motion we have attributed to the objects of sight on the strength of an assumption about ourselves."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Cicero, Academica II.123, citing Theophrastus.",
+        "Compare Aëtius III.9, on a second earth (DK 50.2)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 50, pp. 441–442."
+      ]
+    }
+  ],
+  "status": "draft"
 }

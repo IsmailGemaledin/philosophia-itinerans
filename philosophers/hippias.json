@@ -1,11 +1,13 @@
 {
   "id": "hippias",
-  "name": "Hippias",
+  "name": "Hippias of Elis",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἱππίας ὁ Ἠλεῖος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "DK 86"
+  ],
+  "dates": "Late 5th–early 4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +17,64 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Nature",
+    "Convention",
+    "Polymathy",
+    "Memory"
+  ],
+  "question": "Can two foreigners be fellow citizens by nature?",
+  "summary": "Hippias was a traveller, diplomat and teacher of extraordinary range. His appearances in Plato and Xenophon raise questions about the reach of law beyond the city that enacted it.",
+  "body": [
+    "When a room full of clever men from different cities cannot agree on how to conduct a conversation, Hippias finds a constitution under which they are already relatives."
+  ],
+  "sections": [
+    {
+      "id": "the-republic-of-the-learned",
+      "title": "The republic of the learned",
+      "body": [
+        "In Plato’s Protagoras he appeals to a kinship grounded in nature. Convention can exercise a tyrannical force against it. Before turning this speech into a declaration of universal citizenship, notice whom he addresses. The likeness binding this particular company may have something to do with its members’ high opinion of one another’s wisdom."
+      ]
+    },
+    {
+      "id": "who-enacted-the-unwritten-laws",
+      "title": "Who enacted the unwritten laws?",
+      "body": [
+        "Xenophon has Hippias point out how frequently a city reverses its own legislation. Socrates asks about rules acknowledged across peoples who have never assembled together and do not speak the same language. Hippias is willing to consider divine authorship. How much agreement does the argument require? Must a law be obeyed everywhere or only recognised?"
+      ]
+    },
+    {
+      "id": "the-art-of-assembling-a-book",
+      "title": "The art of assembling a book",
+      "body": [
+        "Clement preserves a passage in which Hippias announces a new composition made by gathering related material from Greek and foreign writers, in verse and prose. Selection and arrangement themselves make a claim about what belongs together. Any editor of a history of philosophy has good reason to take him seriously."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Protagoras 337c–e and Hippias Minor 368b–e.",
+        "Xenophon, Memorabilia IV.4.14–25. Clement of Alexandria, Stromata VI.15.2 (DK 86 B6)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 86.",
+        "Robin Waterfield, The First Philosophers, “Hippias of Elis”.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 14.4."
+      ]
+    }
+  ],
+  "status": "draft"
 }

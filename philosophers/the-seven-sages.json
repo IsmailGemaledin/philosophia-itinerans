@@ -1,0 +1,80 @@
+{
+  "id": "the-seven-sages",
+  "name": "The Seven Sages",
+  "fullName": "",
+  "originalName": "Οἱ ἑπτὰ σοφοί",
+  "epithet": "",
+  "aliases": [
+    "Seven Wise Men",
+    "Solon",
+    "Chilon",
+    "Bias",
+    "Pittacus",
+    "Cleobulus",
+    "Myson",
+    "Periander",
+    "Thales",
+    "DK 10"
+  ],
+  "dates": "Traditionally 7th–6th centuries BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 10,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Wisdom",
+    "Self-knowledge",
+    "Politics"
+  ],
+  "question": "Why is it so difficult to agree on the names of precisely seven wise men?",
+  "summary": "Lists of the Seven Sages bring together lawmakers, rulers and advisers whose wisdom could often be carried away in a single sentence.",
+  "body": [
+    "I suspect most of us could finish the injunction to know oneself considerably sooner than we could fulfil it."
+  ],
+  "sections": [
+    {
+      "id": "seven-places-and-rather-more-candidates",
+      "title": "Seven places and rather more candidates",
+      "body": [
+        "Plato’s Protagoras names Thales, Pittacus, Bias, Solon, Cleobulus, Myson and Chilon. Other lists admit Periander. Diogenes Laertius records a much longer field of candidates. Even what qualified a man for admission was disputed. Dicaearchus preferred to think of them as intelligent legislators."
+      ]
+    },
+    {
+      "id": "the-trouble-with-a-maxim",
+      "title": "The trouble with a maxim",
+      "body": [
+        "Take the Delphic counsel to avoid excess. Does it tell a physician how much medicine to administer? One needs the physician precisely because the right amount is difficult to discover. The maxim directs attention to a problem of judgement which it leaves us to solve.",
+        "In Plato, Socrates has a further use for the brevity of the sages. He is about to spend quite some time interpreting a short poem of Simonides. The brevity of a saying is seldom a reliable guide to the length of its commentary."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Protagoras 342e–343b.",
+        "Diogenes Laertius, Lives I.40–42. Compare Herodotus I.29–33 on Solon and Croesus."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 10, pp. 61–66."
+      ]
+    }
+  ],
+  "status": "draft"
+}

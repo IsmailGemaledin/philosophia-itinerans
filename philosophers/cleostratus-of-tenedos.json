@@ -1,0 +1,72 @@
+{
+  "id": "cleostratus-of-tenedos",
+  "name": "Cleostratus of Tenedos",
+  "fullName": "",
+  "originalName": "Κλεόστρατος",
+  "epithet": "",
+  "aliases": [
+    "Kleostratos",
+    "DK 6"
+  ],
+  "dates": "Late 6th or early 5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 6,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Astronomy",
+    "Observation",
+    "Calendar"
+  ],
+  "question": "Where ought one to stand to observe the turning of the sun?",
+  "summary": "Cleostratus appears among Greek observers of the solstices. Verse attributed to him coordinates the appearances of different stars at dawn.",
+  "body": [
+    "Try marking the point at which the sun rises against the outline of a hill. Repeat the exercise from the other side of town. The hill will seem to have moved."
+  ],
+  "sections": [
+    {
+      "id": "the-observer-has-an-address",
+      "title": "The observer has an address",
+      "body": [
+        "The treatise On Weather Signs associates Cleostratus with observations from Mount Ida. It names other observers and other heights. A fixed place and a recognisable horizon allow one year’s observations to correct another’s."
+      ]
+    },
+    {
+      "id": "eight-years",
+      "title": "Eight years",
+      "body": [
+        "Censorinus mentions Cleostratus in a dispute over the authorship of an eight-year calendrical cycle. Eight solar years come close to ninety-nine lunar months. An ordinary run of eight years of twelve months gives us only ninety-six. We must find room for three more.",
+        "A rule for inserting months and the observations by which we eventually find fault with the rule belong together in the history of astronomy."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "On Weather Signs 4 (DK 6 A1). Scholium on Rhesus 528 (B1).",
+        "Censorinus, On the Birthday 18.5 (B4)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 6, pp. 41–42."
+      ]
+    }
+  ],
+  "status": "draft"
+}

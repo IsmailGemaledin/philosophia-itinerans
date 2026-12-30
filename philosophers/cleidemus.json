@@ -2,10 +2,14 @@
   "id": "cleidemus",
   "name": "Cleidemus",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Κλείδημος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Kleidemos",
+    "Clidemus",
+    "DK 62"
+  ],
+  "dates": "Probably 5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,55 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Perception",
+    "Hearing",
+    "Meteorology",
+    "Botany"
+  ],
+  "question": "Does the ear understand what it hears?",
+  "summary": "Cleidemus investigated lightning, the senses and the growth of plants. A short report on hearing raises the question of where sensation ends and judgement begins.",
+  "body": [
+    "A visitor in a foreign city hears every syllable of an announcement and has no idea whether to board the ship or get off it."
+  ],
+  "sections": [
+    {
+      "id": "the-ear-as-a-messenger",
+      "title": "The ear as a messenger",
+      "body": [
+        "Theophrastus credits Cleidemus with a distinctive account of hearing. Air impinges on the ears, which transmit what reaches them to intelligence. He singles out hearing in this respect. Our traveller may make us sympathetic to the distinction, though we might well ask why the eye looking at an unfamiliar alphabet should be any different."
+      ]
+    },
+    {
+      "id": "a-flash-in-the-night",
+      "title": "A flash in the night",
+      "body": [
+        "Aristotle reports an explanation of lightning by comparison with the brightness of water struck by a rod in the dark. The question is whether the observer sees a fire or an appearance of brightness produced by a blow. An ordinary experience at sea supplies a model for a most extraordinary sight in the sky."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Theophrastus, On the Senses 38 and On the Causes of Plants I.10.3.",
+        "Aristotle, Meteorology II.9, 370a."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 62."
+      ]
+    }
+  ],
+  "status": "draft"
 }

@@ -1,0 +1,74 @@
+{
+  "id": "hippocrates-of-chios-and-aeschylus",
+  "name": "Hippocrates of Chios and Aeschylus",
+  "fullName": "",
+  "originalName": "Ἱπποκράτης ὁ Χῖος καὶ Αἰσχύλος",
+  "epithet": "",
+  "aliases": [
+    "Hippocrates of Chios",
+    "Aeschylus of Chios",
+    "Aischylos",
+    "DK 42"
+  ],
+  "dates": "5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 42,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Geometry",
+    "Lunes",
+    "Comets"
+  ],
+  "question": "Can a figure bounded entirely by curves have exactly the area of a triangle?",
+  "summary": "Hippocrates of Chios squared certain crescents and reduced the duplication of the cube to a problem of proportion. Aristotle associates his pupil Aeschylus with an explanation of comets.",
+  "body": [
+    "The Hippocrates we need here is a geometer from Chios. His namesake from Cos has quite enough to occupy him in the history of medicine."
+  ],
+  "sections": [
+    {
+      "id": "two-crescents",
+      "title": "Two crescents",
+      "body": [
+        "Draw a right triangle. On its hypotenuse draw a semicircle enclosing the triangle, then draw semicircles outwards on the two shorter sides. The areas of semicircles are proportional to the squares of their diameters. By Pythagoras the two smaller semicircles together equal the large one.",
+        "Subtract the two circular segments common to the figures. The two remaining crescents together have exactly the area of the triangle. This example illustrates the principle behind the ancient quadratures. It leaves the general problem of squaring the circle quite untouched."
+      ]
+    },
+    {
+      "id": "the-tail-of-a-comet",
+      "title": "The tail of a comet",
+      "body": [
+        "Aristotle links Hippocrates and Aeschylus with a theory in which the beard of a comet depends upon the position of the observer, the sun and moisture. A visible feature might accompany a celestial body without being a permanent part of it. Here at least we can still hear something of the pupil alongside the teacher."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Simplicius, Commentary on the Physics 60–68, reporting Eudemus on the lunes.",
+        "Aristotle, Meteorology I.6, 342b, on Hippocrates and Aeschylus."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 42, pp. 395–397."
+      ]
+    }
+  ],
+  "status": "draft"
+}

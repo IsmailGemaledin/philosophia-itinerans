@@ -2,10 +2,14 @@
   "id": "anonymus-iamblichi",
   "name": "Anonymus Iamblichi",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἀνώνυμος Ἰαμβλίχου",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Anonymous of Iamblichus",
+    "Anonymous writer in Iamblichus",
+    "DK 89"
+  ],
+  "dates": "Probably late 5th or early 4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,65 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Law",
+    "Trust",
+    "Cooperation",
+    "Tyranny"
+  ],
+  "question": "Would a man with an indestructible body have any reason to obey the law?",
+  "summary": "An anonymous writer preserved by Iamblichus defends law by asking how human beings acquire and keep power. The argument takes us from the education of a talented child to the circulation of money.",
+  "body": [
+    "For the sake of argument let us give the opponent of justice almost everything he could want. Let him be extraordinarily strong, immune to disease and quite beyond the reach of ordinary misfortune."
+  ],
+  "sections": [
+    {
+      "id": "the-strongest-imaginable-man",
+      "title": "The strongest imaginable man",
+      "body": [
+        "The author has already argued that human beings depend on one another and that living together requires rules. A critic might concede this for ordinary weaklings while claiming an exemption for the exceptional man.",
+        "The answer is political. An entire community able to trust its members and coordinate its action can bring more skill and power to bear than the solitary strongman. His surest route to lasting influence is to reinforce the order that makes combined action possible. Has the author made the exceptional man too weak for the experiment? That depends on how much cooperation even an invulnerable man needs."
+      ]
+    },
+    {
+      "id": "where-the-money-went",
+      "title": "Where the money went",
+      "body": [
+        "An especially fine passage considers a city whose inhabitants distrust one another. Each holds on to his money. A city with ample wealth can consequently suffer a shortage of available funds. Where trust prevails, even people with modest means can put resources at one another’s disposal.",
+        "The argument for law has now reached an everyday inconvenience. Under bad government I have to spend time protecting what I own when I might have been using it."
+      ]
+    },
+    {
+      "id": "the-accident-of-survival",
+      "title": "The accident of survival",
+      "body": [
+        "The conventional Latin name means the anonymous author found in Iamblichus. The much later philosopher incorporated this material into his Protrepticus. Identifying the voice inside that work and attaching a famous fifth-century name to it are very different enterprises."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Iamblichus, Protrepticus 20, especially the passages on strength and good government conventionally printed as DK 89.6–7.",
+        "Compare Antiphon, DK 87 B44a, and Plato, Gorgias 482c–484c."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 89.",
+        "Robin Waterfield, The First Philosophers, “Anonymous and Miscellaneous Texts, T2”."
+      ]
+    }
+  ],
+  "status": "draft"
 }

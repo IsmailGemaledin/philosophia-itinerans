@@ -1,0 +1,71 @@
+{
+  "id": "phocus-of-samos",
+  "name": "Phocus of Samos",
+  "fullName": "",
+  "originalName": "Φῶκος",
+  "epithet": "",
+  "aliases": [
+    "Phokos of Samos",
+    "Nautical Astronomy",
+    "DK 5"
+  ],
+  "dates": "Archaic period, date uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 5,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Navigation",
+    "Astronomy",
+    "Authorship"
+  ],
+  "question": "How much of a science can survive in the title of a lost poem?",
+  "summary": "Phocus is a rival claimant to the authorship of the Nautical Astronomy associated with Thales.",
+  "body": [
+    "If you have met Thales as the astronomer who taught mariners where to look, you have already come very close to meeting Phocus."
+  ],
+  "sections": [
+    {
+      "id": "a-competing-attribution",
+      "title": "A competing attribution",
+      "body": [
+        "Diogenes Laertius first reports the view that Thales wrote nothing. He then tells us that the Nautical Astronomy passing under his name belonged, according to some, to Phocus of Samos. DK’s remarkably brief fifth chapter sends the reader back to the evidence for Thales."
+      ]
+    },
+    {
+      "id": "what-can-we-recover",
+      "title": "What can we recover?",
+      "body": [
+        "A sailor can use a star to find his bearings without knowing its distance from the earth. The title suggests a setting in which such distinctions mattered. It gives us no warrant to award Phocus every discovery in navigation elsewhere credited to his more celebrated rival."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives I.23. Read DK 5 together with DK 11 A1 and B1."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 5, pp. 41."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,11 +1,14 @@
 {
   "id": "nausiphanes",
-  "name": "Nausiphanes",
+  "name": "Nausiphanes of Teos",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ναυσιφάνης ὁ Τήιος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Nausiphanes",
+    "DK 75"
+  ],
+  "dates": "Late 4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,62 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Rhetoric",
+    "Natural philosophy",
+    "Fearlessness"
+  ],
+  "question": "Would an excellent student of nature also make an excellent public speaker?",
+  "summary": "Nausiphanes is associated with Democritus, Pyrrho and the education of Epicurus. A dispute about rhetoric preserves an ambitious conception of what natural philosophy could accomplish.",
+  "body": [
+    "A physician understands an illness and has worked out what the patient should do. The patient is unconvinced. Which part of the physician’s education has failed?"
+  ],
+  "sections": [
+    {
+      "id": "a-science-of-persuasion",
+      "title": "A science of persuasion",
+      "body": [
+        "In the reports preserved by Philodemus, knowledge of nature promises an understanding of the people one hopes to persuade. An orator needs to judge what an audience will accept and how to lead it from familiar matters to unfamiliar conclusions. Human beings are themselves part of nature.",
+        "The objection almost presents itself. One may understand how an audience responds to fear and still be incapable of frightening anybody. Is practice before an audience a source of knowledge in its own right?"
+      ]
+    },
+    {
+      "id": "a-student-with-a-short-memory",
+      "title": "A student with a short memory",
+      "body": [
+        "Ancient accounts make Epicurus a hearer of Nausiphanes and preserve some very ungracious remarks about the teacher. Epicurus’ insistence on intellectual independence helped to keep the controversy alive. The question of his debt to Democritus is distinct from the question of who introduced him to the books."
+      ]
+    },
+    {
+      "id": "what-to-admire-in-pyrrho",
+      "title": "What to admire in Pyrrho",
+      "body": [
+        "A report in Diogenes distinguishes admiration for Pyrrho’s way of life from agreement with his arguments. It is an unusually candid recommendation for a student to receive from a philosopher."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Philodemus, On Rhetoric, reports collected under DK 75 B1–2.",
+        "Diogenes Laertius IX.64, IX.69 and X.13–14. Cicero, On the Nature of the Gods I.73."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 75."
+      ]
+    }
+  ],
+  "status": "draft"
 }

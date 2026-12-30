@@ -1,0 +1,71 @@
+{
+  "id": "xuthus",
+  "name": "Xuthus",
+  "fullName": "",
+  "originalName": "Ξοῦθος",
+  "epithet": "",
+  "aliases": [
+    "Xouthos",
+    "DK 33"
+  ],
+  "dates": "Before Aristotle, precise date unknown",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 33,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Void",
+    "Motion",
+    "Compression"
+  ],
+  "question": "When I squeeze something, where does the missing volume go?",
+  "summary": "Xuthus appears in Aristotle’s discussion of an argument for empty space. What begins with compression ends up threatening to set the universe in motion.",
+  "body": [
+    "Push a cork into a bottle filled to the brim. Some water must come out. Now imagine a bottle which contains absolutely everything."
+  ],
+  "sections": [
+    {
+      "id": "making-room",
+      "title": "Making room",
+      "body": [
+        "If there is no empty space in a body, it is difficult to see how its parts can draw closer together. One portion might always push another out of the way. But where does the series of displacements end?"
+      ]
+    },
+    {
+      "id": "a-world-in-a-wave",
+      "title": "A world in a wave",
+      "body": [
+        "Aristotle associates Xuthus with the extraordinary alternative that the whole would surge like a wave. Simplicius elaborates the image. Aristotle himself will question whether a change of density requires a stock of empty intervals. The image survives more clearly than the precise extent of Xuthus’ argument."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Physics IV.9, 216b22 ff.",
+        "Simplicius, Commentary on the Physics 683.24 ff."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 33, pp. 376."
+      ]
+    }
+  ],
+  "status": "draft"
+}

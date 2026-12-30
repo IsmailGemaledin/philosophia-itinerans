@@ -1,0 +1,81 @@
+{
+  "id": "the-sophist",
+  "name": "The Sophist",
+  "fullName": "",
+  "originalName": "σοφιστής",
+  "epithet": "",
+  "aliases": [
+    "Sophists",
+    "Sophistic",
+    "Sophistēs",
+    "Name and concept",
+    "DK 79"
+  ],
+  "dates": "5th–4th centuries BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 79,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Education",
+    "Expertise",
+    "Language"
+  ],
+  "question": "When did calling somebody wise become an insult?",
+  "summary": "DK introduces the sophists with a chapter on the name itself. The range of people to whom Greek authors applied it is considerably wider than a list of Plato’s opponents.",
+  "body": [
+    "If you had paid a sculptor to teach you, you could tell a friend what you hoped to become. What exactly are you paying for when you hand your money to Protagoras?"
+  ],
+  "sections": [
+    {
+      "id": "an-awkward-introduction",
+      "title": "An awkward introduction",
+      "body": [
+        "In Plato’s Protagoras, Hippocrates wakes Socrates before dawn in his eagerness to meet the visitor. A little questioning reveals that he is embarrassed at the thought of becoming a sophist himself. He wants an education suitable for a free citizen. The object of the purchase is still obscure."
+      ]
+    },
+    {
+      "id": "an-older-word",
+      "title": "An older word",
+      "body": [
+        "Herodotus can include Solon among the Greek wise men who visited Croesus using the very word later translated as sophists. In Plato, Protagoras claims an ancestry embracing poets, religious teachers and athletic trainers. He presents himself as unusually frank about his profession."
+      ]
+    },
+    {
+      "id": "a-question-for-the-reader",
+      "title": "A question for the reader",
+      "body": [
+        "A fee is evidence of a particular arrangement between teacher and pupil. It tells us remarkably little about what the teacher believes concerning truth, justice or the gods. Compare the cases for and against law in Antiphon and the anonymous writer preserved by Iamblichus before attempting to formulate the philosophy of the sophists."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Herodotus, Histories I.29.",
+        "Plato, Protagoras 310a–314c and 316c–319a. Compare Sophist 221c–231e."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 79."
+      ]
+    }
+  ],
+  "status": "draft"
+}

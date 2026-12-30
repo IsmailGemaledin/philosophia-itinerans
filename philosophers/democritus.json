@@ -1,11 +1,14 @@
 {
   "id": "democritus",
-  "name": "Democritus",
+  "name": "Democritus of Abdera",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Δημόκριτος ὁ Ἀβδηρίτης",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Demokritos",
+    "DK 68"
+  ],
+  "dates": "c. 460–370 BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,85 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Atomism",
+    "Void",
+    "Perception",
+    "Knowledge",
+    "Ethics"
+  ],
+  "question": "If colour exists only by convention, how did a pair of eyes help us discover what really exists?",
+  "summary": "Democritus and Leucippus explained change through the motion of indivisible bodies in empty space. Democritus also left us one of the sharpest ancient objections to the use a philosopher makes of his senses.",
+  "body": [
+    "There is an argument between the intellect and the senses in which I have always thought the senses get the better line. The intellect has just reduced the world to atoms and void. The senses would like to remind it where it got its evidence."
+  ],
+  "sections": [
+    {
+      "id": "what-the-atomists-grant-to-parmenides",
+      "title": "What the atomists grant to Parmenides",
+      "body": [
+        "Take an ordinary piece of bread. It comes into being, changes colour, breaks apart and disappears into a number of people. If absolutely nothing could come into being from what is not, what exactly came into being in the bakery?",
+        "The atomists put the burden of permanence on the constituents. Solid bodies too small for ordinary inspection move, meet and separate. The loaf begins when there is a certain arrangement of them. None of the constituents has to start existing when the baker takes it out of the oven.",
+        "There is a price. The bodies need room to move. The atomists grant reality to the empty as well as to the full, making the existence of what they provocatively call non-being a condition of the existence of the familiar world."
+      ]
+    },
+    {
+      "id": "the-alphabet-of-aristotle",
+      "title": "The alphabet of Aristotle",
+      "body": [
+        "Aristotle illustrates differences of shape, order and position with letters. Change the shape and one has a different letter. Reverse two letters and one has a different sequence. Turn a character on its side and its appearance can change again. A small repertoire of differences permits a remarkable variety of combinations.",
+        "A written argument has properties that no letter has in isolation. We ought therefore to ask which properties a compound can have in its own right and which depend on its relation to a perceiver."
+      ]
+    },
+    {
+      "id": "honey-and-the-senses",
+      "title": "Honey and the senses",
+      "body": [
+        "Honey tastes sweet to me and may taste bitter to somebody who is ill. One could put both tastes into the honey and ask why each of us detects only one. Democritus has another option. The constitution of the honey and that of the taster jointly produce an experience. A search for a sweet atom has begun with the wrong question.",
+        "In B9 and B11 the claims of the senses are severely limited. In B125 they answer back. If reasoning about hidden bodies depends upon what we see and taste, a general discrediting of perception undermines the argument for the hidden bodies as well. The distinction between correcting a witness and disqualifying him altogether is crucial here."
+      ]
+    },
+    {
+      "id": "how-to-live-with-a-moving-soul",
+      "title": "How to live with a moving soul",
+      "body": [
+        "The ethical fragments often speak of euthymia, a settled cheerfulness. B191 recommends moderation in enjoyment. A life spent alternating between great deficiencies and excesses exposes the soul to violent movements. Think of the man who can enjoy an ordinary dinner until he learns what his neighbour is eating.",
+        "The vocabulary invites us to relate ethics to a physics of motion. There is still a philosophical distance between a description of a stable arrangement and a reason for wanting to live in it."
+      ]
+    },
+    {
+      "id": "reading-what-survives",
+      "title": "Reading what survives",
+      "body": [
+        "Diogenes Laertius preserves a formidable catalogue of works on ethics, nature, mathematics, music and the arts. Much of the physics reaches us through critics. Many ethical sayings have travelled through anthologies, sometimes under the name Democrates. The two bodies of evidence make very different demands upon a reader."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Metaphysics I.4, 985b4–20, and On Generation and Corruption I.8, 325a.",
+        "Sextus Empiricus, Against the Mathematicians VII.135–139 (DK 68 B9–11). Galen, On Medical Experience 15.8 (B125).",
+        "Stobaeus, Selections III.1.120 (B191). Diogenes Laertius, Lives IX.34–49."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 68.",
+        "Robin Waterfield, The First Philosophers, “The Atomists”.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 10."
+      ]
+    }
+  ],
+  "status": "draft"
 }

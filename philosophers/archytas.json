@@ -2,10 +2,13 @@
   "id": "archytas",
   "name": "Archytas of Tarentum",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἀρχύτας",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Archytas of Taras",
+    "DK 47"
+  ],
+  "dates": "c. 435–350 BCE, approximate",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,72 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Harmonics",
+    "Proportion",
+    "Geometry",
+    "Justice"
+  ],
+  "question": "What could tuning an instrument possibly teach us about justice?",
+  "summary": "Archytas was a mathematician, a Pythagorean and a statesman in Tarentum. His fragments carry an inquiry into proportion from the study of music to the settlement of disputes.",
+  "body": [
+    "Two citizens agree that a third should receive an amount midway between their shares. One has six and the other twelve. The dispute begins when somebody confidently answers nine."
+  ],
+  "sections": [
+    {
+      "id": "three-ways-of-being-in-the-middle",
+      "title": "Three ways of being in the middle",
+      "body": [
+        "Nine exceeds six by as much as twelve exceeds nine. Eight has a different claim. It exceeds six by a third of six and falls short of twelve by a third of twelve. A third candidate would stand to six exactly as twelve stands to it. Its square is seventy-two.",
+        "These are the arithmetic, harmonic and geometric means discussed in B2. With six, eight, nine and twelve one can see a further advantage of the first two. Both divide the octave into a fourth and a fifth, in reverse order."
+      ]
+    },
+    {
+      "id": "what-calculation-settles",
+      "title": "What calculation settles",
+      "body": [
+        "In B3 Archytas credits calculation with restraining greed and making agreement possible between rich and poor. If both parties can check the reckoning, one obvious opportunity for exploitation disappears.",
+        "Our example suggests a question for the statesman. Who chooses the appropriate mean? One can calculate an exchange impeccably once its terms are fixed and still have a perfectly reasonable quarrel about the terms."
+      ]
+    },
+    {
+      "id": "how-to-double-a-cube",
+      "title": "How to double a cube",
+      "body": [
+        "Doubling an edge multiplies the volume by eight. Hippocrates had reduced the problem of obtaining twice the volume to finding two mean proportionals. Archytas’ celebrated solution uses intersecting surfaces in space. The ingenuity of the construction makes it a pity that so many introductions to Pythagorean mathematics end with a right triangle."
+      ]
+    },
+    {
+      "id": "hearing-movement",
+      "title": "Hearing movement",
+      "body": [
+        "The opening of B1 draws together arithmetic, geometry, astronomy and music. Archytas asks what sort of movement produces sound and why pitches differ. His examples include pipes of different lengths. His account of speed and pitch poses difficulties, but the musical ratios now have a physical question to answer."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "DK 47 B1–3, especially Porphyry, Commentary on Ptolemy’s Harmonics, on the means.",
+        "Eutocius, Commentary on Archimedes’ On the Sphere and Cylinder II (DK 47 A14). Diogenes Laertius VIII.79–83."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 47, pp. 421–439.",
+        "Carl A. Huffman, Archytas of Tarentum, Cambridge University Press, 2005."
+      ]
+    }
+  ],
+  "status": "draft"
 }

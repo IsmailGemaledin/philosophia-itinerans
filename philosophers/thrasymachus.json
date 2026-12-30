@@ -1,11 +1,14 @@
 {
   "id": "thrasymachus",
-  "name": "Thrasymachus",
+  "name": "Thrasymachus of Chalcedon",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Θρασύμαχος ὁ Χαλκηδόνιος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Thrasymachos",
+    "DK 85"
+  ],
+  "dates": "Late 5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,65 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Justice",
+    "Power",
+    "Rhetoric",
+    "Plato"
+  ],
+  "question": "When a ruler tells me to act justly, whose interests am I serving?",
+  "summary": "Thrasymachus was an influential teacher of rhetoric and the formidable antagonist of Socrates in the first book of the Republic. His surviving political prose deserves a hearing of its own.",
+  "body": [
+    "Socrates has spent a pleasant part of the evening taking other people’s accounts of justice to pieces. Thrasymachus would like him to risk one of his own."
+  ],
+  "sections": [
+    {
+      "id": "who-makes-the-laws",
+      "title": "Who makes the laws?",
+      "body": [
+        "The governments of different cities prescribe different things. A democracy legislates to preserve democracy and a tyrant to preserve his rule. The citizen who obeys the law is called just. Thrasymachus sees a constant behind the variation. Obedience serves the interests of the party in power.",
+        "Socrates asks what happens when the rulers make a mistake. In obeying them I shall then do what is just and damage the interests of the stronger. Thrasymachus responds by tightening the sense of the term ruler. Consider the ruler precisely insofar as he exercises his expertise."
+      ]
+    },
+    {
+      "id": "a-shepherds-income",
+      "title": "A shepherd’s income",
+      "body": [
+        "This gives Socrates an opportunity. Medicine as such benefits the patient. Why should ruling be different? Thrasymachus invites him to look at a shepherd fattening his flock. The sheep certainly benefit from his skill. One might still hesitate to make their welfare the final purpose of the enterprise.",
+        "The exchange leaves us with two questions. What counts as an excellent exercise of a skill? For whose sake does somebody undertake to exercise it?"
+      ]
+    },
+    {
+      "id": "another-voice",
+      "title": "Another voice",
+      "body": [
+        "In a speech preserved by Dionysius of Halicarnassus, a young speaker complains that those who govern have left others to bear the cost of their mistakes. A further report calls justice a great human good neglected by the gods. A speechwriter could write for clients, and Plato could write for a character. We should attend to the differences before trying to reconcile them."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Republic I, 336b–354c.",
+        "Dionysius of Halicarnassus, On Demosthenes 3 (DK 85 B1). Hermias, Commentary on the Phaedrus (B8)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 85.",
+        "Robin Waterfield, The First Philosophers, “Thrasymachus of Chalcedon”."
+      ]
+    }
+  ],
+  "status": "draft"
 }

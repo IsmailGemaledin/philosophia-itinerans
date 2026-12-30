@@ -1,0 +1,70 @@
+{
+  "id": "thrasyalces-of-thasos",
+  "name": "Thrasyalces of Thasos",
+  "fullName": "",
+  "originalName": "Θρασυάλκης",
+  "epithet": "",
+  "aliases": [
+    "Thrasyalkes",
+    "DK 35"
+  ],
+  "dates": "Probably 5th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 35,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Nile",
+    "Winds",
+    "Meteorology"
+  ],
+  "question": "How can rain explain a flood in a place where one sees no rain?",
+  "summary": "Strabo preserves the name of Thrasyalces in two discussions about the natural world, one on the flooding of the Nile and one on the winds.",
+  "body": [
+    "A traveller in Egypt might reasonably object that the river rises just when the weather seems least disposed to produce a flood."
+  ],
+  "sections": [
+    {
+      "id": "looking-upstream",
+      "title": "Looking upstream",
+      "body": [
+        "The crucial move is to ask what the weather has been like elsewhere. Strabo reports a chain of authorities connecting the rain explanation with Callisthenes, Aristotle and Thrasyalces. The inquiry follows the river beyond the territory familiar to the observer."
+      ]
+    },
+    {
+      "id": "how-far-back-does-an-explanation-go",
+      "title": "How far back does an explanation go?",
+      "body": [
+        "The chain is extended even to Homer by way of an epithet for a river fed from the sky. But recognising a river’s dependence on rain and explaining the season of its inundation are achievements of quite different orders."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Strabo, Geography XVII (C 790), on the Nile, and I (C 29), on winds. See DK 35.1–2."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 35, pp. 377."
+      ]
+    }
+  ],
+  "status": "draft"
+}

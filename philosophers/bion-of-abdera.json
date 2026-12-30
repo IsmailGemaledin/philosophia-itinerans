@@ -1,0 +1,70 @@
+{
+  "id": "bion-of-abdera",
+  "name": "Bion of Abdera",
+  "fullName": "",
+  "originalName": "Βίων ὁ Ἀβδηρίτης",
+  "epithet": "",
+  "aliases": [
+    "Bion the mathematician",
+    "DK 77"
+  ],
+  "dates": "Probably 4th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 77,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Astronomy",
+    "Geography",
+    "Daylight"
+  ],
+  "question": "Can a day last six months?",
+  "summary": "Bion was remembered as a mathematician connected with Democritus. An ancient report credits him with recognising places where day and night each last half a year.",
+  "body": [
+    "If we define a day by the interval between sunrise and sunset, how many days does a person standing at the North Pole experience in a year?"
+  ],
+  "sections": [
+    {
+      "id": "a-change-of-latitude",
+      "title": "A change of latitude",
+      "body": [
+        "Travel north in summer and the sun spends longer above the horizon. At the pole the ordinary daily rising and setting give way, in an idealised account, to a long period of daylight and another of darkness. This modern illustration explains the sense of the report. Bion’s own demonstration has disappeared."
+      ]
+    },
+    {
+      "id": "a-name-in-a-list",
+      "title": "A name in a list",
+      "body": [
+        "Diogenes Laertius gives us the information while distinguishing several men named Bion. The memorable claim belongs to the Abderite mathematician. Readers looking for the sharp sayings of Bion of Borysthenes have found a different philosopher."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives IV.58, on the namesakes of Bion."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 77."
+      ]
+    }
+  ],
+  "status": "draft"
+}

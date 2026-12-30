@@ -1,0 +1,74 @@
+{
+  "id": "parmeniscus-of-metapontum",
+  "name": "Parmeniscus of Metapontum",
+  "fullName": "",
+  "originalName": "Παρμενίσκος",
+  "epithet": "",
+  "aliases": [
+    "Parmiscus",
+    "Parmeniskos",
+    "Parmiskos",
+    "DK 20"
+  ],
+  "dates": "Archaic or early Classical period, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 20,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Laughter",
+    "Oracles",
+    "Interpretation"
+  ],
+  "question": "Can an oracle restore a man’s sense of humour?",
+  "summary": "Parmeniscus appears in lists of Pythagoreans and in an account of a visit to an oracle which deprived him of the ability to laugh.",
+  "body": [
+    "The remedy, naturally enough, was to consult another oracle."
+  ],
+  "sections": [
+    {
+      "id": "whose-mother",
+      "title": "Whose mother?",
+      "body": [
+        "According to Semus of Delos, quoted by Athenaeus, Parmeniscus returned from the cave of Trophonius unable to laugh. The Pythia directed his hopes towards a mother. His return home brought no improvement.",
+        "At Delos he expected an imposing image of Leto, the mother of Apollo. The sight of an unexpectedly plain wooden figure made him laugh. Only then did he recognise whose mother the oracle had in mind."
+      ]
+    },
+    {
+      "id": "understanding-after-the-event",
+      "title": "Understanding after the event",
+      "body": [
+        "We can now explain why the answer fits. Could Parmeniscus have used it to find the cure beforehand? The anecdote neatly separates the power of an interpretation to make sense of an event from its usefulness in predicting one."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Athenaeus, Deipnosophists XIV.614a–b, quoting Semus.",
+        "Iamblichus, On the Pythagorean Life 267. Compare Diogenes Laertius IX.20."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 20, pp. 112–113."
+      ]
+    }
+  ],
+  "status": "draft"
+}

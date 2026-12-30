@@ -1,0 +1,71 @@
+{
+  "id": "menestor-of-sybaris",
+  "name": "Menestor of Sybaris",
+  "fullName": "",
+  "originalName": "Μενέστωρ",
+  "epithet": "",
+  "aliases": [
+    "Menestor",
+    "DK 32"
+  ],
+  "dates": "5th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 32,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Botany",
+    "Heat",
+    "Adaptation"
+  ],
+  "question": "Why should the hottest plants grow in the wettest places?",
+  "summary": "Menestor proposed explanations of plant growth, resistance to cold and the suitability of different woods for making fire. Theophrastus preserves several of his arguments.",
+  "body": [
+    "One might expect a plant growing in a marsh to be an especially cold and wet sort of thing. Menestor saw an opportunity to argue in precisely the opposite direction."
+  ],
+  "sections": [
+    {
+      "id": "a-plant-and-its-surroundings",
+      "title": "A plant and its surroundings",
+      "body": [
+        "If excessive heat destroys something already hot, a cooler environment might preserve it. Menestor can therefore appeal to the watery homes of reeds and rushes as evidence of their internal warmth. The environment compensates for the constitution of the plant."
+      ]
+    },
+    {
+      "id": "how-to-test-for-heat",
+      "title": "How to test for heat",
+      "body": [
+        "Consider ivy. Its persistence in the cold and the usefulness of its wood for producing fire by friction offered quite different indications of warmth. A critic can now ask whether ease of ignition, resistance to frost and the temperature of a living plant really measure the same property."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Theophrastus, Enquiry into Plants V.9.6 and On the Causes of Plants I.21.5–7.",
+        "Compare DK 32.2–7 on sap, soils and flavour."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 32, pp. 375–376."
+      ]
+    }
+  ],
+  "status": "draft"
+}

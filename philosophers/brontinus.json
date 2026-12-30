@@ -1,0 +1,73 @@
+{
+  "id": "brontinus",
+  "name": "Brontinus",
+  "fullName": "",
+  "originalName": "Βροντῖνος",
+  "epithet": "",
+  "aliases": [
+    "Brontinos",
+    "Brotinos",
+    "Brotinus",
+    "DK 17"
+  ],
+  "dates": "Late 6th or early 5th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 17,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Pythagoreanism",
+    "Knowledge",
+    "Poetry"
+  ],
+  "question": "What do we learn about a philosopher when we find his name in the opening of somebody else’s book?",
+  "summary": "Brontinus is one of three men whom Alcmaeon addresses at the beginning of his work. Other traditions attach him to the household of Pythagoras and to Orphic literature.",
+  "body": [
+    "A dedication is a curious sort of philosophical evidence. It leaves us on the right side of the door to a conversation without letting us hear the reply."
+  ],
+  "sections": [
+    {
+      "id": "alcmaeons-audience",
+      "title": "Alcmaeon’s audience",
+      "body": [
+        "Alcmaeon tells Brontinus, Leon and Bathyllus that the gods have a certainty about obscure matters which human beings must approach by inference. We have excellent reason to include Brontinus among the intended readers of this distinction. Whether he agreed with it is anybody’s guess."
+      ]
+    },
+    {
+      "id": "poetry-and-philosophy",
+      "title": "Poetry and philosophy",
+      "body": [
+        "Epigenes ascribed works called the Robe and the Physics to Brontinus. The same source gives other Orphic compositions to Cercops. The modern reader who looks for these men under Pythagoras has good reason to look under Orpheus as well."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives VIII.83 (DK 24 B1).",
+        "Clement of Alexandria, Stromata I.21.131. See DK 17.1–5 for competing traditions."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 17, pp. 106–107."
+      ]
+    }
+  ],
+  "status": "draft"
+}

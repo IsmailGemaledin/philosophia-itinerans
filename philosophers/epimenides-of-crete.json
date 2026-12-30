@@ -1,0 +1,72 @@
+{
+  "id": "epimenides-of-crete",
+  "name": "Epimenides of Crete",
+  "fullName": "",
+  "originalName": "Ἐπιμενίδης",
+  "epithet": "",
+  "aliases": [
+    "Epimenides of Cnossus",
+    "DK 3"
+  ],
+  "dates": "Traditionally placed around 600 BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 3,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Purification",
+    "Prophecy",
+    "Time"
+  ],
+  "question": "Can a man be a prophet of the past?",
+  "summary": "Epimenides appears in accounts of the purification of Athens, in stories about an exceptionally long sleep and in the history of Greek attempts to explain the birth of the gods.",
+  "body": [
+    "A crime has been committed. Several generations later a city is still suffering for it. To whom should the city turn for advice?"
+  ],
+  "sections": [
+    {
+      "id": "what-the-city-had-forgotten",
+      "title": "What the city had forgotten",
+      "body": [
+        "Plutarch brings Epimenides to Athens in the aftermath of the killing of the supporters of Cylon. The problem of blood guilt has survived its perpetrators. Purification, on this telling, helps make ordinary civic life possible again. The chronology varies greatly between our sources.",
+        "Aristotle supplies a wonderful description of his prophetic talent. Epimenides divined past events which were obscure. Finding out what happened can be quite as difficult as foretelling what will happen, particularly when the parties have every reason to conceal it."
+      ]
+    },
+    {
+      "id": "the-sleeping-man",
+      "title": "The sleeping man",
+      "body": [
+        "Aristotle elsewhere considers the legendary sleepers in Sardinia. Without a perceived change they fit the moment of waking straight onto the moment of falling asleep. Compare the Cretan who, in Diogenes’ story, goes in search of a sheep and wakes after fifty-seven years. What would count as evidence for him that any time had elapsed at all?"
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Rhetoric III.17, 1418a, and Physics IV.11, 218b.",
+        "Plutarch, Solon 12. Diogenes Laertius, Lives I.109–115."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 3, pp. 27–37."
+      ]
+    }
+  ],
+  "status": "draft"
+}

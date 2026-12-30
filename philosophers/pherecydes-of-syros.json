@@ -1,0 +1,72 @@
+{
+  "id": "pherecydes-of-syros",
+  "name": "Pherecydes of Syros",
+  "fullName": "",
+  "originalName": "Φερεκύδης ὁ Σύριος",
+  "epithet": "",
+  "aliases": [
+    "Pherekydes",
+    "DK 7"
+  ],
+  "dates": "6th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 7,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Cosmogony",
+    "Time",
+    "Myth"
+  ],
+  "question": "If the earth receives the earth as a wedding gift, what has she received?",
+  "summary": "Pherecydes opens his prose account with three everlasting figures, Zas, Chronos and Chthonie. A marriage helps explain how the world came to look as it does.",
+  "body": [
+    "A rather peculiar thing happens to the bride in this story. She gets a new name. The explanation of that name requires an account of the furnishing of the world."
+  ],
+  "sections": [
+    {
+      "id": "the-embroidered-robe",
+      "title": "The embroidered robe",
+      "body": [
+        "Zas makes a great cloth and works into it Earth, Ocean and the dwellings of Ocean. He presents it to his bride. The opening of the work tells us that Chthonie came to be called Ge when Zas gave her earth as a gift.",
+        "Consider the difference between the stuff under our feet and the inhabited surface we might draw on a map. The image of embroidery allows us to think of an ordered surface as something conferred upon a recipient. How literally Pherecydes intended us to press the image remains open."
+      ]
+    },
+    {
+      "id": "a-beginning-without-a-first-birth",
+      "title": "A beginning without a first birth",
+      "body": [
+        "A genealogy usually sends us in search of parents. The opening sentence stops the inquiry for three beings. Aristotle took particular interest in writers who employed the language of divine generations while also asking which principle was best. Pherecydes makes an excellent test of our habit of separating the poet from the philosopher."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives I.119 (DK 7 B1). Wedding fragment, P.Grenf. II.11 (B2).",
+        "Aristotle, Metaphysics XIV.4, 1091b."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 7, pp. 43–51."
+      ]
+    }
+  ],
+  "status": "draft"
+}

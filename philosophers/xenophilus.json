@@ -2,10 +2,14 @@
   "id": "xenophilus",
   "name": "Xenophilus",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ξενόφιλος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Xenophilus of Chalcidice",
+    "Xenophilos",
+    "DK 52"
+  ],
+  "dates": "4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,54 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Music",
+    "Education",
+    "Longevity"
+  ],
+  "question": "Who taught the historian of the Pythagoreans?",
+  "summary": "Xenophilus was a musician and a Pythagorean whom Aristoxenus knew. Ancient writers were equally interested in the extraordinary length of his life.",
+  "body": [
+    "The historian generally enters our footnotes as a witness. Occasionally we are fortunate enough to find out who sat on the other side of the table."
+  ],
+  "sections": [
+    {
+      "id": "the-education-of-aristoxenus",
+      "title": "The education of Aristoxenus",
+      "body": [
+        "The Suda includes Xenophilus among the teachers of Aristoxenus before Aristotle. Diogenes Laertius places him among the last Pythagoreans personally known to Aristoxenus. This brings a major writer on harmonics into living contact with a community whose teaching he helped to transmit."
+      ]
+    },
+    {
+      "id": "a-very-long-life",
+      "title": "A very long life",
+      "body": [
+        "Ancient collectors of examples credit the musician with a hundred and five years of remarkable health. Their interest in exceptional old age explains the survival of the detail. It would take considerably more evidence to prescribe Pythagorean music as a means of attaining it."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives VIII.46. Suda, entry on Aristoxenus.",
+        "Pliny, Natural History VII.168. Compare Valerius Maximus VIII.13, external examples 3."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 52, pp. 442–443."
+      ]
+    }
+  ],
+  "status": "draft"
 }

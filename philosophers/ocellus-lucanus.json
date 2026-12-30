@@ -2,10 +2,15 @@
   "id": "ocellus-lucanus",
   "name": "Ocellus Lucanus",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ὄκκελος ὁ Λευκανός",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Ocellus of Lucania",
+    "Okkelos",
+    "Pseudo-Ocellus",
+    "DK 48"
+  ],
+  "dates": "Early figure of uncertain date, later treatise",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +20,55 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Eternity",
+    "Generation",
+    "Pseudepigraphy"
+  ],
+  "question": "Must a world full of things that perish itself perish?",
+  "summary": "An influential treatise defending the eternity of the universe circulated under the name of Ocellus, a Lucanian Pythagorean. The surviving work belongs to a later period.",
+  "body": [
+    "Look around a city for a house as old as the city itself. You might fail to find one even if the city had never once been deserted."
+  ],
+  "sections": [
+    {
+      "id": "parts-and-wholes",
+      "title": "Parts and wholes",
+      "body": [
+        "The author of On the Nature of the Universe distinguishes the processes by which particular things come to be and pass away from the order within which these changes occur. A plant grows out of materials already available. Where would one find the materials out of which absolutely everything came to be?",
+        "This raises a serious difficulty for anyone who imagines the beginning of the universe on the model of an ordinary birth. It leaves open whether every sort of beginning must conform to that model."
+      ]
+    },
+    {
+      "id": "the-antiquity-of-an-argument",
+      "title": "The antiquity of an argument",
+      "body": [
+        "Philo knew a work under this name and used it in discussing whether Aristotle had predecessors. Here the date of the book affects the history of the argument. A later Pythagorean author could easily have learned from the very philosopher whom the work seemed to anticipate."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Pseudo-Ocellus, On the Nature of the Universe I.",
+        "Philo, On the Eternity of the World 12–13. Compare Diogenes Laertius VIII.80–81 on the letters."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 48, pp. 440–441."
+      ]
+    }
+  ],
+  "status": "draft"
 }

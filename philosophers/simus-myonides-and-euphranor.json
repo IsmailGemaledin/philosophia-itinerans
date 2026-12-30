@@ -1,0 +1,74 @@
+{
+  "id": "simus-myonides-and-euphranor",
+  "name": "Simus, Myonides and Euphranor",
+  "fullName": "",
+  "originalName": "Σῖμος, Μυωνίδης, Εὐφράνωρ",
+  "epithet": "",
+  "aliases": [
+    "Simus",
+    "Simos",
+    "Myonides",
+    "Euphranor",
+    "DK 56"
+  ],
+  "dates": "Later Pythagorean tradition, dates uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 56,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Mathematical means",
+    "Harmonics",
+    "Discovery"
+  ],
+  "question": "When a mathematician finds a new way of taking a mean, has he discovered something or invented it?",
+  "summary": "A brief report about Myonides and Euphranor concerns the extension of a list of mathematical means. A story about Simus concerns the ownership of a discovery.",
+  "body": [
+    "We may agree about the arithmetic of a proportion while disagreeing violently about who first noticed it."
+  ],
+  "sections": [
+    {
+      "id": "further-means",
+      "title": "Further means",
+      "body": [
+        "Iamblichus credits the circle of Myonides and Euphranor with four additional means after an earlier group of six. Varying which differences are compared with which terms produces new relationships. The familiar three means discussed by Archytas formed only part of the ancient investigation."
+      ]
+    },
+    {
+      "id": "the-disputed-dedication",
+      "title": "The disputed dedication",
+      "body": [
+        "Porphyry tells a story about Simus appropriating a discovery connected with harmonics and a measuring rule. DK’s explanatory note suggests a connection with the history of the means. That reconstruction is more specific than the surviving story. The three names on this page need never have shared a classroom."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Porphyry, Life of Pythagoras 3.",
+        "Iamblichus, Commentary on Nicomachus 118.1 ff. Compare the editorial note in DK I, p. 445."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 56, pp. 444–445."
+      ]
+    }
+  ],
+  "status": "draft"
+}

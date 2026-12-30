@@ -1,0 +1,71 @@
+{
+  "id": "diogenes-of-smyrna",
+  "name": "Diogenes of Smyrna",
+  "fullName": "",
+  "originalName": "Διογένης ὁ Σμυρναῖος",
+  "epithet": "",
+  "aliases": [
+    "Diogenes Smyrnaeus",
+    "DK 71"
+  ],
+  "dates": "4th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 71,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Transmission",
+    "Atomism",
+    "Scepticism"
+  ],
+  "question": "How far back can we trace the education of a sceptic?",
+  "summary": "Diogenes of Smyrna is named as a pupil of Metrodorus of Chios and a teacher of Anaxarchus. The line eventually reaches Pyrrho.",
+  "body": [
+    "There are enough men named Diogenes in Greek philosophy to make a city of origin a considerable kindness to the reader."
+  ],
+  "sections": [
+    {
+      "id": "the-chain-of-teachers",
+      "title": "The chain of teachers",
+      "body": [
+        "In one account Metrodorus teaches Diogenes, Diogenes teaches Anaxarchus and Anaxarchus accompanies Alexander with Pyrrho in his circle. The sequence interested ancient historians who wished to relate the questioning of knowledge to the older study of nature."
+      ]
+    },
+    {
+      "id": "where-the-chain-breaks",
+      "title": "Where the chain breaks",
+      "body": [
+        "We cannot distribute the opening declaration of Metrodorus’ book among all his pupils. Nor does Pyrrho’s appearance at the far end of the sequence make Diogenes a Pyrrhonist. His significance here lies in the reported contact between generations. Diogenes of Apollonia, whose intelligent air has a chapter of its own, is a different man."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives IX.58 and 61.",
+        "Clement of Alexandria, Stromata I.14.64, on philosophical successions."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 71."
+      ]
+    }
+  ],
+  "status": "draft"
+}

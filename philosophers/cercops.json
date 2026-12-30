@@ -1,0 +1,71 @@
+{
+  "id": "cercops",
+  "name": "Cercops",
+  "fullName": "",
+  "originalName": "Κέρκωψ",
+  "epithet": "",
+  "aliases": [
+    "Kerkops",
+    "Cercops the Pythagorean",
+    "DK 15"
+  ],
+  "dates": "Date uncertain, early Pythagorean tradition",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 15,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Orphic poetry",
+    "Authorship"
+  ],
+  "question": "Could a Pythagorean have written a poem by Orpheus?",
+  "summary": "Cercops enters the history of philosophy through ancient attempts to identify the writers of Orphic poems.",
+  "body": [
+    "The title Descent into Hades gives a singer famous for visiting the underworld a certain advantage over other prospective authors."
+  ],
+  "sections": [
+    {
+      "id": "two-names-on-a-poem",
+      "title": "Two names on a poem",
+      "body": [
+        "Clement reports that Epigenes assigned a Descent and a Sacred Discourse to Cercops the Pythagorean. Cicero knows a similar claim about an Orphic poem. These are ancient judgements about authorship, already at some distance from the act of composition."
+      ]
+    },
+    {
+      "id": "a-voice-and-a-writer",
+      "title": "A voice and a writer",
+      "body": [
+        "If a poet puts a description of Hades into the mouth of Orpheus, a reader can quite intelligibly ask both what Orpheus says and who wrote the poem. The difficulty begins when we try to date the beliefs in the poem by the lifetime of either figure."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Cicero, On the Nature of the Gods I.107.",
+        "Clement of Alexandria, Stromata I.21.131, reporting Epigenes."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 15, pp. 105–106."
+      ]
+    }
+  ],
+  "status": "draft"
+}

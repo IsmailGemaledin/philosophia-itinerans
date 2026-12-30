@@ -1,0 +1,73 @@
+{
+  "id": "musaeus",
+  "name": "Musaeus",
+  "fullName": "",
+  "originalName": "Μουσαῖος",
+  "epithet": "",
+  "aliases": [
+    "Mousaios",
+    "Musaeus of Athens",
+    "DK 2"
+  ],
+  "dates": "Legendary poet of Attic tradition",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 2,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Unity",
+    "Poetry",
+    "Afterlife"
+  ],
+  "question": "If things come from one and return to it, what happens in between?",
+  "summary": "Musaeus was an authority for poems, oracles and rites. A short report about the origin of things gives him an unexpected place among the advocates of unity.",
+  "body": [
+    "Imagine trying to reconstruct the philosophy of a man from a librarian’s description of a book and a joke made at his expense. Much of our difficulty with Musaeus is of this order."
+  ],
+  "sections": [
+    {
+      "id": "one-beginning-and-one-end",
+      "title": "One beginning and one end",
+      "body": [
+        "Diogenes Laertius attributes to Musaeus the view that everything comes from one and is resolved into the same. A loaf and a pot can both return to dust without either being dust in the sense in which a handful of earth is dust. Common origin, present constitution and final destination are three different questions. Our reporter answers two of them."
+      ]
+    },
+    {
+      "id": "the-reward-of-virtue",
+      "title": "The reward of virtue",
+      "body": [
+        "In the Republic Adeimantus complains that Musaeus and his son have provided the just with an everlasting drinking party. The objection concerns the education of a young listener. If this is the best reason I can give him for acting justly, what have I taught him to love?",
+        "This Musaeus belongs to the legendary company of Orpheus. The poet of Hero and Leander belongs to late antiquity."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives I.3.",
+        "Plato, Republic II, 363c–e and 364e. See also Pausanias I.22.7 on the disputed poems."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 2, pp. 20–26."
+      ]
+    }
+  ],
+  "status": "draft"
+}

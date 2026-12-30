@@ -1,0 +1,70 @@
+{
+  "id": "petron-of-himera",
+  "name": "Petron of Himera",
+  "fullName": "",
+  "originalName": "Πέτρων",
+  "epithet": "",
+  "aliases": [
+    "Petro of Himera",
+    "DK 16"
+  ],
+  "dates": "Date uncertain, early Pythagorean tradition",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 16,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Plurality of worlds",
+    "Geometry"
+  ],
+  "question": "How many worlds would it take to make a triangle?",
+  "summary": "Petron of Himera is credited with an unusually definite answer to the question of how many worlds there are. He has 183.",
+  "body": [
+    "I can see why somebody might believe in one world. I can even see why somebody might believe in infinitely many. A hundred and eighty-three calls for an explanation."
+  ],
+  "sections": [
+    {
+      "id": "counting-the-sides",
+      "title": "Counting the sides",
+      "body": [
+        "In Plutarch’s dialogue we hear of sixty worlds along each side of a triangle and three more at the corners. The worlds touch in succession. We can now reproduce the number with ease. Why the sides should have sixty apiece is another question."
+      ]
+    },
+    {
+      "id": "the-limits-of-a-diagram",
+      "title": "The limits of a diagram",
+      "body": [
+        "A speaker identifies the number with a view reported by Hippys of Rhegium and remarks on the scarcity of evidence for Petron himself. The triangle shows how a multitude might form an ordered whole. It also shows how much precision one can obtain from a single assumption left unexplained."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plutarch, On the Obsolescence of Oracles 22–23, 422b–e."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 16, pp. 106.",
+        "Robin Waterfield, The First Philosophers, “Pythagoras of Croton and Fifth-century Pythagoreanism, T50”."
+      ]
+    }
+  ],
+  "status": "draft"
+}

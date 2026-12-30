@@ -1,0 +1,79 @@
+{
+  "id": "hippasus-of-metapontum",
+  "name": "Hippasus of Metapontum",
+  "fullName": "",
+  "originalName": "Ἵππασος",
+  "epithet": "",
+  "aliases": [
+    "Hippasos",
+    "DK 18"
+  ],
+  "dates": "Early 5th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 18,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Fire",
+    "Mathematics",
+    "Incommensurability"
+  ],
+  "question": "Was a Pythagorean drowned for discovering irrational numbers?",
+  "summary": "Hippasus figures in reports about fire, musical ratios and the disclosure of mathematical knowledge. The popular account of his death joins together several different stories.",
+  "body": [
+    "Before sentencing the Pythagoreans to a place in the history of religious persecution, it is worth asking what the accused man is supposed to have done."
+  ],
+  "sections": [
+    {
+      "id": "a-solid-and-a-secret",
+      "title": "A solid and a secret",
+      "body": [
+        "Iamblichus names Hippasus in connection with publishing the construction of a figure bounded by twelve pentagons and perishing at sea. Elsewhere we hear of punishment for disclosing incommensurability. The offence, the offender and the manner of punishment vary. Even the shipwreck story leaves quite a distance between divine punishment and murder by colleagues."
+      ]
+    },
+    {
+      "id": "the-mathematical-difficulty",
+      "title": "The mathematical difficulty",
+      "body": [
+        "Suppose the side and diagonal of a square have a common measure. Express their ratio in lowest terms. The square of the numerator is twice the square of the denominator, so the numerator must be even. Substitution then makes the denominator even too. Our fraction could have been reduced after all.",
+        "This familiar argument explains what is at issue. We have no surviving proof in the hand of Hippasus."
+      ]
+    },
+    {
+      "id": "fire",
+      "title": "Fire",
+      "body": [
+        "Our much earlier witness Aristotle pairs Hippasus with Heraclitus as advocates of fire as a principle. The man whom later readers remember for a mathematical scandal also belonged to an inquiry into what persists through physical change."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Metaphysics I.3, 984a7–8.",
+        "Iamblichus, On the Pythagorean Life 88 and 246–247 (DK 18.4). Compare Aristotle, Prior Analytics I.23, 41a."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 18, pp. 107–110."
+      ]
+    }
+  ],
+  "status": "draft"
+}

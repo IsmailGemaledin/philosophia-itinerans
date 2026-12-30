@@ -1,0 +1,73 @@
+{
+  "id": "hesiod-and-the-astronomy",
+  "name": "Hesiod and the Astronomy",
+  "fullName": "",
+  "originalName": "Ἡσίοδος",
+  "epithet": "",
+  "aliases": [
+    "Hesiod",
+    "Astronomia",
+    "DK 4"
+  ],
+  "dates": "Hesiod c. 700 BCE, date of the Astronomy uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 4,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Astronomy",
+    "Seasons",
+    "Poetry"
+  ],
+  "question": "How does a star tell a farmer when to reap?",
+  "summary": "DK singles out the astronomical verse transmitted under Hesiod’s name. The better-known Works and Days shows what was at stake in learning the sky.",
+  "body": [
+    "A farmer who waits for his neighbour to start the harvest may discover that his neighbour has been waiting for him. The Pleiades have the considerable advantage of being indifferent to both of them."
+  ],
+  "sections": [
+    {
+      "id": "a-calendar-one-can-see",
+      "title": "A calendar one can see",
+      "body": [
+        "In Works and Days the rising and setting of the Pleiades mark occasions for harvesting and ploughing. The relevant sight is seasonal. A cluster of stars emerges into view close to dawn after an interval in which the brightness of the sun has hidden it.",
+        "The appearance supplies a sign. One need make no claim that these stars ripen the grain to find it an excellent sign."
+      ]
+    },
+    {
+      "id": "which-hesiod",
+      "title": "Which Hesiod?",
+      "body": [
+        "Athenaeus quotes lines on the Pleiades from an Astronomy attributed to Hesiod. His manner of introducing the work already gives us reason to keep the attribution open. Readers looking here for the whole of the Theogony will discover how selective DK’s account of the beginnings of philosophy is."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Hesiod, Works and Days 383–387 and 615–617.",
+        "Athenaeus, Deipnosophists XI.491c–d (DK 4 B1–2)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 4, pp. 38–40."
+      ]
+    }
+  ],
+  "status": "draft"
+}

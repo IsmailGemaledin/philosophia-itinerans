@@ -2,10 +2,13 @@
   "id": "philolaus",
   "name": "Philolaus of Croton",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Φιλόλαος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Philolaos",
+    "DK 44"
+  ],
+  "dates": "c. 470–385 BCE, approximate",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,74 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Limiters",
+    "Harmony",
+    "Number",
+    "Cosmology"
+  ],
+  "question": "What must be true of a thing for us to know it?",
+  "summary": "Philolaus holds that the cosmos and its contents have been fitted together from limiters and unlimiteds. Number enters his account at a particularly interesting point, when he asks what makes knowledge possible.",
+  "body": [
+    "Let a singer slide from a low note to a high one. Somewhere along the way she has passed through every pitch she needs for a song. Why have we yet to hear the song?"
+  ],
+  "sections": [
+    {
+      "id": "what-does-the-limiting",
+      "title": "What does the limiting?",
+      "body": [
+        "The opening fragments distinguish things which limit from things which admit of limitation. Think of the indefinitely many places at which the singer might stop and the particular intervals which make those stopping places musically intelligible. This is an illustration of the distinction. Philolaus gives it a scope as wide as the cosmos.",
+        "Why introduce a third term, harmonia? A supply of unlike things gives us no reason to expect them to agree. A fitting together has to explain why these particular limits make a whole with these particular unlimiteds."
+      ]
+    },
+    {
+      "id": "a-little-arithmetic-for-the-ear",
+      "title": "A little arithmetic for the ear",
+      "body": [
+        "An octave corresponds to the ratio two to one. A fifth and a fourth together make an octave. Multiply three halves by four thirds and the result is two. We can now say exactly how two intervals differing in size complete one another.",
+        "Fragment B4 says that everything known has number. It is worth pausing over the verb. If knowledge of the octave requires grasping a ratio, we have an excellent example of the claim. We would need another argument to conclude that the singer, the string and the listener are themselves numbers."
+      ]
+    },
+    {
+      "id": "an-earth-that-travels",
+      "title": "An earth that travels",
+      "body": [
+        "Testimony about Philolaus places a fire at the centre, with our earth moving around it. The sun too has its place among the moving bodies. The proposal separates the place from which we observe the heavens from the centre of their order. Calling it heliocentric would obscure precisely what occupies that centre."
+      ]
+    },
+    {
+      "id": "a-reader-of-plato",
+      "title": "A reader of Plato",
+      "body": [
+        "In the Phaedo, Cebes recalls hearing Philolaus in Thebes. He has heard that one should not take one’s own life and wishes he had heard a clearer reason. One would very much like to know what Philolaus would have said to Socrates’ answer."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "DK 44 B1–6 and B7. Compare Aristotle, On the Heavens II.13, 293a–b, on the Italian school.",
+        "Plato, Phaedo 61d–62c. Diogenes Laertius, Lives VIII.84–85."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 44, pp. 398–418.",
+        "Robin Waterfield, The First Philosophers, “Pythagoras of Croton and Fifth-century Pythagoreanism”.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 12.",
+        "Carl A. Huffman, Philolaus of Croton, Cambridge University Press, 1993."
+      ]
+    }
+  ],
+  "status": "draft"
 }

@@ -1,0 +1,72 @@
+{
+  "id": "apollodorus-of-cyzicus",
+  "name": "Apollodorus of Cyzicus",
+  "fullName": "",
+  "originalName": "Ἀπολλόδωρος ὁ Κυζικηνός",
+  "epithet": "",
+  "aliases": [
+    "Apollodotus",
+    "Apollodoros of Cyzicus",
+    "DK 74"
+  ],
+  "dates": "Date uncertain, associated with the followers of Democritus",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 74,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Pleasure",
+    "Happiness",
+    "Democritus"
+  ],
+  "question": "Is delight of the soul the same thing as cheerfulness?",
+  "summary": "Apollodorus is remembered for his admiration of Democritus and for a brief report about the end of life. Even the name in the ethical report presents a textual difficulty.",
+  "body": [
+    "Two men agree that the good life is a pleasant one. One spends the evening seeking a new delight. The other goes home early to preserve his peace of mind."
+  ],
+  "sections": [
+    {
+      "id": "the-admirer-of-democritus",
+      "title": "The admirer of Democritus",
+      "body": [
+        "Diogenes Laertius describes Apollodorus of Cyzicus as an enthusiastic adherent of Democritus. This tells us about an allegiance and leaves considerable room for disagreement about the good life."
+      ]
+    },
+    {
+      "id": "a-variant-reading",
+      "title": "A variant reading",
+      "body": [
+        "In Clement’s survey of ethical ends, delight of the soul is attached to a Cyzicene whose name also appears as Apollodotus. The identification with Apollodorus involves an editorial judgement. Even accepting it, the short formula leaves open whether delight names an episode of enjoyment or a disposition capable of surviving a disappointing evening."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives IX.38.",
+        "Clement of Alexandria, Stromata II.21.130, with the variant noted in the Diels edition."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 74."
+      ]
+    }
+  ],
+  "status": "draft"
+}

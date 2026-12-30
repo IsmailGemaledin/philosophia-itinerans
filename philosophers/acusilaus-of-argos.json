@@ -1,0 +1,71 @@
+{
+  "id": "acusilaus-of-argos",
+  "name": "Acusilaus of Argos",
+  "fullName": "",
+  "originalName": "Ἀκουσίλαος",
+  "epithet": "",
+  "aliases": [
+    "Akousilaos",
+    "DK 9"
+  ],
+  "dates": "Late 6th or early 5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 9,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Genealogy",
+    "Eros",
+    "Cosmogony"
+  ],
+  "question": "Is the oldest god also the most important?",
+  "summary": "Acusilaus assembled genealogies in prose. His account of the first generations became evidence in a philosophical debate over the dignity of Love.",
+  "body": [
+    "The first speaker in Plato’s Symposium has a thesis to defend and, like a conscientious scholar, has brought references."
+  ],
+  "sections": [
+    {
+      "id": "an-argument-from-ancestors",
+      "title": "An argument from ancestors",
+      "body": [
+        "Phaedrus appeals to Hesiod, Acusilaus and Parmenides for the antiquity of Eros. A god for whom nobody can name parents enjoys a peculiar advantage in this competition. Yet the absence of a genealogy might tell us more about our sources than about the age of the god."
+      ]
+    },
+    {
+      "id": "who-came-first",
+      "title": "Who came first?",
+      "body": [
+        "Damascius preserves a more elaborate account in which Chaos precedes Erebus and Night, from whom further figures emerge. Phaedrus has an interest in agreement among his authorities. Damascius wants to distinguish successive principles. Reading the two witnesses together makes it possible to see what each has selected."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Symposium 178a–c.",
+        "Damascius, On First Principles 124, on the genealogy of Acusilaus."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 9, pp. 52–60."
+      ]
+    }
+  ],
+  "status": "draft"
+}

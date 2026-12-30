@@ -1,0 +1,75 @@
+{
+  "id": "prorus-amyclas-and-cleinias",
+  "name": "Prorus, Amyclas and Cleinias",
+  "fullName": "",
+  "originalName": "Πρῶρος, Ἀμύκλας, Κλεινίας",
+  "epithet": "",
+  "aliases": [
+    "Prorus of Cyrene",
+    "Amyclas",
+    "Cleinias of Tarentum",
+    "Kleinias",
+    "Proros",
+    "DK 54"
+  ],
+  "dates": "4th century BCE, dates uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 54,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Friendship",
+    "Anger",
+    "Books"
+  ],
+  "question": "What do I owe a friend whom I have never met?",
+  "summary": "Three Pythagoreans appear in stories about the obligations of friendship, the uses of music and the survival of the books of Democritus.",
+  "body": [
+    "Cleinias hears that a man in Cyrene has lost his property in political upheaval. He sets out from Italy with money. His information about the recipient is unusually slight."
+  ],
+  "sections": [
+    {
+      "id": "the-stranger",
+      "title": "The stranger",
+      "body": [
+        "According to Diodorus, Cleinias had never seen Prorus. It sufficed that he was a Pythagorean. One can admire the generosity and still ask how far the obligation extends. Would a neighbour of Prorus in equal need have had the same claim?"
+      ]
+    },
+    {
+      "id": "the-books",
+      "title": "The books",
+      "body": [
+        "Aristoxenus is cited for a story in which Amyclas and Cleinias dissuade Plato from burning the books of Democritus. Their reported argument is delightfully practical. Too many copies are already in circulation. The story is poor evidence for an actual bonfire and excellent material for thinking about what it would take to suppress a book."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diodorus Siculus, Library X.4.1. Diogenes Laertius IX.40.",
+        "Athenaeus, Deipnosophists XIV.624a, on Cleinias playing the lyre when angry."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 54, pp. 443–444."
+      ]
+    }
+  ],
+  "status": "draft"
+}

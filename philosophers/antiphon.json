@@ -1,11 +1,16 @@
 {
   "id": "antiphon",
-  "name": "Antiphon",
+  "name": "Antiphon the Sophist",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἀντιφῶν ὁ σοφιστής",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Antiphon",
+    "Antiphon of Rhamnus",
+    "On Truth",
+    "DK 87"
+  ],
+  "dates": "5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +20,73 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Nature",
+    "Law",
+    "Equality",
+    "Testimony"
+  ],
+  "question": "What becomes of justice when the last witness leaves the room?",
+  "summary": "The papyrus fragments of On Truth examine the demands of law and nature, the distinctions people draw between Greeks and foreigners, and the difficulties of giving truthful evidence in court.",
+  "body": [
+    "I can escape the penalty for breaking a law if nobody discovers what I have done. I invite the reader to try the same experiment with the need to breathe."
+  ],
+  "sections": [
+    {
+      "id": "what-secrecy-changes",
+      "title": "What secrecy changes",
+      "body": [
+        "In B44a justice is introduced through observance of the rules of one’s city. A man considering his own advantage has reason to attend to those rules in public and to the demands of nature in private. The penalties for violating an agreement depend on discovery. The harm involved in violating a natural necessity remains even if the whole world is ignorant of it.",
+        "Is the author advising us to break the law, or showing how poorly a certain account of justice serves the person expected to obey it? The gaps in the papyrus make a confident account of the whole argument particularly hazardous."
+      ]
+    },
+    {
+      "id": "the-strangers-breath",
+      "title": "The stranger’s breath",
+      "body": [
+        "Another stretch of the text turns to distinctions of origin. Greeks and foreigners alike draw air through mouth and nostrils. The author asks us to attend to the ordinary operations by which we live. One has to explain why an accident of birth should count for so much among creatures with such conspicuously similar needs."
+      ]
+    },
+    {
+      "id": "the-honest-witness",
+      "title": "The honest witness",
+      "body": [
+        "Suppose justice requires me to tell the truth in court. Suppose also that I ought to injure nobody who has done me no wrong. I testify truthfully against a man who has never injured me. As a result he loses his property. The two admirable maxims appear to have given me incompatible instructions.",
+        "One response is to ask whether every loss is an injustice, another to ask whether my obligations extend to the person whom the defendant injured. The fragment has made us specify something we were quite content to leave vague."
+      ]
+    },
+    {
+      "id": "one-antiphon-or-two",
+      "title": "One Antiphon or two?",
+      "body": [
+        "Scholars have long disputed whether the sophist and the orator Antiphon of Rhamnus were the same person. A decision would affect the biography considerably. The argument about the witness can be studied before we decide whose career in the courts to set beside it."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Antiphon, On Truth, DK 87 B44a–c, especially P.Oxy. XI 1364 and XV 1797. Compare P.Oxy. LII 3647.",
+        "Xenophon, Memorabilia I.6. Compare Thucydides VIII.68 on the orator."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 87.",
+        "Robin Waterfield, The First Philosophers, “Antiphon the Sophist”.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 14.5."
+      ]
+    }
+  ],
+  "status": "draft"
 }

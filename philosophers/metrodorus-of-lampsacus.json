@@ -2,10 +2,15 @@
   "id": "metrodorus-of-lampsacus",
   "name": "Metrodorus of Lampsacus",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Μητρόδωρος ὁ Λαμψακηνός",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Metrodorus the Elder",
+    "Metrodoros",
+    "Metrodorus the allegorist",
+    "DK 61"
+  ],
+  "dates": "5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +20,54 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Homer",
+    "Allegory",
+    "Anaxagoras"
+  ],
+  "question": "How could anybody possibly mistake Achilles for the sun?",
+  "summary": "Metrodorus, an associate of Anaxagoras, read the heroes and gods of Homer as figures for the workings of nature. Another Metrodorus from Lampsacus would later become a close friend of Epicurus.",
+  "body": [
+    "When Plato’s Ion boasts that he has more to say about Homer than anybody else, Metrodorus is one of the men he thinks he has surpassed. One would very much like to have heard the competition."
+  ],
+  "sections": [
+    {
+      "id": "the-anatomy-of-a-poem",
+      "title": "The anatomy of a poem",
+      "body": [
+        "Ancient reports associate Achilles with the sun, Hector with the moon and Helen with the earth. The identifications extend inside the human body. Demeter is associated with the liver and Dionysus with the spleen. The movement between the cosmos and the body is as interesting as any particular equivalence."
+      ]
+    },
+    {
+      "id": "a-test-for-an-allegory",
+      "title": "A test for an allegory",
+      "body": [
+        "Once we have decided that Achilles is the sun, does anything about his quarrel with Agamemnon become clearer? Or have we only found a striking resemblance between two brilliant things? Our witnesses preserve enough of the answers to make us wish they had preserved more of the reasoning."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Ion 530c–d. Diogenes Laertius II.11.",
+        "Tatian, Address to the Greeks 21, and the report of Philodemus collected in DK 61."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 61."
+      ]
+    }
+  ],
+  "status": "draft"
 }

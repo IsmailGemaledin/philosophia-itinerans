@@ -2,10 +2,15 @@
   "id": "timaeus-of-locri",
   "name": "Timaeus of Locri",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Τίμαιος ὁ Λοκρός",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Timaios",
+    "Timaeus Locrus",
+    "Pseudo-Timaeus",
+    "DK 49"
+  ],
+  "dates": "Dramatic setting in the 5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +20,61 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Plato",
+    "Cosmology",
+    "World soul"
+  ],
+  "question": "How much confidence should we place in an account of the beginning of the world?",
+  "summary": "Timaeus delivers the great cosmological speech in Plato’s dialogue. His independent historical existence is disputed, and a later treatise circulated in his name.",
+  "body": [
+    "Socrates has spent yesterday talking about a city. Today he is to hear how the universe came into being. His friends have evidently taken their obligation to return his hospitality very seriously."
+  ],
+  "sections": [
+    {
+      "id": "a-philosopher-with-public-business",
+      "title": "A philosopher with public business",
+      "body": [
+        "Plato presents Timaeus as an accomplished citizen of Locri who has held high office and studied the heavens. His assignment is to begin with the cosmos and arrive at human nature. Critias can then take these human beings and put them into a political history."
+      ]
+    },
+    {
+      "id": "an-account-like-its-object",
+      "title": "An account like its object",
+      "body": [
+        "Timaeus distinguishes what always is from what comes to be. If the visible world is an image of an intelligible model, we should expect a difference between the certainty available about the model and the sort of account appropriate to the image. What he offers is an eikōs logos, a likely account. The phrase raises an uncomfortable question about how one judges two rival accounts of the same image."
+      ]
+    },
+    {
+      "id": "a-second-timaeus",
+      "title": "A second Timaeus",
+      "body": [
+        "On the Nature of the World and the Soul circulated in Doric Greek under the name of Timaeus. Ancient readers could take it for a source of Plato’s dialogue. Its dependence on the dialogue is now generally recognised. The book is a fascinating witness to how later readers understood the speaker."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Timaeus 19e–20a, 27a–29d and 34b–37c.",
+        "Pseudo-Timaeus of Locri, On the Nature of the World and the Soul."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 49, pp. 441."
+      ]
+    }
+  ],
+  "status": "draft"
 }

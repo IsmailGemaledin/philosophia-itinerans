@@ -1,0 +1,71 @@
+{
+  "id": "iccus-of-tarentum",
+  "name": "Iccus of Tarentum",
+  "fullName": "",
+  "originalName": "Ἴκκος",
+  "epithet": "",
+  "aliases": [
+    "Ikkos of Tarentum",
+    "DK 25"
+  ],
+  "dates": "5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 25,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Training",
+    "Self-control",
+    "Education"
+  ],
+  "question": "Does an Olympic victory make its winner an authority on virtue?",
+  "summary": "Iccus won the pentathlon and became famous as a trainer. Plato twice finds a philosophical use for his discipline.",
+  "body": [
+    "Anyone who has ever abandoned a training programme will understand why a lawgiver might take an interest in athletes."
+  ],
+  "sections": [
+    {
+      "id": "the-athlete-and-the-lawgiver",
+      "title": "The athlete and the lawgiver",
+      "body": [
+        "In the Laws, Iccus is credited with sexual abstinence during his training. The Athenian wants to know why the hope of an athletic prize can produce a degree of restraint which civic education struggles to secure."
+      ]
+    },
+    {
+      "id": "the-teacher-in-disguise",
+      "title": "The teacher in disguise",
+      "body": [
+        "In the Protagoras the sophist claims that earlier practitioners of his own profession concealed their work under respectable occupations. He includes Iccus among those who taught through gymnastics. We learn something about the breadth of Protagoras’ conception of education and about the prestige of a trainer’s expertise."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Laws VIII, 839e–840a, and Protagoras 316d–e.",
+        "Pausanias, Description of Greece VI.10.5."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 25, pp. 216–217."
+      ]
+    }
+  ],
+  "status": "draft"
+}

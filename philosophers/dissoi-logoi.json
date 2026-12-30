@@ -2,10 +2,16 @@
   "id": "dissoi-logoi",
   "name": "Dissoi Logoi / Dialexeis",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Δισσοὶ λόγοι",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Double Arguments",
+    "Twofold Arguments",
+    "Contrasting Arguments",
+    "Dialexeis",
+    "DK 90"
+  ],
+  "dates": "Often dated around 400 BCE, disputed",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +21,71 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Argument",
+    "Relativism",
+    "Teaching",
+    "Memory"
+  ],
+  "question": "If illness is bad for the patient and good for the doctor, have we proved that good and bad are the same?",
+  "summary": "The anonymous Double Arguments sets rival accounts of good and bad, admirable and shameful, just and unjust, true and false beside one another. It ends in the company of teachers, public speakers and students of memory.",
+  "body": [
+    "I rather like the idea of ending a collection of early Greek philosophy with a text whose reader has to do so much of the arguing."
+  ],
+  "sections": [
+    {
+      "id": "a-profitable-illness",
+      "title": "A profitable illness",
+      "body": [
+        "The author begins with observations about food, sickness, trade and death. What ruins one man may furnish another with a livelihood. The undertaker has a perfectly intelligible interest in events that the rest of us go to considerable lengths to postpone.",
+        "Now restore the words left out of the judgement. Bad for the patient and good for the doctor are perfectly compatible. Does that rescue the distinction between good and bad? It certainly blocks one easy argument for their identity. It leaves us wondering how often our apparently complete moral judgements omit the person affected."
+      ]
+    },
+    {
+      "id": "a-just-theft",
+      "title": "A just theft",
+      "body": [
+        "A friend in despair has acquired the means of killing himself. May I steal them from him? The example is especially good because I can agree that the action is just while doubting whether the right description of it is theft. When we change the circumstances of an action, how much of the original action remains?"
+      ]
+    },
+    {
+      "id": "where-are-the-teachers",
+      "title": "Where are the teachers?",
+      "body": [
+        "The later discussions include the teachability of wisdom and excellence. If there are teachers, why do accomplished parents so often fail to produce accomplished children? Try asking instead how a child learns Greek. A whole community may teach something without any one of its members enjoying the title of teacher."
+      ]
+    },
+    {
+      "id": "an-exercise-for-the-reader",
+      "title": "An exercise for the reader",
+      "body": [
+        "The work breaks off in a discussion of memory. Try remembering the first example and giving the strongest argument for each side without consulting the page. Then ask which of your arguments relies upon a change in the meaning of a word. We have arrived very near the occupation of Socrates."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Dissoi Logoi 1–4, 6 and 9 (DK 90), transmitted with the works of Sextus Empiricus.",
+        "Compare Plato, Protagoras 319a–328d, on the teaching of virtue."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 90.",
+        "Robin Waterfield, The First Philosophers, “Double Arguments”."
+      ]
+    }
+  ],
+  "status": "draft"
 }

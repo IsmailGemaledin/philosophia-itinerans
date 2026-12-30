@@ -2,10 +2,15 @@
   "id": "eurytus",
   "name": "Eurytus",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Εὔρυτος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Eurytus of Croton",
+    "Eurytos",
+    "Eurytus of Tarentum",
+    "DK 45"
+  ],
+  "dates": "Late 5th or early 4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +20,56 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Number",
+    "Definition",
+    "Representation"
+  ],
+  "question": "How many pebbles does it take to make a man?",
+  "summary": "Eurytus tried to give the number belonging to a man or a horse. Aristotle compares his procedure to the construction of geometrical figures with pebbles.",
+  "body": [
+    "Give me three pebbles and I can show you a triangle. Give me three hundred and I might manage a tolerable portrait of Socrates. Have I done the same thing twice?"
+  ],
+  "sections": [
+    {
+      "id": "the-economy-of-a-triangle",
+      "title": "The economy of a triangle",
+      "body": [
+        "Three non-collinear points determine a triangle. The number three belongs to the account of the figure in a way that the number of grains of sand in a drawing plainly does not. Eurytus seems to have hoped to extend something of the success of the first example to living forms."
+      ]
+    },
+    {
+      "id": "a-portrait-of-the-problem",
+      "title": "A portrait of the problem",
+      "body": [
+        "A later commentator imagines coloured stones laid out along an outline. Enlarge the portrait and its maker may need more stones. To give the number of a human being Eurytus would need a reason to privilege one arrangement and scale over another.",
+        "Theophrastus preserves a recollection attributed to Archytas. Evidently the procedure was memorable even to people who had very sophisticated ideas of their own about mathematics."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Metaphysics XIV.5, 1092b8 ff., with the later commentary in DK 45.3.",
+        "Theophrastus, Metaphysics 6a19 ff. (DK 45.2)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 45, pp. 419–420.",
+        "Robin Waterfield, The First Philosophers, “Pythagoras of Croton and Fifth-century Pythagoreanism, T51–52”."
+      ]
+    }
+  ],
+  "status": "draft"
 }

@@ -1,0 +1,71 @@
+{
+  "id": "oenopides-of-chios",
+  "name": "Oenopides of Chios",
+  "fullName": "",
+  "originalName": "Οἰνοπίδης",
+  "epithet": "",
+  "aliases": [
+    "Oinopides",
+    "DK 41"
+  ],
+  "dates": "5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 41,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Geometry",
+    "Construction",
+    "Astronomy"
+  ],
+  "question": "What is the difference between recognising a right angle and knowing how to make one?",
+  "summary": "Oenopides worked on astronomy and geometry. Two constructions familiar to readers of Euclid were associated with him by ancient historians of mathematics.",
+  "body": [
+    "A carpenter can lend us his square. A geometer is liable to ask how we know that the square itself is square."
+  ],
+  "sections": [
+    {
+      "id": "dropping-a-perpendicular",
+      "title": "Dropping a perpendicular",
+      "body": [
+        "Given a line and a point outside it, draw a circle about the point large enough to cut the line twice. Join the centre to the midpoint of the chord. The two triangles so obtained agree in all three sides. Their adjacent angles on the line are equal and together make a straight angle."
+      ]
+    },
+    {
+      "id": "from-the-diagram-to-the-sky",
+      "title": "From the diagram to the sky",
+      "body": [
+        "Proclus says that Oenopides pursued the problem for its usefulness in astronomy. He also credits him with transferring a given angle to another position. These are reports about problems. The construction above illustrates the first and makes no claim to recover his exact procedure."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Proclus, Commentary on Euclid I, 283.4 and 333.1 (DK 41.13–14).",
+        "Euclid, Elements I.12 and I.23."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 41, pp. 393–395."
+      ]
+    }
+  ],
+  "status": "draft"
+}

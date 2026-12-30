@@ -1,11 +1,15 @@
 {
   "id": "anaxarchus",
-  "name": "Anaxarchus",
+  "name": "Anaxarchus of Abdera",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἀνάξαρχος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Anaxarchos",
+    "Anaxarchus the Happy",
+    "DK 72"
+  ],
+  "dates": "4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,62 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Appearance",
+    "Happiness",
+    "Power",
+    "Alexander"
+  ],
+  "question": "What use is a philosopher to a king who has just done something terrible?",
+  "summary": "Anaxarchus accompanied Alexander and was associated with Pyrrho. His reputation for an extraordinary independence of spirit sits uneasily beside some of the advice he is said to have given the king.",
+  "body": [
+    "A friend can make me feel better about a wrong I have done by helping me repair it. He could also persuade me that whatever I do is right."
+  ],
+  "sections": [
+    {
+      "id": "the-king-and-justice",
+      "title": "The king and justice",
+      "body": [
+        "After Alexander killed Cleitus, Anaxarchus is said to have invoked the image of Justice seated beside Zeus. In Arrian’s account it serves to reconcile the king to his own judgement. Arrian is disturbed by the possibility that relieving a man’s anguish will make him less willing to submit to correction."
+      ]
+    },
+    {
+      "id": "the-painted-scenery",
+      "title": "The painted scenery",
+      "body": [
+        "Sextus associates Anaxarchus and Monimus with a comparison between existing things and stage painting, dreams and madness. A scene can exercise great power over a spectator even when its claim to represent reality is doubtful. We have too little context to know how far Anaxarchus took this comparison."
+      ]
+    },
+    {
+      "id": "who-can-be-hurt",
+      "title": "Who can be hurt?",
+      "body": [
+        "The story of his death has him taunt a tyrant torturing him. The tyrant can reach the covering of Anaxarchus. Can he reach Anaxarchus himself? Whatever the historical value of the last words, the man whom tradition nicknamed the Happy seems a rather more convincing philosopher facing power here than consoling it at court."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Arrian, Anabasis IV.9.7–8. Compare Plutarch, Alexander 52.",
+        "Sextus Empiricus, Against the Mathematicians VII.87–88. Diogenes Laertius IX.58–60."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 72."
+      ]
+    }
+  ],
+  "status": "draft"
 }

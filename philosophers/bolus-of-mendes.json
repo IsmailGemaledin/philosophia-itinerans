@@ -1,0 +1,73 @@
+{
+  "id": "bolus-of-mendes",
+  "name": "Bolus of Mendes",
+  "fullName": "",
+  "originalName": "Βῶλος ὁ Μενδήσιος",
+  "epithet": "",
+  "aliases": [
+    "Bolos of Mendes",
+    "Bolus the Democritean",
+    "DK 78"
+  ],
+  "dates": "Hellenistic period, exact date disputed",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 78,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Hellenistic Greece",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Natural history",
+    "Wonders",
+    "Authorship"
+  ],
+  "question": "When does a collection of wonders become an investigation of nature?",
+  "summary": "Bolus of Mendes belongs to a later tradition of collecting remarkable properties of natural things. His association with the name Democritus has complicated the history of both writers.",
+  "body": [
+    "One way of becoming an extraordinarily prolific author is to have people go on writing books under your name for several centuries after your death."
+  ],
+  "sections": [
+    {
+      "id": "two-authors-and-a-title",
+      "title": "Two authors and a title",
+      "body": [
+        "The Roman agricultural writer Columella mentions Bolus in connection with a work circulating under the name of Democritus. This is unusually valuable testimony. It gives us an ancient reader who had himself noticed the problem of attribution."
+      ]
+    },
+    {
+      "id": "what-counts-as-evidence",
+      "title": "What counts as evidence?",
+      "body": [
+        "A compilation may preserve the report of a striking effect while losing the circumstances in which it was observed. Does the effect recur elsewhere? Which of the circumstances matter? These are questions one would like to put to the collector before either explaining the wonder or dismissing it.",
+        "Bolus belongs here because DK follows the reception of Democritus well into later centuries. His inclusion is a particularly good warning against dating every Presocratic before Socrates."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Columella, On Agriculture VII.5.17.",
+        "Compare the Suda entries on Bolus and the texts assembled in DK 78 and 68 B300."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 78."
+      ]
+    }
+  ],
+  "status": "draft"
+}

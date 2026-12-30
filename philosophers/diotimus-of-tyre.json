@@ -1,0 +1,71 @@
+{
+  "id": "diotimus-of-tyre",
+  "name": "Diotimus of Tyre",
+  "fullName": "",
+  "originalName": "Διότιμος ὁ Τύριος",
+  "epithet": "",
+  "aliases": [
+    "Diotimos",
+    "DK 76"
+  ],
+  "dates": "Date uncertain, Democritean tradition",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 76,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Criteria",
+    "Knowledge",
+    "Action"
+  ],
+  "question": "Should we use the same test to decide what is true and what to choose?",
+  "summary": "Diotimus distinguishes different uses of a criterion in his account of Democritus. The distinction matters whenever we try to reason from something evident to something hidden.",
+  "body": [
+    "An apple tastes sour. I want to know what makes it sour, what exactly I am looking for in asking this question, and whether I should eat the rest of it."
+  ],
+  "sections": [
+    {
+      "id": "three-tasks",
+      "title": "Three tasks",
+      "body": [
+        "In the report of Sextus, appearances provide a means of approaching what is unseen. A conception gives inquiry its starting point. Our affections, the experiences of attraction and aversion, bear on choice and avoidance. My dislike of sour apples answers one question very efficiently and does almost nothing for the chemistry."
+      ]
+    },
+    {
+      "id": "whose-distinctions",
+      "title": "Whose distinctions?",
+      "body": [
+        "Diotimus is explaining Democritus. The separation of the three tasks may tell us as much about the problems facing a later interpreter as about the vocabulary available in fifth-century Abdera."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Sextus Empiricus, Against the Mathematicians VII.140.",
+        "Clement of Alexandria, Stromata II.21.130, on Diotimus and the good."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 76."
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,31 +1,92 @@
 {
   "id": "early-pythagoreans",
-  "name": "Early Pythagoreans",
+  "name": "The Pythagorean School",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Οἱ Πυθαγόρειοι",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Early Pythagoreans",
+    "Pythagoreans",
+    "Pythagorean school",
+    "Akousmata",
+    "DK 58"
+  ],
+  "dates": "6th–4th centuries BCE and later witnesses",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
   "deathplace": "",
-  "dk": 15,
+  "dk": 58,
   "collections": [
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Number",
+    "Ethics",
+    "Music",
+    "Community"
+  ],
+  "question": "What did one have to believe, or do, to count as a Pythagorean?",
+  "summary": "The longest collective chapter in the first volume of DK brings together a catalogue of names, anonymous doctrines, rules for living, recollections of the school and the jokes of comic poets.",
+  "body": [
+    "A reader who arrives here from Aristotle might expect a lesson on number. A reader who arrives from Greek comedy is more likely to wonder what there will be for dinner."
+  ],
+  "sections": [
+    {
+      "id": "to-whom-does-aristotle-refer",
+      "title": "To whom does Aristotle refer?",
+      "body": [
+        "Aristotle often speaks of the so-called Pythagoreans. He describes investigators who found numerical relations in musical intervals and went on to recognise likenesses to numbers in the heavens, in justice and in other things. Elsewhere he records a table of opposites, beginning with limit and unlimited, odd and even.",
+        "There is a temptation to put the entire table into the mouth of Pythagoras. Even Philolaus, whose surviving words give us a much firmer purchase on limit and number, requires a separate hearing."
+      ]
+    },
+    {
+      "id": "things-heard",
+      "title": "Things heard",
+      "body": [
+        "The akousmata include answers to questions about what things are, what is best and how one ought to act. A prohibition on stirring a fire with a knife comes down to us alongside reflections on the constitution of the heavens. Is a pupil being taught what to do at the hearth or how to avoid aggravating a quarrel? The temptation to turn every rule into a symbol has a long history."
+      ]
+    },
+    {
+      "id": "the-company-one-keeps",
+      "title": "The company one keeps",
+      "body": [
+        "Aristoxenus’ reports give friendship, habits of attention and the ordering of the day a prominent place. The comic poets bring us back to food, dirt and threadbare clothes. A caricature has to be recognisable to an audience. It can tell us what made a Pythagorean conspicuous without telling us what every Pythagorean ate."
+      ]
+    },
+    {
+      "id": "how-to-read-this-chapter",
+      "title": "How to read this chapter",
+      "body": [
+        "For named early figures turn to Cercops through Parmeniscus, DK 15–20. For two very different uses of mathematical argument try Philolaus and Archytas. The collective chapter lets us ask which features of the tradition can reasonably be distributed among its members."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Metaphysics I.5, 985b–986a (DK 58 B4–5).",
+        "Iamblichus, On the Pythagorean Life 82–86 and 267. Compare DK 58 C–E on precepts, Aristoxenus and comedy."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 58, pp. 446–480.",
+        "Robin Waterfield, The First Philosophers, “Pythagoras of Croton and Fifth-century Pythagoreanism”.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 3."
+      ]
+    }
+  ],
+  "status": "draft"
 }

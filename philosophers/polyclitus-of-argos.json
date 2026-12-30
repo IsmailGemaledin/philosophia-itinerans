@@ -1,0 +1,73 @@
+{
+  "id": "polyclitus-of-argos",
+  "name": "Polyclitus of Argos",
+  "fullName": "",
+  "originalName": "Πολύκλειτος",
+  "epithet": "",
+  "aliases": [
+    "Polykleitos",
+    "Polycleitus",
+    "Canon",
+    "DK 40"
+  ],
+  "dates": "5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 40,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Beauty",
+    "Proportion",
+    "Sculpture"
+  ],
+  "question": "Could one refute a theory of beauty by showing somebody a statue?",
+  "summary": "Polyclitus wrote a Canon and made a statue associated with it. Galen appeals to the sculptor when explaining what it means for a whole to be well proportioned.",
+  "body": [
+    "Ask me how long a beautiful finger ought to be and I shall have to ask you for the hand."
+  ],
+  "sections": [
+    {
+      "id": "part-to-part",
+      "title": "Part to part",
+      "body": [
+        "Galen describes the relation of finger to finger, fingers to palm and wrist, and these in turn to forearm and upper arm. A catalogue of admirable parts would miss what explains their beauty together. Even a very fine hand can be the wrong hand for this particular body."
+      ]
+    },
+    {
+      "id": "an-argument-in-bronze",
+      "title": "An argument in bronze",
+      "body": [
+        "A statue gives the reader of a rule an opportunity to judge the result. Yet if the statue disappoints us, did the sculptor misapply the rule or have we discovered a defect in the rule itself? We lack the full text of the Canon and cannot simply read an entire system of ratios off a Roman copy."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Galen, On the Doctrines of Hippocrates and Plato V.3, on proportion and the Canon.",
+        "Pliny, Natural History XXXIV.55–56."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 40, pp. 391–393."
+      ]
+    }
+  ],
+  "status": "draft"
+}

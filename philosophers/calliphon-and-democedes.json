@@ -1,0 +1,73 @@
+{
+  "id": "calliphon-and-democedes",
+  "name": "Calliphon and Democedes",
+  "fullName": "",
+  "originalName": "Καλλιφῶν καὶ Δημοκήδης",
+  "epithet": "",
+  "aliases": [
+    "Kalliphon",
+    "Demokedes",
+    "Democedes of Croton",
+    "DK 19"
+  ],
+  "dates": "6th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 19,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Medicine",
+    "Expertise",
+    "Political power"
+  ],
+  "question": "How does a king recognise a good doctor when all his recognised doctors have failed him?",
+  "summary": "Calliphon and his son Democedes belong to the medical history of Croton. Herodotus takes the younger man from the Greek cities to the court of Darius.",
+  "body": [
+    "For a captive who wants to go home, being the only man capable of curing the king is a very mixed blessing."
+  ],
+  "sections": [
+    {
+      "id": "the-ankle-of-darius",
+      "title": "The ankle of Darius",
+      "body": [
+        "After the king injures his ankle, the physicians at court make matters worse. Democedes initially tries to conceal his skill. In Herodotus’ account a gentler treatment restores the king’s sleep and eventually his ability to walk. The success brings the doctor almost everything he could want except permission to leave."
+      ]
+    },
+    {
+      "id": "the-family-resemblance",
+      "title": "The family resemblance",
+      "body": [
+        "Herodotus names Calliphon and makes the difficulty of living with his father a motive for Democedes’ departure. Later accounts connect the family with the Pythagoreans. The story is unusually rich evidence for how a physician acquired a reputation. It tells us considerably less about the philosophical instruction available in his father’s house."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Herodotus, Histories III.125 and 129–137.",
+        "Athenaeus, Deipnosophists XII.522a. Compare the reports in DK 19.2a–c."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 19, pp. 110–112."
+      ]
+    }
+  ],
+  "status": "draft"
+}

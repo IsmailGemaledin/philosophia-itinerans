@@ -1,11 +1,15 @@
 {
   "id": "idaeus",
-  "name": "Idaeus",
+  "name": "Idaeus of Himera",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἰδαῖος ὁ Ἱμεραῖος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Idaios",
+    "Idaeus",
+    "DK 63"
+  ],
+  "dates": "Date uncertain",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,53 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Air",
+    "First principles",
+    "Doxography"
+  ],
+  "question": "How much do two philosophers share if they both call air the first principle?",
+  "summary": "Idaeus of Himera appears in a list of thinkers who gave air a fundamental place in nature.",
+  "body": [
+    "A single word would make an extraordinarily convenient history of philosophy. Thales could have water, Hippasus fire and Idaeus air. The trouble begins as soon as we ask what each of them wanted the word to explain."
+  ],
+  "sections": [
+    {
+      "id": "a-list-in-sextus",
+      "title": "A list in Sextus",
+      "body": [
+        "Sextus Empiricus places Idaeus alongside Anaximenes, Diogenes of Apollonia and Archelaus when surveying rival accounts of the principles of things. He needs examples of disagreement among philosophers. A biography of Idaeus would do little for his argument."
+      ]
+    },
+    {
+      "id": "what-belongs-to-idaeus",
+      "title": "What belongs to Idaeus?",
+      "body": [
+        "Anaximenes has a theory of rarefaction and condensation. Diogenes has an argument about intelligence. Neither account can be assigned to Idaeus merely because the same noun appears in a list. His short chapter is one of the best reasons to read the longer ones with care."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Sextus Empiricus, Against the Mathematicians IX.360 (Against the Physicists I.360)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 63."
+      ]
+    }
+  ],
+  "status": "draft"
 }

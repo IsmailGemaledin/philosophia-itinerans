@@ -1,0 +1,75 @@
+{
+  "id": "orpheus",
+  "name": "Orpheus",
+  "fullName": "",
+  "originalName": "Ὀρφεύς",
+  "epithet": "",
+  "aliases": [
+    "Orphic poetry",
+    "Orphism",
+    "DK 1"
+  ],
+  "dates": "Legendary singer, texts of several periods",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 1,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Cosmogony",
+    "Soul",
+    "Ritual"
+  ],
+  "question": "Who speaks when a poem begins in the name of Orpheus?",
+  "summary": "The Greeks attributed to Orpheus songs about the birth of the gods, the fate of the soul and the rites by which human beings might improve that fate.",
+  "body": [
+    "I should like to begin our history of philosophy with a reader. He has before him a poem about Zeus and has evidently decided that whoever wrote it knew a good deal more about nature than one would gather on a first reading."
+  ],
+  "sections": [
+    {
+      "id": "the-reader-at-derveni",
+      "title": "The reader at Derveni",
+      "body": [
+        "The papyrus found at Derveni preserves portions of this extraordinary commentary. Its author quotes verses about divine succession and asks what Orpheus could have meant by his choice of words. Air, intelligence and the sun enter the discussion. Even the names of gods require interpretation.",
+        "Suppose that Zeus was born and that Zeus was there all along. We have a contradiction if the two occurrences of the name have exactly the same force. But what if something that already existed acquired a new name in a new account of its activity? One can see what philosophical work a commentator might find in a genealogy."
+      ]
+    },
+    {
+      "id": "whose-theology",
+      "title": "Whose theology?",
+      "body": [
+        "Plato also knew books offered under the names of Orpheus and Musaeus by people promising ritual release from wrongdoing. His satirical portrait of the sellers in the Republic tells us something about the circulation of such books. It hardly entitles us to make the Derveni commentator answer for their sales pitch.",
+        "A considerable interval separates some of our witnesses. The discovery at Derveni came after the edition used here. It allows us to watch an ancient interpreter at work where a collection of detached quotations might suggest a single, settled theology."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Derveni Papyrus, columns VII and XIII–XXVI.",
+        "Plato, Republic II, 364b–365a. Compare Cratylus 400c on the body and the soul."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 1, pp. 1–19.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 15."
+      ]
+    }
+  ],
+  "status": "draft"
+}

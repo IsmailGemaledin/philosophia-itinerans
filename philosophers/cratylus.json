@@ -2,10 +2,13 @@
   "id": "cratylus",
   "name": "Cratylus",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Κρατύλος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Kratylos",
+    "DK 65"
+  ],
+  "dates": "Late 5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,63 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Flux",
+    "Language",
+    "Names",
+    "Plato"
+  ],
+  "question": "If everything changes while I speak, what will my sentence be about by the time I finish it?",
+  "summary": "Cratylus appears in Plato as an advocate of the natural correctness of names and in Aristotle as a champion of radical change.",
+  "body": [
+    "Some philosophers have had the misfortune of being remembered for one sentence. Cratylus is remembered for moving a finger."
+  ],
+  "sections": [
+    {
+      "id": "the-wrong-name",
+      "title": "The wrong name",
+      "body": [
+        "Plato’s Socrates imagines greeting Cratylus with the name and parentage of Hermogenes. Cratylus resists the suggestion that the speaker has said something false. Perhaps he has merely made a noise. If a name must, by its nature, disclose the thing named, it becomes surprisingly difficult to explain the ordinary experience of getting somebody’s name wrong."
+      ]
+    },
+    {
+      "id": "once-into-the-river",
+      "title": "Once into the river",
+      "body": [
+        "Aristotle tells us that Cratylus took issue with the saying that one cannot step twice into the same river. Even once was too much. A single step takes time. If identity requires the absence of all change, the difficulty arises before the first crossing is complete.",
+        "The very condition about identity is worth challenging. A river whose waters never went anywhere would be an unusual river."
+      ]
+    },
+    {
+      "id": "platos-inheritance",
+      "title": "Plato’s inheritance",
+      "body": [
+        "Aristotle links the young Plato’s acquaintance with Cratylus to his doubts about knowledge of sensible things. The dialogue ends with a question about whether knowledge could survive the incessant change of knowledge itself. It is an excellent place to begin thinking about the Forms."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Cratylus 383a–b, 429b–430a and 439b–440e.",
+        "Aristotle, Metaphysics I.6, 987a29 ff., and IV.5, 1010a7 ff."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 65."
+      ]
+    }
+  ],
+  "status": "draft"
 }

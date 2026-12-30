@@ -2,10 +2,15 @@
   "id": "critias",
   "name": "Critias",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Κριτίας",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Kritias",
+    "Sisyphus",
+    "Thirty Tyrants",
+    "DK 88"
+  ],
+  "dates": "c. 460–403 BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +20,64 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Religion",
+    "Law",
+    "Tyranny",
+    "Drama"
+  ],
+  "question": "Who will police the thoughts of a man who has learned to evade every human witness?",
+  "summary": "Critias was a poet, an associate of Socrates and one of the Thirty who ruled Athens after its defeat. A speech attributed to him in antiquity gives a startling account of the invention of religious belief.",
+  "body": [
+    "Antiphon has left us alone in a room in which we can break the law unobserved. The speaker in the Sisyphus fragment proposes to put somebody else in the room."
+  ],
+  "sections": [
+    {
+      "id": "the-second-invention",
+      "title": "The second invention",
+      "body": [
+        "Human beings once lived by force. Laws introduced penalties for open wrongdoing. Secret crimes remained possible, so a clever man devised a divine observer who could hear, see and even know what somebody privately intended. The heavens, already a source of terror and wonder, provided a most convincing address for such a being.",
+        "The speaker’s inventor understands something subtle about deterrence. A policeman who actually sees everything would be enormously expensive. A population convinced that somebody sees everything might largely police itself."
+      ]
+    },
+    {
+      "id": "who-is-speaking",
+      "title": "Who is speaking?",
+      "body": [
+        "Sextus assigns the verses to Critias. Another tradition connects the passage with Euripides. Even a secure attribution would leave us with the difference between an argument delivered by a dramatic character and the considered theology of the playwright. The frequent description of Critias as the author of an atheist manifesto passes rather quickly over both difficulties."
+      ]
+    },
+    {
+      "id": "a-ruler-under-scrutiny",
+      "title": "A ruler under scrutiny",
+      "body": [
+        "Xenophon’s account of the confrontation between Critias and Theramenes shows the terrifying uses to which a small governing group could put legal procedures. It is worth reading alongside the drama. One should resist the satisfaction of making the historical Critias act out the argument of a fragment whose authorship remains disputed."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Sextus Empiricus, Against the Mathematicians IX.54 (DK 88 B25). Compare Aëtius I.7.2 on Euripides.",
+        "Xenophon, Hellenica II.3.15–56 and II.4.19."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 88.",
+        "Robin Waterfield, The First Philosophers, “Anonymous and Miscellaneous Texts, F1”."
+      ]
+    }
+  ],
+  "status": "draft"
 }

@@ -1,11 +1,15 @@
 {
   "id": "ecphantus",
-  "name": "Ecphantus",
+  "name": "Ecphantus of Syracuse",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἔκφαντος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Ekphantos",
+    "Ecphantus",
+    "DK 51"
+  ],
+  "dates": "Probably 4th century BCE, uncertain",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,54 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Atoms",
+    "Providence",
+    "Rotation"
+  ],
+  "question": "If we grant the atomist his atoms, have we also granted him his explanation of the world?",
+  "summary": "Ecphantus is credited with indivisible bodies, a rotating earth and a directing intelligence. The combination unsettles some familiar divisions between Greek schools.",
+  "body": [
+    "When somebody tells me that a house consists of bricks I seldom take him to have expressed an opinion about the existence of the architect."
+  ],
+  "sections": [
+    {
+      "id": "bodies-and-their-motion",
+      "title": "Bodies and their motion",
+      "body": [
+        "The Refutation of All Heresies reports bodies differing in size, shape and power. The source of their movement is described as a divine power called mind or soul. Another witness reads this as a way of giving bodies to the units of Pythagorean arithmetic. That intriguing description already involves interpretation."
+      ]
+    },
+    {
+      "id": "a-turn-in-place",
+      "title": "A turn in place",
+      "body": [
+        "The earth remains at the centre and turns from west to east. To move, in this case, need involve no journey from one part of the cosmos to another. The reports are brief and late enough that even the identity of the figure behind them remains uncertain."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Refutation of All Heresies I.15 (DK 51.1).",
+        "Aëtius I.3.19, II.3.3 and III.13.3."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 51, pp. 442."
+      ]
+    }
+  ],
+  "status": "draft"
 }

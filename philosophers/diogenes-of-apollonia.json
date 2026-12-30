@@ -2,10 +2,13 @@
   "id": "diogenes-of-apollonia",
   "name": "Diogenes of Apollonia",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Διογένης ὁ Ἀπολλωνιάτης",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Diogenes Apolloniates",
+    "DK 64"
+  ],
+  "dates": "Active in the later 5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,73 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Air",
+    "Intelligence",
+    "Monism",
+    "Teleology"
+  ],
+  "question": "What must two things have in common for either to act upon the other?",
+  "summary": "Diogenes argues from interaction to the unity of nature and from the measured order of the world to intelligence. He identifies the intelligent principle with the air we breathe.",
+  "body": [
+    "Pour a little water on a plant. A few weeks later you may have a pear. Diogenes would like to know how anything as unlike a pear as water or earth could possibly have contributed to it."
+  ],
+  "sections": [
+    {
+      "id": "an-argument-for-one-nature",
+      "title": "An argument for one nature",
+      "body": [
+        "Fragment B2 asks us to imagine earth, water, air and fire as utterly different in their own natures. How could they mix, nourish one another or do one another harm? Growth and interaction suggest that what appears in different forms is fundamentally the same.",
+        "A critic might grant that things need something in common to interact while denying that they have to be one and the same stuff. Two interlocutors need a common language. They need hardly agree about everything else. How much work is the word “utterly” doing in the argument?"
+      ]
+    },
+    {
+      "id": "from-order-to-intelligence",
+      "title": "From order to intelligence",
+      "body": [
+        "Diogenes next points to the distribution of winter and summer, night and day, winds and rains. The fact to be explained is the measure observed in their distribution. In his judgement things have been arranged as well as possible. The argument for intelligence depends on that judgement of goodness as well as on regularity."
+      ]
+    },
+    {
+      "id": "why-air",
+      "title": "Why air?",
+      "body": [
+        "Animals breathe. When breath departs, life and thought depart with it. The material available everywhere thus has an intimate connection with the particular intelligence we know best. Diogenes calls it divine and allows for differences of heat, moisture and movement to explain why it manifests itself differently in different beings.",
+        "Breathlessness can certainly prevent me from thinking. Whether this establishes that the air does the thinking is a question I leave to the reader."
+      ]
+    },
+    {
+      "id": "a-successor-to-anaxagoras",
+      "title": "A successor to Anaxagoras",
+      "body": [
+        "For Anaxagoras, Mind has to remain unmixed to exercise its power. In Diogenes the power to direct everything belongs to what everything already shares. A small change in our understanding of the relation between intelligence and matter has given us two remarkably different cosmologies."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes of Apollonia, DK 64 B1–5, especially Simplicius, Commentary on the Physics 151.28–153.17.",
+        "Theophrastus, On the Senses 39–45. Compare Anaxagoras, DK 59 B12."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 64.",
+        "Robin Waterfield, The First Philosophers, “Diogenes of Apollonia”.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 13."
+      ]
+    }
+  ],
+  "status": "draft"
 }

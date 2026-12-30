@@ -1,0 +1,71 @@
+{
+  "id": "theodorus-of-cyrene",
+  "name": "Theodorus of Cyrene",
+  "fullName": "",
+  "originalName": "Θεόδωρος ὁ Κυρηναῖος",
+  "epithet": "",
+  "aliases": [
+    "Theodoros of Cyrene",
+    "DK 43"
+  ],
+  "dates": "Late 5th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 43,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Geometry",
+    "Incommensurability",
+    "Knowledge"
+  ],
+  "question": "Why did Theodorus stop at seventeen?",
+  "summary": "Plato gives us a glimpse of a geometry lesson in which Theodorus treats a succession of incommensurable lengths. His pupils decide that they would like a general account.",
+  "body": [
+    "Imagine a square of area three square feet. Its side has a perfectly definite length. No fraction of a foot, however carefully chosen, expresses that length exactly."
+  ],
+  "sections": [
+    {
+      "id": "one-diagram-after-another",
+      "title": "One diagram after another",
+      "body": [
+        "In the Theaetetus the young mathematician recalls his teacher proceeding case by case from three and five as far as seventeen. The text does not preserve the demonstrations. Attempts to reconstruct them often depend on whether seventeen was the last success or the first difficulty."
+      ]
+    },
+    {
+      "id": "the-pupils-contribution",
+      "title": "The pupils’ contribution",
+      "body": [
+        "Theaetetus and his companion distinguish whole numbers representable as squares from the rest. They then classify the corresponding lengths. Socrates would like his young friend to do something analogous for knowledge. A list of sciences, however long, leaves us asking what makes each one knowledge."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Theaetetus 145c–148d.",
+        "Xenophon, Memorabilia IV.2.10."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 43, pp. 397–398."
+      ]
+    }
+  ],
+  "status": "draft"
+}

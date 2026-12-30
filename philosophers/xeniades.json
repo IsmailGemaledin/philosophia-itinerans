@@ -1,11 +1,14 @@
 {
   "id": "xeniades",
-  "name": "Xeniades",
+  "name": "Xeniades of Corinth",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ξενιάδης ὁ Κορίνθιος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Xeniades",
+    "DK 81"
+  ],
+  "dates": "Probably 5th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,54 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Truth",
+    "Falsehood",
+    "Appearance"
+  ],
+  "question": "Could every opinion be false?",
+  "summary": "Sextus Empiricus places Xeniades at the opposite extreme from an advocate of the truth of every appearance. The two extremes face an unexpectedly similar objection.",
+  "body": [
+    "I have formed an opinion about the opinions of mankind. With a little luck I shall remember to include my own."
+  ],
+  "sections": [
+    {
+      "id": "the-report",
+      "title": "The report",
+      "body": [
+        "Sextus says that Xeniades, whom Democritus mentioned, held every impression and opinion to be false. He also attributes to him the coming of things from what is not and their passing into what is not. We lack the argument that might have connected these claims."
+      ]
+    },
+    {
+      "id": "the-opinion-about-opinions",
+      "title": "The opinion about opinions",
+      "body": [
+        "Suppose that every opinion is false. If this is itself an opinion, it shares the fate of all the others. Now reverse the thesis. If every opinion is true, the opinion that at least one opinion is false must also be true. The difficulties are mirror images.",
+        "Sextus has excellent reasons of his own for arranging his predecessors in pairs. We should be careful about treating the resulting debate as a conversation that actually took place in Corinth."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Sextus Empiricus, Against the Mathematicians VII.53 and VII.388–389."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 81."
+      ]
+    }
+  ],
+  "status": "draft"
 }

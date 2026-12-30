@@ -1,0 +1,72 @@
+{
+  "id": "theagenes-of-rhegium",
+  "name": "Theagenes of Rhegium",
+  "fullName": "",
+  "originalName": "Θεαγένης ὁ Ῥηγῖνος",
+  "epithet": "",
+  "aliases": [
+    "Theagenes of Rhegion",
+    "DK 8"
+  ],
+  "dates": "Late 6th century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 8,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek traditions",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Allegory",
+    "Homer",
+    "Theology"
+  ],
+  "question": "When two gods fight in Homer, what exactly is fighting?",
+  "summary": "Theagenes is an early name in the history of allegorical readings of Homer. An ancient defence of the poet takes us from divine quarrels to opposed powers in nature.",
+  "body": [
+    "A river fights a god of fire in the Iliad. Why should a reader who objects to quarrels among gods find this particular quarrel rather convenient?"
+  ],
+  "sections": [
+    {
+      "id": "in-defence-of-a-poet",
+      "title": "In defence of a poet",
+      "body": [
+        "A scholium on Iliad XX traces a kind of defence to Theagenes. Heat and cold, dryness and moisture can oppose each other without scandal. The names of gods can also serve for dispositions of the soul. Athena might then stand for intelligence.",
+        "The report describes a method with a history. It would be rash to credit its earliest named practitioner with every equivalence in the list."
+      ]
+    },
+    {
+      "id": "what-has-the-interpreter-proved",
+      "title": "What has the interpreter proved?",
+      "body": [
+        "That fire evaporates water is easy enough to grant. That Homer intended to teach us this is quite another matter. An interpretation may rescue a poet from an accusation of impiety at the cost of making his poetry an unnecessarily elaborate way of saying something ordinary."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Scholium on Homer, Iliad XX.67 (DK 8.2). Compare the battle in Iliad XXI.328–382.",
+        "Tatian, Address to the Greeks 31, on the date."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 8, pp. 51–52."
+      ]
+    }
+  ],
+  "status": "draft"
+}

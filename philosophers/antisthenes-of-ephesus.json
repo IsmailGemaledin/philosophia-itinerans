@@ -1,11 +1,15 @@
 {
   "id": "antisthenes-of-ephesus",
-  "name": "Antisthenes of Ephesus",
+  "name": "Antisthenes the Heraclitean",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Ἀντισθένης ὁ Ἡρακλείτειος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Antisthenes of Ephesus (identification uncertain)",
+    "Antisthenes the commentator",
+    "DK 66"
+  ],
+  "dates": "Date uncertain",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,53 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Heraclitus",
+    "Commentary",
+    "Attribution"
+  ],
+  "question": "Did a reader of Heraclitus have to be a Heraclitean?",
+  "summary": "The name Antisthenes appears both in a list of namesakes and in a list of interpreters of Heraclitus. The identification of the men in these lists is uncertain.",
+  "body": [
+    "The best-known Antisthenes was a companion of Socrates. He has a separate entry in this library."
+  ],
+  "sections": [
+    {
+      "id": "a-difficulty-with-the-names",
+      "title": "A difficulty with the names",
+      "body": [
+        "At the end of his life of the Socratic, Diogenes Laertius distinguishes a Heraclitean, an Ephesian and a historian from Rhodes. In his life of Heraclitus he includes an Antisthenes among the commentators. The temptation to turn a Heraclitean and an Ephesian into one man is understandable. Heraclitus himself came from Ephesus."
+      ]
+    },
+    {
+      "id": "what-the-evidence-permits",
+      "title": "What the evidence permits",
+      "body": [
+        "The affiliation is the safer heading for this chapter. Even if the commentator and the Heraclitean were identical, we possess no continuous interpretation by him from which to reconstruct a position on fire, change or the logos. The list does tell us how early Greek philosophy became an object of sustained interpretation."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives VI.19 and IX.15. Compare the juxtaposition of these notices in DK 66."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 66."
+      ]
+    }
+  ],
+  "status": "draft"
 }

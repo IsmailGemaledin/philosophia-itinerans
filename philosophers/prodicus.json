@@ -1,11 +1,15 @@
 {
   "id": "prodicus",
-  "name": "Prodicus",
+  "name": "Prodicus of Ceos",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Πρόδικος ὁ Κεῖος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Prodikos",
+    "Prodicus of Keos",
+    "DK 84"
+  ],
+  "dates": "Later 5th–early 4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,66 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Language",
+    "Virtue",
+    "Religion",
+    "Choice"
+  ],
+  "question": "Can a distinction between two nearly synonymous words change a moral decision?",
+  "summary": "Prodicus taught the careful use of words, told a celebrated story about the choice of Heracles and offered an explanation of how useful things came to receive divine honours.",
+  "body": [
+    "I ought to listen to two disputants impartially. Am I obliged to agree with them equally? A distinction that sounded rather tedious a moment ago has suddenly become indispensable."
+  ],
+  "sections": [
+    {
+      "id": "the-price-of-a-word",
+      "title": "The price of a word",
+      "body": [
+        "In Plato’s Protagoras the discussion threatens to break down. Prodicus intervenes with a series of distinctions, among them the one with which we began. Plato clearly enjoys the performance. Yet equal consideration followed by unequal assent is an excellent description of what we hope a judge will give us.",
+        "The Socrates of the Cratylus blames his limited expertise on having attended only the inexpensive lecture. We ought to be grateful that the cheaper course left him with so many questions."
+      ]
+    },
+    {
+      "id": "what-does-virtue-promise",
+      "title": "What does Virtue promise?",
+      "body": [
+        "In Xenophon’s recollection of the speech of Prodicus, the young Heracles encounters two women offering rival lives. One promises easy access to pleasure. The other insists on the labour required for friendship, public esteem and bodily excellence.",
+        "It would spoil the argument to say simply that Heracles must choose between virtue and pleasure. Virtue has a good deal to say about which man will enjoy his food, his sleep and the company of his friends. The disagreement concerns what makes a pleasure worth having and what sort of life makes it possible."
+      ]
+    },
+    {
+      "id": "the-gods-of-useful-things",
+      "title": "The gods of useful things",
+      "body": [
+        "Sextus reports that people honoured as divine what sustained their lives. The Nile, grain and wine suggest the force of the idea. Explaining how gratitude might produce worship leaves a further question. Does this history exhaust what there is to say about the objects of worship?"
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Plato, Protagoras 337a–c and Cratylus 384b–c.",
+        "Xenophon, Memorabilia II.1.21–34 (DK 84 B2). Sextus Empiricus, Against the Mathematicians IX.18 (B5)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 84.",
+        "Robin Waterfield, The First Philosophers, “Prodicus of Ceos”.",
+        "Patricia Curd, ed., A Presocratics Reader, 2nd ed., section 14.3."
+      ]
+    }
+  ],
+  "status": "draft"
 }

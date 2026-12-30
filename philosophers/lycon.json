@@ -1,0 +1,74 @@
+{
+  "id": "lycon",
+  "name": "Lycon",
+  "fullName": "",
+  "originalName": "Λύκων",
+  "epithet": "",
+  "aliases": [
+    "Lykon",
+    "Lycus",
+    "Lykos",
+    "Lycon of Iasus",
+    "DK 57"
+  ],
+  "dates": "Date and identification uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 57,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Diet",
+    "Biography",
+    "Pythagoreanism"
+  ],
+  "question": "How many men have we just called Lycon?",
+  "summary": "Several reports collected under Lycon concern Pythagorean ways of life. The different names and places attached to them make a single biography hazardous.",
+  "body": [
+    "The historian who finds a second ancient witness with the same name must resist the temptation to give the first man twice as interesting a life."
+  ],
+  "sections": [
+    {
+      "id": "a-writer-on-diet",
+      "title": "A writer on diet",
+      "body": [
+        "Athenaeus cites Lycon of Iasus for the moderation of Pythagoras’ diet. Elsewhere a Pythagorean whose name appears as Lycus is invoked on a particular variety of lettuce. Iamblichus lists a Lycon among the Tarentines. The manuscripts and the geography give us reasons for caution."
+      ]
+    },
+    {
+      "id": "the-philosopher-at-dinner",
+      "title": "The philosopher at dinner",
+      "body": [
+        "Why preserve the menu at all? For a school that made the regulation of appetite part of education, the dinner table was a place to look for evidence of philosophical consistency. It was also an excellent place for a hostile biographer to look for hypocrisy."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Athenaeus, Deipnosophists II.69e and X.418e.",
+        "Iamblichus, On the Pythagorean Life 267. Compare Aristocles in Eusebius, Preparation for the Gospel XV.2.8."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 57, pp. 445–446."
+      ]
+    }
+  ],
+  "status": "draft"
+}

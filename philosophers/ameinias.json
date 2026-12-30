@@ -1,0 +1,71 @@
+{
+  "id": "ameinias",
+  "name": "Ameinias",
+  "fullName": "",
+  "originalName": "Ἀμεινίας",
+  "epithet": "",
+  "aliases": [
+    "Ameinias the Pythagorean",
+    "Aminias",
+    "DK 27"
+  ],
+  "dates": "Late 6th or early 5th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 27,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Contemplation",
+    "Education",
+    "Parmenides"
+  ],
+  "question": "What did Parmenides owe a teacher whose doctrines we do not know?",
+  "summary": "Ameinias is remembered as a Pythagorean who persuaded Parmenides to take up a life of quiet.",
+  "body": [
+    "Diogenes Laertius makes a distinction that should interest anybody who has had more than one teacher. He distinguishes a man whom Parmenides heard from a man whom he followed."
+  ],
+  "sections": [
+    {
+      "id": "a-quiet-life",
+      "title": "A quiet life",
+      "body": [
+        "The first is Xenophanes. The second, according to a tradition associated with Sotion, is Ameinias, a poor man of excellent character. Parmenides is said to have built a shrine in his honour after his death. The word used for the life to which Ameinias directed him is hēsychia, quiet or tranquillity."
+      ]
+    },
+    {
+      "id": "what-a-teacher-can-give",
+      "title": "What a teacher can give",
+      "body": [
+        "Even if the story is true in every detail, we still lack a single argument for deriving the philosophy of the poem from Ameinias. A teacher might change everything about the circumstances in which one thinks without supplying a single conclusion."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives IX.21 (DK 27 and 28 A1)."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 27, pp. 217."
+      ]
+    }
+  ],
+  "status": "draft"
+}

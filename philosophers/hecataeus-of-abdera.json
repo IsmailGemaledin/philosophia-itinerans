@@ -1,0 +1,72 @@
+{
+  "id": "hecataeus-of-abdera",
+  "name": "Hecataeus of Abdera",
+  "fullName": "",
+  "originalName": "Ἑκαταῖος ὁ Ἀβδηρίτης",
+  "epithet": "",
+  "aliases": [
+    "Hekataios",
+    "Hecataeus of Teos",
+    "DK 73"
+  ],
+  "dates": "Late 4th–early 3rd century BCE",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 73,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Ethnography",
+    "Self-sufficiency",
+    "Egypt"
+  ],
+  "question": "Why should a philosopher be interested in the customs of a distant island?",
+  "summary": "Hecataeus wrote about Egypt and the Hyperboreans. Ancient accounts also connect him with Pyrrho and with the ideal of self-sufficiency.",
+  "body": [
+    "If I wish to discover which of the arrangements of my city are necessary, a description of a city conducted on entirely different principles might be of considerable assistance."
+  ],
+  "sections": [
+    {
+      "id": "beyond-the-north-wind",
+      "title": "Beyond the north wind",
+      "body": [
+        "Diodorus names Hecataeus among the writers on the Hyperboreans. An island, a remarkably generous climate, a temple and an extraordinary devotion to Apollo appear in the account. A society organised around worship and music invites comparison with the cities of the reader. Diodorus is drawing on more than one authority."
+      ]
+    },
+    {
+      "id": "egypt-and-the-good-life",
+      "title": "Egypt and the good life",
+      "body": [
+        "Hecataeus is also an important witness to Greek interest in Egyptian institutions. Assigning particular stretches of later histories to his lost work remains difficult. Clement’s separate report that he took self-sufficiency as the end of life makes an attractive starting point for reading these descriptions. It hardly settles what every custom was meant to illustrate."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diodorus Siculus, Library II.47. Diogenes Laertius IX.69.",
+        "Clement of Alexandria, Stromata II.21.130. Compare the ancient reports on Egypt in DK 73."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 73."
+      ]
+    }
+  ],
+  "status": "draft"
+}

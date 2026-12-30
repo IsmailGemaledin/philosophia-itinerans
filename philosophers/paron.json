@@ -1,0 +1,71 @@
+{
+  "id": "paron",
+  "name": "Paron",
+  "fullName": "",
+  "originalName": "Πάρων",
+  "epithet": "",
+  "aliases": [
+    "Paron the Pythagorean",
+    "DK 26"
+  ],
+  "dates": "Date uncertain, before Aristotle",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 26,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Time",
+    "Memory",
+    "Causation"
+  ],
+  "question": "If time teaches us everything, who taught us to forget?",
+  "summary": "Paron the Pythagorean owes his place here to a very short and very good objection to a proverb.",
+  "body": [
+    "We call time wise because we learn in time. Paron remarks that we also forget in it. By the same reasoning time must be exceptionally stupid."
+  ],
+  "sections": [
+    {
+      "id": "aristotle-takes-the-joke-seriously",
+      "title": "Aristotle takes the joke seriously",
+      "body": [
+        "In the Physics Aristotle thinks Paron has the better of the argument. Left to themselves, many things deteriorate. Learning ordinarily requires somebody to do something. A book may crumble on my shelf for a hundred years without my acquiring the slightest acquaintance with its contents."
+      ]
+    },
+    {
+      "id": "in-time-and-by-time",
+      "title": "In time and by time",
+      "body": [
+        "Both learning and forgetting take time. Neither fact by itself tells us what brought the change about. A great deal of philosophy can turn on the difference between two prepositions."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Physics IV.13, 222b16–27.",
+        "Simplicius, Commentary on the Physics 683.24, on the related anecdote about Simonides."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 26, pp. 217."
+      ]
+    }
+  ],
+  "status": "draft"
+}

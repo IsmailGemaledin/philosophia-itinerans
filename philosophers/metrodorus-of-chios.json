@@ -2,10 +2,13 @@
   "id": "metrodorus-of-chios",
   "name": "Metrodorus of Chios",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Μητρόδωρος ὁ Χῖος",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Metrodoros of Chios",
+    "DK 70"
+  ],
+  "dates": "4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +18,62 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Knowledge",
+    "Scepticism",
+    "Atomism",
+    "Worlds"
+  ],
+  "question": "Do we know that we know nothing?",
+  "summary": "Metrodorus begins a work on nature by casting doubt even on our knowledge of our own ignorance. He also belongs to the ancient tradition of atomist cosmology.",
+  "body": [
+    "A man who assures us that nobody knows anything seems remarkably confident about at least one thing. Metrodorus has evidently anticipated the objection."
+  ],
+  "sections": [
+    {
+      "id": "the-first-sentence",
+      "title": "The first sentence",
+      "body": [
+        "Cicero and Eusebius preserve versions of an opening that extends uncertainty to the question whether we know anything at all. The second step matters. If I cannot establish the limits of knowledge, even a universal declaration of ignorance exceeds my authority."
+      ]
+    },
+    {
+      "id": "a-single-ear-of-corn",
+      "title": "A single ear of corn",
+      "body": [
+        "Another report compares a solitary world in the infinite with a single ear growing in an immense field. Why should causes capable of producing a world operate only here? An infinity of room by itself guarantees very little. The argument needs some expectation about how widely the productive causes are distributed."
+      ]
+    },
+    {
+      "id": "why-write-a-physics",
+      "title": "Why write a physics?",
+      "body": [
+        "Perhaps the claims were offered as conjectures. Perhaps the opening presented a difficulty the book intended to resolve. Our possession of the opening without the intervening argument makes the choice unusually delicate."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Cicero, Academica II.73, and Eusebius, Preparation for the Gospel XIV.19.8 (DK 70 B1).",
+        "Aëtius I.5.4, on the plurality of worlds."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 70."
+      ]
+    }
+  ],
+  "status": "draft"
 }

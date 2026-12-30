@@ -1,0 +1,78 @@
+{
+  "id": "diocles-echecrates-polymnastus-phanton-and-arion",
+  "name": "Diocles, Echecrates, Polymnastus, Phanton and Arion",
+  "fullName": "",
+  "originalName": "Διοκλῆς, Ἐχεκράτης, Πολύμναστος, Φάντων, Ἀρίων",
+  "epithet": "",
+  "aliases": [
+    "Diocles",
+    "Echecrates of Phlius",
+    "Polymnastus",
+    "Phanton",
+    "Arion",
+    "Echekrates",
+    "Polymnastos",
+    "DK 53"
+  ],
+  "dates": "Classical period, individual dates uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 53,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Pythagoreanism",
+    "Soul",
+    "Testimony"
+  ],
+  "question": "Why does Plato interrupt the last conversation of Socrates to tell us how a listener in another city reacted?",
+  "summary": "DK groups several names from the later Pythagorean tradition. Echecrates comes alive as the man who asks Phaedo to tell him about the death of Socrates.",
+  "body": [
+    "The first question of the Phaedo is a historian’s question. Was Phaedo there himself, or did he hear the story from somebody else?"
+  ],
+  "sections": [
+    {
+      "id": "listeners-at-phlius",
+      "title": "Listeners at Phlius",
+      "body": [
+        "Diocles, Echecrates, Polymnastus and Phanton occur together in the tradition about the Pythagoreans of Phlius. Cicero also names an Arion of Locri in connection with Plato’s Italian studies. The reports give no warrant for making the five men authors of a common doctrine."
+      ]
+    },
+    {
+      "id": "an-interrupted-conversation",
+      "title": "An interrupted conversation",
+      "body": [
+        "When Simmias compares the soul to the harmony of an instrument, the narrative returns to Echecrates. He confesses how persuasive he finds this view. A broken instrument may outlast its tuning. If the analogy holds, we have an excellent reason to fear that the body could outlast the soul.",
+        "The reader who has just been convinced by Simmias now has a representative in the dialogue, some distance away from Socrates and quite unable to ask him a question directly."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius VIII.46. Iamblichus, On the Pythagorean Life 251 and 267.",
+        "Plato, Phaedo 57a–b and 88c–89a. Cicero, On Ends V.87."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 53, pp. 443."
+      ]
+    }
+  ],
+  "status": "draft"
+}

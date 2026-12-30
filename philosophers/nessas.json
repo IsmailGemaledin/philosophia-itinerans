@@ -1,0 +1,73 @@
+{
+  "id": "nessas",
+  "name": "Nessas",
+  "fullName": "",
+  "originalName": "Νεσσᾶς",
+  "epithet": "",
+  "aliases": [
+    "Nessus",
+    "Nesas",
+    "Nessas of Chios",
+    "DK 69"
+  ],
+  "dates": "Probably 4th century BCE, uncertain",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 69,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Atomism",
+    "Succession",
+    "Testimony"
+  ],
+  "question": "What difference does one more teacher make to the history of atomism?",
+  "summary": "Nessas stands between Democritus and Metrodorus of Chios in one account of the transmission of philosophy. Other accounts dispense with the intermediary.",
+  "body": [
+    "Draw a line between two philosophers and you have made a claim. It is worth writing over the line exactly what you think the claim is."
+  ],
+  "sections": [
+    {
+      "id": "who-heard-whom",
+      "title": "Who heard whom?",
+      "body": [
+        "Diogenes Laertius reports that Metrodorus heard Nessas, while others made him a pupil of Democritus himself. An alternative sequence preserved by Eusebius also gives Nessas a place. Even the form of his name varies in transmission."
+      ]
+    },
+    {
+      "id": "how-much-travels-down-a-line",
+      "title": "How much travels down a line?",
+      "body": [
+        "The two reports can differ about personal acquaintance while agreeing that Metrodorus belongs in the intellectual company of Democritus. Neither supplies a distinctive teaching of Nessas. One can have a place in the history of instruction without leaving a recoverable philosophical system."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Diogenes Laertius, Lives IX.58.",
+        "Eusebius, Preparation for the Gospel XIV.17.10."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 69."
+      ]
+    }
+  ],
+  "status": "draft"
+}

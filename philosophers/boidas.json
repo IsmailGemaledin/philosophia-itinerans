@@ -1,0 +1,69 @@
+{
+  "id": "boidas",
+  "name": "Boidas",
+  "fullName": "",
+  "originalName": "Βοΐδας",
+  "epithet": "",
+  "aliases": [
+    "Boïdas",
+    "DK 34"
+  ],
+  "dates": "Date unknown",
+  "birthYear": null,
+  "deathYear": null,
+  "birthplace": "",
+  "deathplace": "",
+  "dk": 34,
+  "collections": [
+    "graeca"
+  ],
+  "schools": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
+  "teachers": [],
+  "students": [],
+  "influences": [],
+  "influenced": [],
+  "subjects": [
+    "Satire",
+    "Philosophical biography"
+  ],
+  "question": "Can we recover a philosopher from the report that somebody made fun of him?",
+  "summary": "Boidas is named in a scholium on Aristophanes. Its author is interested in what ridicule could cost a poet.",
+  "body": [
+    "For once the difficulty is quite the reverse of the one we face with Socrates. We have the report of a satire and virtually no idea what its target thought."
+  ],
+  "sections": [
+    {
+      "id": "a-note-on-the-clouds",
+      "title": "A note on the Clouds",
+      "body": [
+        "The commentator claims that Diphilus devoted a whole composition to attacking Boidas and describes a humiliating retaliation. The point of the example is to explain the dangers of lampooning philosophers. The note then turns to Eupolis and Socrates."
+      ]
+    },
+    {
+      "id": "a-necessary-silence",
+      "title": "A necessary silence",
+      "body": [
+        "The commentator’s story gives us neither a quotation from Boidas nor a title of a work by him. Even his date is difficult to establish. Placing him beside Xuthus and Thrasyalces in a modern edition gives us no reason to make the three men contemporaries or colleagues."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Scholium on Aristophanes, Clouds 96, with the editorial note in DK I, p. 376."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. I, no. 34, pp. 376."
+      ]
+    }
+  ],
+  "status": "draft"
+}

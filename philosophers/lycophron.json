@@ -2,10 +2,14 @@
   "id": "lycophron",
   "name": "Lycophron",
   "fullName": "",
-  "originalName": "",
+  "originalName": "Λυκόφρων",
   "epithet": "",
-  "aliases": [],
-  "dates": "Dates to be added",
+  "aliases": [
+    "Lykophron",
+    "Lycophron the sophist",
+    "DK 83"
+  ],
+  "dates": "Late 5th or early 4th century BCE",
   "birthYear": null,
   "deathYear": null,
   "birthplace": "",
@@ -15,17 +19,63 @@
     "graeca"
   ],
   "schools": [],
-  "period": "",
-  "languages": [],
+  "period": "Early Greek philosophy",
+  "languages": [
+    "Ancient Greek"
+  ],
   "teachers": [],
   "students": [],
   "influences": [],
   "influenced": [],
-  "subjects": [],
-  "question": "Entry in preparation.",
-  "summary": "",
-  "body": [],
-  "sections": [],
-  "bibliography": [],
-  "status": "preliminary"
+  "subjects": [
+    "Law",
+    "Contract",
+    "Nobility",
+    "Predication"
+  ],
+  "question": "If the law protects me from my neighbours, must it also make me good?",
+  "summary": "Lycophron appears in Aristotle’s discussions of political association and of the difficulties of saying many things about one subject. A further report concerns the value of noble birth.",
+  "body": [
+    "Suppose two cities sign an excellent treaty. Their merchants trade freely, their courts enforce contracts and each promises to defend the other. Have they become one city?"
+  ],
+  "sections": [
+    {
+      "id": "a-guarantee-of-justice",
+      "title": "A guarantee of justice",
+      "body": [
+        "Aristotle invokes Lycophron’s conception of law as an agreement securing just dealings between citizens. For Aristotle this falls short of a city’s purpose. A political community exists for the sake of living well and must concern itself with the quality of its citizens.",
+        "The objection is revealing. To show that a guarantee leaves some educational work undone is easy. To show why that work must be done by law requires a further argument."
+      ]
+    },
+    {
+      "id": "the-value-of-a-name",
+      "title": "The value of a name",
+      "body": [
+        "A fragment treats noble birth as a distinction whose dignity lies in a word. Somebody may inherit a famous name without inheriting any of the qualities for which an ancestor was admired. One would like to know whether Lycophron intended a wider political conclusion."
+      ]
+    },
+    {
+      "id": "a-troublesome-verb",
+      "title": "A troublesome verb",
+      "body": [
+        "Aristotle also names Lycophron among those concerned about predicating many things of one subject. Omitting the verb “is” was one response. It is curious to meet a critic of the power of a social label taking the power of a grammatical expression so seriously."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "category": "Ancient sources",
+      "entries": [
+        "Aristotle, Politics III.9, 1280b, and Physics I.2, 185b.",
+        "Aristotle, On Noble Birth, fragment 91 Rose, preserved by Stobaeus IV.29."
+      ]
+    },
+    {
+      "category": "Editions and further reading",
+      "entries": [
+        "Hermann Diels and Walther Kranz, Die Fragmente der Vorsokratiker, vol. II, no. 83."
+      ]
+    }
+  ],
+  "status": "draft"
 }
