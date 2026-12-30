@@ -7,12 +7,23 @@
   <title>Philosophia Itinerans</title>
   <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/site.css">
+  <style>
+    header .brand { display: inline-flex; align-items: center; gap: .6rem; }
+    header .brand img { border-radius: 50%; object-fit: cover; }
+    @media (max-width: 360px) {
+      header .brand { font-size: 1.35rem; }
+      header .brand img { width: 42px; height: 42px; }
+    }
+  </style>
   <script defer src="assets/js/app.js?v=itinerans-1"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header><div class="container bar">
-    <a class="brand" href="#/">✳ &nbsp;Philosophia Itinerans</a>
+    <a class="brand" href="#/">
+      <img src="logo.png" width="50" height="50" alt="">
+      Philosophia Itinerans
+    </a>
     <nav class="nav" aria-label="Main">
       <a href="#/philosophers">Philosophers</a>
       <a href="#/collections">Collections</a>
