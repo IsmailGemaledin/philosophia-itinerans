@@ -1,4 +1,4 @@
-# Philosophia Perennis
+# Philosophia Itinerans
 
 A static library for GitHub Pages with Bootstrap 5.3.3, plain JavaScript and UTF-8 JSON data. Philosophers have one JSON file per entry, listed in a manifest. No package install or build step.
 
