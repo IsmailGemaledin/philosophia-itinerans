@@ -187,53 +187,48 @@ function article(type, item) {
   return `
     <article class="philosopher-article">
 
-      ${
-        item.fullName
-          ? `
+      ${item.fullName
+      ? `
             <p class="full-name">
               ${esc(item.fullName)}
             </p>
           `
-          : ''
-      }
+      : ''
+    }
 
-      ${
-        item.originalName
-          ? `
+      ${item.originalName
+      ? `
             <p class="original-name" dir="auto">
               ${esc(item.originalName)}
             </p>
           `
-          : ''
-      }
+      : ''
+    }
 
-      ${
-        item.epithet
-          ? `
+      ${item.epithet
+      ? `
             <p class="epithet">
               ${esc(item.epithet)}
             </p>
           `
-          : ''
-      }
+      : ''
+    }
 
-      ${
-        item.summary
-          ? `
+      ${item.summary
+      ? `
             <p class="article-summary">
               ${esc(item.summary)}
             </p>
           `
-          : ''
-      }
+      : ''
+    }
 
 
       ${paragraphs(item)}
 
 
-      ${
-        toc.length
-          ? `
+      ${toc.length
+      ? `
             <aside class="article-toc">
 
               <h2>Contents</h2>
@@ -244,8 +239,8 @@ function article(type, item) {
 
             </aside>
           `
-          : ''
-      }
+      : ''
+    }
 
 
       ${sections.map((s, index) => `
@@ -267,9 +262,8 @@ function article(type, item) {
       `).join('')}
 
 
-      ${
-        bibliography.length
-          ? `
+      ${bibliography.length
+      ? `
             <section
               class="article-section bibliography"
               id="section-bibliography"
@@ -300,8 +294,8 @@ function article(type, item) {
 
             </section>
           `
-          : ''
-      }
+      : ''
+    }
 
     </article>
   `;
@@ -535,9 +529,8 @@ function catalogue(type) {
       >
 
 
-      ${
-        canFilter
-          ? `
+      ${canFilter
+      ? `
             <select
               id="group"
               class="form-select"
@@ -558,8 +551,8 @@ function catalogue(type) {
 
             </select>
           `
-          : ''
-      }
+      : ''
+    }
 
     </div>
 
@@ -805,14 +798,13 @@ function detail(type, item) {
         </div>
 
 
-        ${
-          item.question
-            ? `
+        ${item.question
+          ? `
               <blockquote>
                 ${esc(item.question)}
               </blockquote>
             `
-            : ''
+          : ''
         }
 
 
@@ -853,14 +845,13 @@ function detail(type, item) {
         ${top}
 
 
-        ${
-          authors
-            ? `
+        ${authors
+          ? `
               <p>
                 By ${authors}
               </p>
             `
-            : ''
+          : ''
         }
 
 
@@ -925,8 +916,8 @@ function render() {
     location.hash.startsWith('#/')
 
       ? location.hash
-          .slice(2)
-          .split('/')
+        .slice(2)
+        .split('/')
 
       : [];
 
@@ -1114,11 +1105,13 @@ function render() {
    9.1. General JSON loader
 ---------------------------------------------------------- */
 
-async function loadJSON(path) {
+async function loadJSON(path, fallback) {
 
   const response = await fetch(path, {
     cache: 'no-cache'
   });
+
+  if (response.status === 404 && fallback) return fallback();
 
   if (!response.ok) {
     throw new Error(
@@ -1145,9 +1138,9 @@ async function loadJSON(path) {
    9.2. Load an individual philosopher
 ---------------------------------------------------------- */
 
-async function loadPhilosopher(id) {
+async function loadPhilosopher(id, directory) {
 
-  const path = `./philosophers/${id}.json`;
+  const path = `${directory}/${id}.json`;
 
   try {
 
@@ -1191,15 +1184,18 @@ async function loadPhilosopher(id) {
 
 async function loadPhilosophers() {
 
-  const path =
-    './philosophers/philosophers.json';
-
-  const index = await loadJSON(path);
+  // Use the same directory for the index and all its entries.
+  let directory = './philosophers';
+  const manifest = () => directory + '/philosophers.json';
+  const index = await loadJSON(manifest(), () => {
+    directory = './data/philosophers';
+    return loadJSON(manifest());
+  });
 
   if (!Array.isArray(index)) {
 
     throw new Error(
-      `${path} — Expected an array of philosopher IDs`
+      `${manifest()} — Expected an array of philosopher IDs`
     );
 
   }
@@ -1237,7 +1233,7 @@ async function loadPhilosophers() {
     const batch = ids.slice(i, i + batchSize);
 
     const results = await Promise.all(
-      batch.map(loadPhilosopher)
+      batch.map(id => loadPhilosopher(id, directory))
     );
 
     philosophers.push(
