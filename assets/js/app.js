@@ -1,7 +1,7 @@
 'use strict';
 
 /* ==========================================================
-   PHILOSOPHIA PERENNIS
+   PHILOSOPHIA ITINERANS
    Main application
 
    Technologies:
@@ -420,12 +420,11 @@ function home() {
 
         <h1>
           Philosophia<br>
-          <i>Perennis</i>
+          <i>Itinerans</i>
         </h1>
 
         <p>
-          Explore philosophers, texts and the passage
-          of ideas across languages and centuries.
+          Follow a question from Athens to Baghdad and beyond. Explore the philosophers and texts that carried it across languages and centuries.
         </p>
 
         <a
@@ -1041,9 +1040,9 @@ function render() {
 
   document.title = title
 
-    ? `${title} · Philosophia Perennis`
+    ? `${title} · Philosophia Itinerans`
 
-    : 'Philosophia Perennis';
+    : 'Philosophia Itinerans';
 
 
   /* --------------------------------------------------------
@@ -1317,7 +1316,7 @@ async function loadDatabase(type) {
 
 async function start() {
 
-  console.log('Initialising Philosophia Perennis...');
+  console.log('Initialising Philosophia Itinerans...');
 
 
   /* Initialise database arrays */
@@ -1341,7 +1340,7 @@ async function start() {
       ></div>
 
       <p class="mt-3">
-        Loading Philosophia Perennis...
+        Loading Philosophia Itinerans...
       </p>
 
     </div>
@@ -1420,7 +1419,7 @@ async function start() {
 
   render();
 
-  console.log('✅ Philosophia Perennis is ready.');
+  console.log('✅ Philosophia Itinerans is ready.');
 
 }
 
